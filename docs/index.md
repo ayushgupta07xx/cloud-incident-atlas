@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,219 incidents**. Updated 2026-11-27.
+Cross-vendor incident data for 25 providers. Corpus: **24,232 incidents**. Updated 2026-11-28.
 
 ## Last 30 days
 
-- Incidents recorded: **453**
-- Major or worse: **40**
+- Incidents recorded: **447**
+- Major or worse: **41**
 
 ## Reliability by provider (all time)
 
@@ -15,7 +15,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,219 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 328 | 69m | 480m |
-| Cloudflare | cdn | 6920 | 239m | 510m |
+| Cloudflare | cdn | 6923 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 513 | 145m | 575m |
@@ -33,32 +33,35 @@ Cross-vendor incident data for 25 providers. Corpus: **24,219 incidents**. Updat
 | Sentry | observability | 356 | 83m | 353m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 471 | 148m | 1280m |
-| Twilio | comms | 11373 | 272m | 1137m |
+| Twilio | comms | 11383 | 273m | 1135m |
 | Vercel | paas | 399 | 72m | 360m |
 | Zoom | comms | 219 | 104m | 1427m |
 
-## New since last run (11)
+## New since last run (13)
 
-- **Cloudflare** — Cloudflare University website unavailable (`minor`)
-- **Twilio** — RCS Message Delivery Failures (`minor`)
-- **Twilio** — SMS Delivery Status From Twilio Toll-Free to US/CA (`minor`)
-- **Twilio** — MMS Delivery Status From Twilio Short-Code to US (`minor`)
-- **Twilio** — MMS Delivery Status From Twilio Toll-Free to US (`minor`)
-- **Twilio** — MMS Delivery Delays from a Subset of Twilio Long Codes to GCI United States (`minor`)
-- **Twilio** — Black Friday and Cyber Monday (November 27–30, 2026) (`none`)
-- **Twilio** — SMS Delivery Delays from Twilio to Izzi Mexico (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to OneNZ New Zealand (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom (`minor`)
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico (`minor`)
+- **Cloudflare** — Increased HTTP 5xx Errors in Bangkok, Thailand region (`minor`)
+- **Cloudflare** — Email Delivery Delays (`critical`)
+- **Cloudflare** — Elevated Errors for Cloudflare Workers Subrequests (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to MTN Ethiopia (`minor`)
+- **Twilio** — MMS Delivery Status From Twilio Short-Codes to US/CA Carriers (`minor`)
+- **Twilio** — Email Delivery Delays to Apple Private Relay Addresses (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to MTN Yemen (`minor`)
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Safaricom Kenya (`minor`)
+- **Twilio** — SMS Delivery Status From Twilio Toll-Free to US/CA Carriers (`minor`)
+- **Twilio** — SMS Delivery Status From Twilio Short-Code to US/CA Carriers (`minor`)
+- **Twilio** — SMS Delivery Status From Twilio Long-Codes to US/CA Carriers (`minor`)
+- **Twilio** — MMS Delivery Status From Twilio Long Code to US/CA Carriers (`minor`)
+- **Twilio** — Issue Affecting Bulk Messaging and Twilio Email (`minor`)
 
-## Updated since last run (6)
+## Updated since last run (7)
 
 - **Cloudflare** — Cloudflare One Gateway traffic unable to connect to Cloudflare domains that are regionalized → `resolved`
-- **Twilio** — SMS Delivery Failures from Twilio to Econet Telecom Lesotho → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Bouygues Telecom France → `resolved`
-- **Twilio** — Gateway API (Lookup API) Failure Increase on Bell Mobility in Canada → `resolved`
-- **Twilio** — Emergency Calling Configuration Issues for SIP Domains → `resolved`
-- **Twilio** — Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia → `monitoring`
+- **Twilio** — SMS Delivery Status From Twilio Toll-Free to US/CA Carriers → `resolved`
+- **Twilio** — MMS Delivery Status From Twilio Short-Code to US/CA Carriers → `resolved`
+- **Twilio** — MMS Delivery Status From Twilio Toll-Free to US/CA Carriers → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Izzi Mexico → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom → `resolved`
+- **Twilio** — RCS Message Delivery Failures → `resolved`
 
 ---
 
