@@ -1,12 +1,12 @@
 {
   "by_category": {
     "ai": {
-      "incident_count": 149,
+      "incident_count": 150,
       "major_or_worse": 19,
       "providers": 1
     },
     "cdn": {
-      "incident_count": 6923,
+      "incident_count": 6927,
       "major_or_worse": 147,
       "providers": 1
     },
@@ -16,7 +16,7 @@
       "providers": 4
     },
     "comms": {
-      "incident_count": 11830,
+      "incident_count": 11835,
       "major_or_worse": 123,
       "providers": 3
     },
@@ -26,7 +26,7 @@
       "providers": 3
     },
     "devtools": {
-      "incident_count": 1169,
+      "incident_count": 1170,
       "major_or_worse": 253,
       "providers": 5
     },
@@ -120,21 +120,21 @@
     },
     "cloudflare": {
       "category": "cdn",
-      "incident_count": 6923,
+      "incident_count": 6927,
       "longest_incident_minutes": 321024.0,
       "mean_severity_rank": 0.35,
-      "mttr_minutes_mean": 463.5,
+      "mttr_minutes_mean": 463.3,
       "mttr_minutes_median": 239.0,
       "mttr_minutes_p90": 510.0,
       "open_count": 5,
       "provider_name": "Cloudflare",
-      "resolved_count": 6918,
-      "resolved_with_duration": 6882,
+      "resolved_count": 6922,
+      "resolved_with_duration": 6885,
       "severity_mix": {
         "critical": 30,
         "maintenance": 4243,
         "major": 117,
-        "minor": 2118,
+        "minor": 2122,
         "none": 415
       },
       "stats_note": null
@@ -264,21 +264,21 @@
     },
     "github": {
       "category": "devtools",
-      "incident_count": 682,
+      "incident_count": 683,
       "longest_incident_minutes": 3718.0,
       "mean_severity_rank": 1.25,
-      "mttr_minutes_mean": 143.3,
+      "mttr_minutes_mean": 143.2,
       "mttr_minutes_median": 67.0,
       "mttr_minutes_p90": 277.0,
       "open_count": 0,
       "provider_name": "GitHub",
-      "resolved_count": 682,
-      "resolved_with_duration": 682,
+      "resolved_count": 683,
+      "resolved_with_duration": 683,
       "severity_mix": {
         "critical": 41,
         "maintenance": 8,
         "major": 116,
-        "minor": 496,
+        "minor": 497,
         "none": 21
       },
       "stats_note": null
@@ -410,7 +410,7 @@
     },
     "openai": {
       "category": "ai",
-      "incident_count": 149,
+      "incident_count": 150,
       "longest_incident_minutes": 5607.6,
       "mean_severity_rank": 1.0,
       "mttr_minutes_mean": 362.5,
@@ -418,12 +418,12 @@
       "mttr_minutes_p90": 772.9,
       "open_count": 0,
       "provider_name": "OpenAI",
-      "resolved_count": 149,
+      "resolved_count": 150,
       "resolved_with_duration": 147,
       "severity_mix": {
         "critical": 3,
         "major": 16,
-        "minor": 108,
+        "minor": 109,
         "none": 22
       },
       "stats_note": null
@@ -493,22 +493,22 @@
     },
     "twilio": {
       "category": "comms",
-      "incident_count": 11383,
+      "incident_count": 11388,
       "longest_incident_minutes": 70493.0,
       "mean_severity_rank": 0.52,
-      "mttr_minutes_mean": 810.4,
+      "mttr_minutes_mean": 810.2,
       "mttr_minutes_median": 273.0,
-      "mttr_minutes_p90": 1135.3,
+      "mttr_minutes_p90": 1135.0,
       "open_count": 85,
       "provider_name": "Twilio",
-      "resolved_count": 11298,
-      "resolved_with_duration": 11298,
+      "resolved_count": 11303,
+      "resolved_with_duration": 11303,
       "severity_mix": {
         "critical": 4,
         "maintenance": 4719,
         "major": 40,
-        "minor": 5828,
-        "none": 792
+        "minor": 5832,
+        "none": 793
       },
       "stats_note": null
     },
@@ -553,32 +553,32 @@
       "stats_note": null
     }
   },
-  "generated_at": "2026-11-28T21:01:42.818137+00:00",
+  "generated_at": "2026-11-30T15:44:39.250756+00:00",
   "last_30_days": {
     "by_provider": {
-      "aws": 18,
+      "aws": 17,
       "circleci": 5,
-      "cloudflare": 96,
+      "cloudflare": 98,
       "confluent": 2,
       "digitalocean": 2,
-      "discord": 4,
+      "discord": 2,
       "elastic": 1,
-      "github": 33,
+      "github": 31,
       "grafana": 17,
       "hashicorp": 10,
       "netlify": 5,
       "newrelic": 3,
       "npm": 1,
-      "openai": 23,
+      "openai": 22,
       "sentry": 9,
-      "snowflake": 8,
-      "supabase": 20,
-      "twilio": 164,
+      "snowflake": 7,
+      "supabase": 19,
+      "twilio": 165,
       "vercel": 4,
       "zoom": 22
     },
-    "incident_count": 447,
-    "major_or_worse": 41,
+    "incident_count": 442,
+    "major_or_worse": 37,
     "window_days": 30
   },
   "last_90_days": {
@@ -586,32 +586,32 @@
       "aws": 33,
       "azure": 1,
       "circleci": 23,
-      "cloudflare": 288,
+      "cloudflare": 287,
       "confluent": 18,
       "datadog": 8,
       "digitalocean": 9,
-      "discord": 18,
-      "elastic": 16,
-      "gcp": 3,
-      "github": 70,
-      "grafana": 67,
+      "discord": 17,
+      "elastic": 14,
+      "gcp": 2,
+      "github": 69,
+      "grafana": 66,
       "hashicorp": 18,
       "mongodb": 9,
-      "netlify": 22,
+      "netlify": 21,
       "newrelic": 9,
       "npm": 10,
-      "openai": 105,
-      "sentry": 22,
-      "snowflake": 24,
-      "supabase": 75,
-      "twilio": 537,
+      "openai": 103,
+      "sentry": 19,
+      "snowflake": 22,
+      "supabase": 71,
+      "twilio": 525,
       "vercel": 19,
-      "zoom": 75
+      "zoom": 73
     },
-    "incident_count": 1479,
-    "major_or_worse": 191,
+    "incident_count": 1446,
+    "major_or_worse": 179,
     "window_days": 90
   },
   "providers_tracked": 25,
-  "total_incidents": 24232
+  "total_incidents": 24243
 }
