@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,232 incidents**. Updated 2026-11-28.
+Cross-vendor incident data for 25 providers. Corpus: **24,243 incidents**. Updated 2026-11-30.
 
 ## Last 30 days
 
-- Incidents recorded: **447**
-- Major or worse: **41**
+- Incidents recorded: **442**
+- Major or worse: **37**
 
 ## Reliability by provider (all time)
 
@@ -15,53 +15,47 @@ Cross-vendor incident data for 25 providers. Corpus: **24,232 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 328 | 69m | 480m |
-| Cloudflare | cdn | 6923 | 239m | 510m |
+| Cloudflare | cdn | 6927 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 513 | 145m | 575m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 265 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 682 | 67m | 277m |
+| GitHub | devtools | 683 | 67m | 277m |
 | Grafana Cloud | observability | 809 | 93m | 1134m |
 | HashiCorp Cloud | devtools | 51 | 162m | 1647m |
 | MongoDB Atlas | data | 279 | 120m | 1403m |
 | Netlify | paas | 236 | 41m | 236m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
-| OpenAI | ai | 149 | 114m | 773m |
+| OpenAI | ai | 150 | 114m | 773m |
 | Sentry | observability | 356 | 83m | 353m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 471 | 148m | 1280m |
-| Twilio | comms | 11383 | 273m | 1135m |
+| Twilio | comms | 11388 | 273m | 1135m |
 | Vercel | paas | 399 | 72m | 360m |
 | Zoom | comms | 219 | 104m | 1427m |
 
-## New since last run (13)
+## New since last run (11)
 
-- **Cloudflare** — Increased HTTP 5xx Errors in Bangkok, Thailand region (`minor`)
-- **Cloudflare** — Email Delivery Delays (`critical`)
-- **Cloudflare** — Elevated Errors for Cloudflare Workers Subrequests (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to MTN Ethiopia (`minor`)
-- **Twilio** — MMS Delivery Status From Twilio Short-Codes to US/CA Carriers (`minor`)
-- **Twilio** — Email Delivery Delays to Apple Private Relay Addresses (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to MTN Yemen (`minor`)
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Safaricom Kenya (`minor`)
-- **Twilio** — SMS Delivery Status From Twilio Toll-Free to US/CA Carriers (`minor`)
-- **Twilio** — SMS Delivery Status From Twilio Short-Code to US/CA Carriers (`minor`)
-- **Twilio** — SMS Delivery Status From Twilio Long-Codes to US/CA Carriers (`minor`)
-- **Twilio** — MMS Delivery Status From Twilio Long Code to US/CA Carriers (`minor`)
-- **Twilio** — Issue Affecting Bulk Messaging and Twilio Email (`minor`)
+- **Cloudflare** — R2 elevated 500 errors (`minor`)
+- **Cloudflare** — R2 elevated 500 errors (`minor`)
+- **Cloudflare** — Availability issues affecting Workers AI Deepgram models (`minor`)
+- **Cloudflare** — Elevated error rates on subset of R2 requests (`minor`)
+- **GitHub** — Incident with Actions (`minor`)
+- **OpenAI** — Elevated errors when loading or resuming conversations in ChatGPT Work and Codex (`minor`)
+- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt (`minor`)
+- **Twilio** — Intermittent Delays Loading Messaging Insights in US1 (`minor`)
+- **Twilio** — Retroactive Incident Impacting SMS Delivery Receipt Delays from Twilio to Multiple Networks in Australia (`none`)
+- **Twilio** — SMS Delivery Delays from Twilio to Orange Israel (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Lycamobile France (`minor`)
 
-## Updated since last run (7)
+## Updated since last run (3)
 
-- **Cloudflare** — Cloudflare One Gateway traffic unable to connect to Cloudflare domains that are regionalized → `resolved`
-- **Twilio** — SMS Delivery Status From Twilio Toll-Free to US/CA Carriers → `resolved`
-- **Twilio** — MMS Delivery Status From Twilio Short-Code to US/CA Carriers → `resolved`
-- **Twilio** — MMS Delivery Status From Twilio Toll-Free to US/CA Carriers → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Izzi Mexico → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Vodafone and Tismi United Kingdom → `resolved`
-- **Twilio** — RCS Message Delivery Failures → `resolved`
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Safaricom Kenya → `resolved`
+- **Twilio** — MMS Delivery Status From Twilio Short-Codes to US/CA Carriers → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to MTN Yemen → `identified`
 
 ---
 

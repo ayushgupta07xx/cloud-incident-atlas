@@ -31,16 +31,14 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-11-28 21:01 UTC` &nbsp;·&nbsp; **13 new** and **7 updated** incidents &nbsp;·&nbsp; 24,232 total
+**Last ingest** &nbsp;`2026-11-30 15:44 UTC` &nbsp;·&nbsp; **11 new** and **3 updated** incidents &nbsp;·&nbsp; 24,243 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 16 |
+| Twilio | 8 |
 | Cloudflare | 4 |
-
-Most severe this run:
-
-- `critical` **Cloudflare** — Email Delivery Delays
+| GitHub | 1 |
+| OpenAI | 1 |
 
 <!-- STATUS:END -->
 
