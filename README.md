@@ -31,14 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-11-30 15:44 UTC` &nbsp;·&nbsp; **11 new** and **3 updated** incidents &nbsp;·&nbsp; 24,243 total
+**Last ingest** &nbsp;`2026-12-02 07:16 UTC` &nbsp;·&nbsp; **35 new** and **12 updated** incidents &nbsp;·&nbsp; 24,278 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 8 |
-| Cloudflare | 4 |
-| GitHub | 1 |
-| OpenAI | 1 |
+| Twilio | 16 |
+| Cloudflare | 9 |
+| Grafana Cloud | 7 |
+| GitHub | 5 |
+| OpenAI | 5 |
+| Zoom | 4 |
+
+Most severe this run:
+
+- `critical` **GitHub** — Disruption with Code Completions and Next Edit Suggestions
+- `major` **Cloudflare** — Elevated errors for R2 uploads in Eastern North America
+- `major` **GitHub** — Increased latency for GitHub notifications
 
 <!-- STATUS:END -->
 

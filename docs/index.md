@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,243 incidents**. Updated 2026-11-30.
+Cross-vendor incident data for 25 providers. Corpus: **24,278 incidents**. Updated 2026-12-02.
 
 ## Last 30 days
 
-- Incidents recorded: **442**
-- Major or worse: **37**
+- Incidents recorded: **469**
+- Major or worse: **39**
 
 ## Reliability by provider (all time)
 
@@ -15,47 +15,70 @@ Cross-vendor incident data for 25 providers. Corpus: **24,243 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 328 | 69m | 480m |
-| Cloudflare | cdn | 6927 | 239m | 510m |
+| Cloudflare | cdn | 6936 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 513 | 145m | 575m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 265 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 683 | 67m | 277m |
-| Grafana Cloud | observability | 809 | 93m | 1134m |
+| GitHub | devtools | 686 | 67m | 277m |
+| Grafana Cloud | observability | 811 | 93m | 1133m |
 | HashiCorp Cloud | devtools | 51 | 162m | 1647m |
 | MongoDB Atlas | data | 279 | 120m | 1403m |
 | Netlify | paas | 236 | 41m | 236m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
-| OpenAI | ai | 150 | 114m | 773m |
+| OpenAI | ai | 155 | 109m | 760m |
 | Sentry | observability | 356 | 83m | 353m |
 | Snowflake | data | 218 | 121m | 598m |
-| Supabase | paas | 471 | 148m | 1280m |
-| Twilio | comms | 11388 | 273m | 1135m |
+| Supabase | paas | 472 | 148m | 1272m |
+| Twilio | comms | 11399 | 273m | 1137m |
 | Vercel | paas | 399 | 72m | 360m |
-| Zoom | comms | 219 | 104m | 1427m |
+| Zoom | comms | 223 | 102m | 1421m |
 
-## New since last run (11)
+## New since last run (35)
 
-- **Cloudflare** — R2 elevated 500 errors (`minor`)
-- **Cloudflare** — R2 elevated 500 errors (`minor`)
-- **Cloudflare** — Availability issues affecting Workers AI Deepgram models (`minor`)
-- **Cloudflare** — Elevated error rates on subset of R2 requests (`minor`)
-- **GitHub** — Incident with Actions (`minor`)
-- **OpenAI** — Elevated errors when loading or resuming conversations in ChatGPT Work and Codex (`minor`)
-- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt (`minor`)
-- **Twilio** — Intermittent Delays Loading Messaging Insights in US1 (`minor`)
-- **Twilio** — Retroactive Incident Impacting SMS Delivery Receipt Delays from Twilio to Multiple Networks in Australia (`none`)
-- **Twilio** — SMS Delivery Delays from Twilio to Orange Israel (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Lycamobile France (`minor`)
+- **Cloudflare** — Network Performance Issues in Istanbul, Turkey (`minor`)
+- **Cloudflare** — Elevated errors for R2 uploads in Eastern North America (`major`)
+- **Cloudflare** — Cloudflare Workers API Availabiity (`minor`)
+- **Cloudflare** — Network Performance Issues in Eastern North America (`minor`)
+- **Cloudflare** — Cloudflare Dashboard and API errors (`minor`)
+- **Cloudflare** — Cloudflare Analytics API Increased Latency (`minor`)
+- **Cloudflare** — Network Performance Issues in Seoul, South Korea (`minor`)
+- **Cloudflare** — Cloudflare Workers API errors during script uploads (`minor`)
+- **Cloudflare** — Network Performance Issues in Paris, France (`minor`)
+- **GitHub** — Increased latency for GitHub notifications (`major`)
+- **GitHub** — Intermittent Issues with Release Downloads (`minor`)
+- **GitHub** — Temporary degradation of Copilot Connectors (Preview) (`minor`)
+- **Grafana Cloud** — Grafana Assistant - Some Dashboard Searches Return No Results (`minor`)
+- **Grafana Cloud** — Degraded Query Performance for Grafana Cloud Logs in GCP Belgium (`minor`)
+- **Supabase** — Auth Service Not Starting Correctly after Restore Operations (`minor`)
+- **OpenAI** — Elevated errors with ChatGPT conversations (`minor`)
+- **OpenAI** — Degraded performance with Dots and Chat (`minor`)
+- **OpenAI** — Elevated errors with ChatGPT conversations and Codex thread creation and resumption (`minor`)
+- **OpenAI** — Errors viewing API usage (`none`)
+- **OpenAI** — Elevated errors in ChatGPT (`major`)
+- **Twilio** — Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Claro Colombia (`minor`)
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico (`minor`)
+- **Twilio** — Unable to Add Funds via Console (`minor`)
+- **Twilio** — SMS Delivery Status From Twilio Short-Codes to US/CA Carriers (`minor`)
 
-## Updated since last run (3)
+## Updated since last run (12)
 
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Safaricom Kenya → `resolved`
-- **Twilio** — MMS Delivery Status From Twilio Short-Codes to US/CA Carriers → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to MTN Yemen → `identified`
+- **GitHub** — Disruption with Code Completions and Next Edit Suggestions → `resolved`
+- **GitHub** — Incident with Webhooks → `resolved`
+- **Grafana Cloud** — Plugin installs and updates from the plugin catalog may fail → `resolved`
+- **Grafana Cloud** — GitHub returning 403 for all Git Sync repositories → `resolved`
+- **Grafana Cloud** — Elevated Request Errors for Grafana Across Multiple Regions → `resolved`
+- **Grafana Cloud** — Some Grafana Instances Experiencing Issues Coming Online after Restart → `resolved`
+- **Grafana Cloud** — Grafana Cloud unavailibity in the prod-gb-south-0 region → `resolved`
+- **Twilio** — Black Friday and Cyber Monday (November 27–30, 2026) → `resolved`
+- **Twilio** — Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Orange Israel → `resolved`
+- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt → `identified`
+- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen → `identified`
 
 ---
 
