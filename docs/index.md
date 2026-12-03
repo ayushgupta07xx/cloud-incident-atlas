@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,278 incidents**. Updated 2026-12-02.
+Cross-vendor incident data for 25 providers. Corpus: **24,290 incidents**. Updated 2026-12-03.
 
 ## Last 30 days
 
-- Incidents recorded: **469**
-- Major or worse: **39**
+- Incidents recorded: **456**
+- Major or worse: **38**
 
 ## Reliability by provider (all time)
 
@@ -15,70 +15,53 @@ Cross-vendor incident data for 25 providers. Corpus: **24,278 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 328 | 69m | 480m |
-| Cloudflare | cdn | 6936 | 239m | 510m |
+| Cloudflare | cdn | 6938 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 513 | 145m | 575m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 265 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 686 | 67m | 277m |
+| GitHub | devtools | 689 | 67m | 277m |
 | Grafana Cloud | observability | 811 | 93m | 1133m |
-| HashiCorp Cloud | devtools | 51 | 162m | 1647m |
-| MongoDB Atlas | data | 279 | 120m | 1403m |
+| HashiCorp Cloud | devtools | 51 | 163m | 2748m |
+| MongoDB Atlas | data | 281 | 120m | 1396m |
 | Netlify | paas | 236 | 41m | 236m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
 | OpenAI | ai | 155 | 109m | 760m |
 | Sentry | observability | 356 | 83m | 353m |
 | Snowflake | data | 218 | 121m | 598m |
-| Supabase | paas | 472 | 148m | 1272m |
-| Twilio | comms | 11399 | 273m | 1137m |
+| Supabase | paas | 473 | 148m | 1265m |
+| Twilio | comms | 11403 | 273m | 1137m |
 | Vercel | paas | 399 | 72m | 360m |
-| Zoom | comms | 223 | 102m | 1421m |
+| Zoom | comms | 223 | 102m | 1438m |
 
-## New since last run (35)
+## New since last run (12)
 
-- **Cloudflare** — Network Performance Issues in Istanbul, Turkey (`minor`)
-- **Cloudflare** — Elevated errors for R2 uploads in Eastern North America (`major`)
-- **Cloudflare** — Cloudflare Workers API Availabiity (`minor`)
-- **Cloudflare** — Network Performance Issues in Eastern North America (`minor`)
-- **Cloudflare** — Cloudflare Dashboard and API errors (`minor`)
-- **Cloudflare** — Cloudflare Analytics API Increased Latency (`minor`)
-- **Cloudflare** — Network Performance Issues in Seoul, South Korea (`minor`)
-- **Cloudflare** — Cloudflare Workers API errors during script uploads (`minor`)
-- **Cloudflare** — Network Performance Issues in Paris, France (`minor`)
-- **GitHub** — Increased latency for GitHub notifications (`major`)
-- **GitHub** — Intermittent Issues with Release Downloads (`minor`)
-- **GitHub** — Temporary degradation of Copilot Connectors (Preview) (`minor`)
-- **Grafana Cloud** — Grafana Assistant - Some Dashboard Searches Return No Results (`minor`)
-- **Grafana Cloud** — Degraded Query Performance for Grafana Cloud Logs in GCP Belgium (`minor`)
-- **Supabase** — Auth Service Not Starting Correctly after Restore Operations (`minor`)
-- **OpenAI** — Elevated errors with ChatGPT conversations (`minor`)
-- **OpenAI** — Degraded performance with Dots and Chat (`minor`)
-- **OpenAI** — Elevated errors with ChatGPT conversations and Codex thread creation and resumption (`minor`)
-- **OpenAI** — Errors viewing API usage (`none`)
-- **OpenAI** — Elevated errors in ChatGPT (`major`)
-- **Twilio** — Silent Network Authentication (SNA) Failure Increase on XL Axiata in Indonesia (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Claro Colombia (`minor`)
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender and Short Codes to Multiple Networks in Mexico (`minor`)
-- **Twilio** — Unable to Add Funds via Console (`minor`)
-- **Twilio** — SMS Delivery Status From Twilio Short-Codes to US/CA Carriers (`minor`)
+- **Cloudflare** — Network Performance Issues in Dallas–Fort Worth (`minor`)
+- **Cloudflare** — Cloudflare Pages and Workers Builds Outage (`minor`)
+- **GitHub** — Disruption with some GitHub services (`minor`)
+- **GitHub** — Incident with Webhooks and Actions (`critical`)
+- **GitHub** — Disruption with some GitHub services (`minor`)
+- **MongoDB Atlas** — Stream Processing in Degraded State (`minor`)
+- **MongoDB Atlas** — Degraded Atlas Login (`minor`)
+- **Supabase** — Image Transformation errors in us-east-1 (`minor`)
+- **Twilio** — SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia (`minor`)
+- **Twilio** — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam (`minor`)
+- **Twilio** — Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Entel Peru (`minor`)
 
-## Updated since last run (12)
+## Updated since last run (8)
 
-- **GitHub** — Disruption with Code Completions and Next Edit Suggestions → `resolved`
-- **GitHub** — Incident with Webhooks → `resolved`
-- **Grafana Cloud** — Plugin installs and updates from the plugin catalog may fail → `resolved`
-- **Grafana Cloud** — GitHub returning 403 for all Git Sync repositories → `resolved`
-- **Grafana Cloud** — Elevated Request Errors for Grafana Across Multiple Regions → `resolved`
-- **Grafana Cloud** — Some Grafana Instances Experiencing Issues Coming Online after Restart → `resolved`
-- **Grafana Cloud** — Grafana Cloud unavailibity in the prod-gb-south-0 region → `resolved`
-- **Twilio** — Black Friday and Cyber Monday (November 27–30, 2026) → `resolved`
-- **Twilio** — Voice Call Silent and One-Way Audio Between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Orange Israel → `resolved`
-- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Vodafone Egypt → `identified`
-- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to MTN Yemen → `identified`
+- **Cloudflare** — Network Performance Issues in Istanbul, Turkey → `resolved`
+- **Cloudflare** — Cloudflare Workers API errors during script uploads → `resolved`
+- **Snowflake** — INC20000372 → `postmortem`
+- **HashiCorp Cloud** — Temporary limitations for users on Free Subscription → `resolved`
+- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Claro Colombia → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico → `resolved`
+- **Zoom** — Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China → `resolved`
 
 ---
 
