@@ -1,0 +1,389 @@
+{
+  "changed": [
+    {
+      "category": "cdn",
+      "components": [
+        "Istanbul, Turkey - (IST)"
+      ],
+      "created_at": "2026-12-02T06:52:47.164000+00:00",
+      "duration_minutes": 128.4,
+      "incident_id": "nebo0t3d5ylv",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-02T09:01:12.096000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/nebo0t3d5ylv",
+      "status": "resolved",
+      "title": "Network Performance Issues in Istanbul, Turkey",
+      "update_count": 4,
+      "updated_at": "2026-12-02T09:01:12.096000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Workers",
+        "Dashboard",
+        "API"
+      ],
+      "created_at": "2026-11-30T23:31:16.510000+00:00",
+      "duration_minutes": 16.5,
+      "incident_id": "zjz0mjlrqcm1",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-11-30T23:47:49.019000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+      "status": "resolved",
+      "title": "Cloudflare Workers API errors during script uploads",
+      "update_count": 3,
+      "updated_at": "2026-11-30T23:47:49.019000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [],
+      "created_at": "2026-11-20T22:58:48+00:00",
+      "duration_minutes": 17035.0,
+      "incident_id": "01M7XJY4CWY8VQHDC8WFQKEZ47",
+      "provider_id": "hashicorp",
+      "provider_name": "HashiCorp Cloud",
+      "resolved_at": "2026-12-02T18:53:45+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Temporary limitations for users on Free Subscription",
+      "update_count": 4,
+      "updated_at": "2026-12-02T18:53:45+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Snowpark Container Services"
+      ],
+      "created_at": "2026-11-24T20:43:24.893000+00:00",
+      "duration_minutes": 89.4,
+      "incident_id": "yhdf5phs87rv",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-11-24T22:12:48.893000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/jwd3wzfb5phs",
+      "status": "postmortem",
+      "title": "INC20000372",
+      "update_count": 6,
+      "updated_at": "2026-12-03T04:29:11.834000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-11-28T15:30:21.011000+00:00",
+      "duration_minutes": 6311.5,
+      "incident_id": "028bbnwt1p52",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-03T00:41:49.589000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/8gnhykvbr6sg",
+      "status": "resolved",
+      "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen",
+      "update_count": 20,
+      "updated_at": "2026-12-03T00:41:49.620000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-02T06:47:26.660000+00:00",
+      "duration_minutes": 572.2,
+      "incident_id": "5ypjlh182j89",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-02T16:19:38.398000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/wy365lhqj8y3",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Claro Colombia",
+      "update_count": 6,
+      "updated_at": "2026-12-02T16:19:38.425000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-01T23:36:54.832000+00:00",
+      "duration_minutes": 860.8,
+      "incident_id": "k3ntf546yxkt",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-02T13:57:44.722000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/rh86c2g8sy1b",
+      "status": "resolved",
+      "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico",
+      "update_count": 13,
+      "updated_at": "2026-12-02T13:57:44.746000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Calling (Inbound/Outbound)"
+      ],
+      "created_at": "2026-12-01T12:45:29.609000+00:00",
+      "duration_minutes": 2170.5,
+      "incident_id": "61klsh4c16ts",
+      "provider_id": "zoom",
+      "provider_name": "Zoom",
+      "resolved_at": "2026-12-03T00:56:02.349000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/bl75vnhj3bjz",
+      "status": "resolved",
+      "title": "Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China",
+      "update_count": 4,
+      "updated_at": "2026-12-03T00:56:02.371000+00:00"
+    }
+  ],
+  "date": "2026-12-03",
+  "new": [
+    {
+      "category": "cdn",
+      "components": [
+        "Pages",
+        "Workers Builds"
+      ],
+      "created_at": "2026-12-02T22:46:05.811000+00:00",
+      "duration_minutes": null,
+      "incident_id": "8jwcgfoyvpej",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-02T02:30:00+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/8jwcgfoyvpej",
+      "status": "resolved",
+      "title": "Cloudflare Pages and Workers Builds Outage",
+      "update_count": 1,
+      "updated_at": "2026-12-02T23:08:40.335000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Network"
+      ],
+      "created_at": "2026-12-02T18:57:36.914000+00:00",
+      "duration_minutes": null,
+      "incident_id": "90i6uc320kvj",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
+      "status": "monitoring",
+      "title": "Network Performance Issues in Dallas\u2013Fort Worth",
+      "update_count": 3,
+      "updated_at": "2026-12-02T19:48:04.087000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Webhooks",
+        "Issues",
+        "Pull Requests",
+        "Actions"
+      ],
+      "created_at": "2026-12-02T16:26:01.677000+00:00",
+      "duration_minutes": 265.4,
+      "incident_id": "121bhnw0ptrb",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-02T20:51:24.527000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/1vhl5mtky7g3",
+      "status": "resolved",
+      "title": "Incident with Webhooks and Actions",
+      "update_count": 17,
+      "updated_at": "2026-12-02T20:51:24.555000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Copilot AI Model Providers"
+      ],
+      "created_at": "2026-12-02T12:37:44.462000+00:00",
+      "duration_minutes": 15.7,
+      "incident_id": "4vb3myg6142y",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-02T12:53:24.370000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/pf9wn8kj0jh1",
+      "status": "resolved",
+      "title": "Disruption with some GitHub services",
+      "update_count": 5,
+      "updated_at": "2026-12-02T13:58:01.654000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [],
+      "created_at": "2026-12-02T22:24:24.874000+00:00",
+      "duration_minutes": 42.2,
+      "incident_id": "fz3np48rbd0h",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-02T23:06:36.421000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/y9p49lzj0f3f",
+      "status": "resolved",
+      "title": "Disruption with some GitHub services",
+      "update_count": 4,
+      "updated_at": "2026-12-02T23:06:36.535000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "MongoDB Atlas Stream Processing"
+      ],
+      "created_at": "2026-12-02T18:31:31.920000+00:00",
+      "duration_minutes": 186.2,
+      "incident_id": "j96tfhrn3z9k",
+      "provider_id": "mongodb",
+      "provider_name": "MongoDB Atlas",
+      "resolved_at": "2026-12-02T21:37:42.850000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/kjp6yp8ks1m1",
+      "status": "resolved",
+      "title": "Stream Processing in Degraded State",
+      "update_count": 3,
+      "updated_at": "2026-12-02T21:37:42.876000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "MongoDB Cloud"
+      ],
+      "created_at": "2026-12-02T17:19:38.352000+00:00",
+      "duration_minutes": 98.8,
+      "incident_id": "trnbk721cd5h",
+      "provider_id": "mongodb",
+      "provider_name": "MongoDB Atlas",
+      "resolved_at": "2026-12-02T18:58:27.820000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/kb281r3jc86n",
+      "status": "resolved",
+      "title": "Degraded Atlas Login",
+      "update_count": 5,
+      "updated_at": "2026-12-02T18:58:27.848000+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [],
+      "created_at": "2026-12-02T07:41:12+00:00",
+      "duration_minutes": 297.1,
+      "incident_id": "01M8TV6JPZPD1B5X3C7F9CG8YY",
+      "provider_id": "supabase",
+      "provider_name": "Supabase",
+      "resolved_at": "2026-12-02T12:38:21+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Image Transformation errors in us-east-1",
+      "update_count": 3,
+      "updated_at": "2026-12-02T12:38:21+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Verify Silent Network Auth",
+        "Lookup SIM Swap"
+      ],
+      "created_at": "2026-12-02T09:06:04.325000+00:00",
+      "duration_minutes": 269.2,
+      "incident_id": "8vkcf8kjgb8y",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-02T13:35:13.635000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/55f9xwxswkt5",
+      "status": "resolved",
+      "title": "Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States",
+      "update_count": 6,
+      "updated_at": "2026-12-02T13:35:13.662000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-02T07:51:46.818000+00:00",
+      "duration_minutes": 166.6,
+      "incident_id": "98gtnlv3ss9f",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-02T10:38:22.972000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/vhz6gx03xrbk",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Entel Peru",
+      "update_count": 5,
+      "updated_at": "2026-12-02T10:38:22.996000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-02T10:18:31.304000+00:00",
+      "duration_minutes": 877.7,
+      "incident_id": "hl1ycc4dr9p5",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-03T00:56:15.715000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/xzzcxt21qznq",
+      "status": "resolved",
+      "title": "SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia",
+      "update_count": 9,
+      "updated_at": "2026-12-03T00:56:15.742000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, APAC"
+      ],
+      "created_at": "2026-12-02T19:02:45.803000+00:00",
+      "duration_minutes": 172.3,
+      "incident_id": "sblmb84k3hgw",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-02T21:55:04.571000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/fp7gy6dmzbck",
+      "status": "resolved",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam",
+      "update_count": 4,
+      "updated_at": "2026-12-02T21:55:04.612000+00:00"
+    }
+  ],
+  "runs": 1
+}
