@@ -31,22 +31,16 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-04 07:25 UTC` &nbsp;·&nbsp; **24 new** and **11 updated** incidents &nbsp;·&nbsp; 24,314 total
+**Last ingest** &nbsp;`2026-12-04 16:20 UTC` &nbsp;·&nbsp; **13 new** and **3 updated** incidents &nbsp;·&nbsp; 24,327 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 11 |
-| Cloudflare | 7 |
-| Snowflake | 6 |
-| GitHub | 4 |
-| Grafana Cloud | 3 |
-| DigitalOcean | 1 |
-
-Most severe this run:
-
-- `critical` **GitHub** — Disruption with some GitHub services
-- `critical` **Snowflake** — INC20000211
-- `major` **Grafana Cloud** — Partial Read Path Outage For Cloud Profiles
+| Twilio | 9 |
+| Cloudflare | 3 |
+| CircleCI | 1 |
+| Sentry | 1 |
+| Zoom | 1 |
+| Grafana Cloud | 1 |
 
 <!-- STATUS:END -->
 

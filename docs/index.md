@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,314 incidents**. Updated 2026-12-04.
+Cross-vendor incident data for 25 providers. Corpus: **24,327 incidents**. Updated 2026-12-04.
 
 ## Last 30 days
 
-- Incidents recorded: **459**
-- Major or worse: **38**
+- Incidents recorded: **465**
+- Major or worse: **35**
 
 ## Reliability by provider (all time)
 
@@ -14,8 +14,8 @@ Cross-vendor incident data for 25 providers. Corpus: **24,314 incidents**. Updat
 | Atlassian | devtools | 39 | 120m | 2244m |
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
-| CircleCI | devtools | 328 | 69m | 480m |
-| Cloudflare | cdn | 6943 | 239m | 510m |
+| CircleCI | devtools | 329 | 69m | 480m |
+| Cloudflare | cdn | 6946 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 514 | 145m | 575m |
@@ -30,53 +30,34 @@ Cross-vendor incident data for 25 providers. Corpus: **24,314 incidents**. Updat
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
 | OpenAI | ai | 155 | 109m | 760m |
-| Sentry | observability | 356 | 83m | 353m |
+| Sentry | observability | 357 | 82m | 352m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11413 | 273m | 1137m |
+| Twilio | comms | 11420 | 273m | 1138m |
 | Vercel | paas | 400 | 72m | 359m |
-| Zoom | comms | 224 | 102m | 1436m |
+| Zoom | comms | 225 | 102m | 1434m |
 
-## New since last run (24)
+## New since last run (13)
 
-- **Cloudflare** — Network Performance Issues in Helsinki (`minor`)
-- **Cloudflare** — Network Performance Issues in Dallas and Amsterdam (`minor`)
-- **Cloudflare** — Issues with Sending Email on recent workers paid accounts (`minor`)
-- **Cloudflare** — Elevated R2 and Stream Error Rates in Tel Aviv (`none`)
-- **Cloudflare** — Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues (`minor`)
-- **GitHub** — Incident with Actions (`minor`)
-- **GitHub** — Disruption with some GitHub services (`critical`)
-- **DigitalOcean** — Managed Kubernetes Worker Node Connectivity (`minor`)
-- **MongoDB Atlas** — Delays in Atlas Cluster Management Operations (`minor`)
-- **Grafana Cloud** — Grafana Cloud - Page loading errors (`minor`)
-- **Grafana Cloud** — Partial Read Path Outage For Cloud Profiles (`major`)
-- **Grafana Cloud** — Logs: Degraded performance of Alert Rules. (`minor`)
-- **Vercel** — Elevated errors purchasing .app, .dev and .com domains (`none`)
-- **Twilio** — Routing Issues with Emergency Calls in the US and Canada (`minor`)
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Tigo Guatemala (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Lebara Germany (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Telefonica Colombia (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom (`minor`)
-- **Twilio** — On Call Engineers are Investigating (`none`)
-- **Twilio** — SMS Delivery Failures from Twilio to A1 Austria (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Tigo Guatemala (`minor`)
-- **Zoom** — Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region (`minor`)
+- **Cloudflare** — Elevated R2 latency for North America region (`minor`)
+- **Cloudflare** — Cloudflare Observability Dashboard / API (`minor`)
+- **Cloudflare** — Network Performance Issues in Western North America (`minor`)
+- **CircleCI** — Issues with loading pipeline data (`minor`)
+- **Sentry** — JS Event ingestion delayed (`minor`)
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Telefonica Peru (`minor`)
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France (`minor`)
+- **Twilio** — Programmable Messaging API Errors and Latency (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Lebara France (`minor`)
+- **Twilio** — Errors Loading Flex Insights (`minor`)
+- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore (`minor`)
+- **Zoom** — Service Degradation Affecting Zoom Billing and Payments Pages (`minor`)
 
-## Updated since last run (11)
+## Updated since last run (3)
 
-- **Cloudflare** — Network Performance Issues in Dallas–Fort Worth → `resolved`
-- **Cloudflare** — Cloudflare Workers API errors during script uploads → `resolved`
-- **GitHub** — Disruption with some GitHub services → `resolved`
-- **GitHub** — Incident with Actions → `resolved`
-- **Snowflake** — INC20000337 → `postmortem`
-- **Snowflake** — INC20000336 → `postmortem`
-- **Snowflake** — INC20000319 → `postmortem`
-- **Snowflake** — INC20000290 → `postmortem`
-- **Snowflake** — INC20000217 → `postmortem`
-- **Snowflake** — INC20000211 → `postmortem`
-- **Twilio** — Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines → `resolved`
+- **Grafana Cloud** — Grafana Cloud - Page loading errors → `resolved`
+- **Twilio** — SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Lebara Germany → `resolved`
 
 ---
 
