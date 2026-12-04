@@ -244,6 +244,31 @@
   "date": "2026-12-04",
   "new": [
     {
+      "category": "devtools",
+      "components": [
+        "Pipelines & Workflows",
+        "CircleCI API",
+        "CircleCI UI",
+        "CircleCI Webhooks",
+        "CircleCI Insights",
+        "Notifications & Status Updates",
+        "Smarter Testing"
+      ],
+      "created_at": "2026-12-04T15:01:41.856000+00:00",
+      "duration_minutes": null,
+      "incident_id": "jd568lzt1ryg",
+      "provider_id": "circleci",
+      "provider_name": "CircleCI",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/24z0y8jyls4w",
+      "status": "identified",
+      "title": "Issues with loading pipeline data",
+      "update_count": 4,
+      "updated_at": "2026-12-04T16:16:44.511000+00:00"
+    },
+    {
       "category": "cdn",
       "components": [
         "Helsinki, Finland - (HEL)"
@@ -261,6 +286,64 @@
       "title": "Network Performance Issues in Helsinki",
       "update_count": 1,
       "updated_at": "2026-12-04T00:18:41.772000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Network"
+      ],
+      "created_at": "2026-12-04T12:27:49.644000+00:00",
+      "duration_minutes": null,
+      "incident_id": "7a387ufsxmo3",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-04T10:45:00+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/7a387ufsxmo3",
+      "status": "resolved",
+      "title": "Network Performance Issues in Western North America",
+      "update_count": 1,
+      "updated_at": "2026-12-04T12:59:53.241000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "R2"
+      ],
+      "created_at": "2026-12-04T15:36:29.188000+00:00",
+      "duration_minutes": null,
+      "incident_id": "9g6zesv79jq6",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
+      "status": "investigating",
+      "title": "Elevated R2 latency for North America region",
+      "update_count": 1,
+      "updated_at": "2026-12-04T15:44:46.500000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Dashboard",
+        "API"
+      ],
+      "created_at": "2026-12-04T12:52:37.861000+00:00",
+      "duration_minutes": 156.8,
+      "incident_id": "d8gph0w0uzdx",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-04T15:29:24.963000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx",
+      "status": "resolved",
+      "title": "Cloudflare Observability Dashboard / API",
+      "update_count": 2,
+      "updated_at": "2026-12-04T15:29:24.963000+00:00"
     },
     {
       "category": "cdn",
@@ -475,6 +558,25 @@
       "updated_at": "2026-12-03T19:52:19.658000+00:00"
     },
     {
+      "category": "observability",
+      "components": [
+        "US Error Ingestion"
+      ],
+      "created_at": "2026-12-04T09:42:07.688000+00:00",
+      "duration_minutes": 17.1,
+      "incident_id": "9h4pyysfk8k4",
+      "provider_id": "sentry",
+      "provider_name": "Sentry",
+      "resolved_at": "2026-12-04T09:59:10.939000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/45qn8g27zx8y",
+      "status": "resolved",
+      "title": "JS Event ingestion delayed",
+      "update_count": 2,
+      "updated_at": "2026-12-04T09:59:10.967000+00:00"
+    },
+    {
       "category": "comms",
       "components": [
         "SMS, Latin America"
@@ -536,6 +638,25 @@
       "components": [
         "SMS, Europe"
       ],
+      "created_at": "2026-12-04T15:57:27.181000+00:00",
+      "duration_minutes": null,
+      "incident_id": "3zvcs99dx6pg",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/0gqfwlwxl9bx",
+      "status": "identified",
+      "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+      "update_count": 2,
+      "updated_at": "2026-12-04T16:15:22.313000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
       "created_at": "2026-12-03T16:01:27.241000+00:00",
       "duration_minutes": 690.8,
       "incident_id": "4dc3f6gcrsbt",
@@ -549,6 +670,44 @@
       "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
       "update_count": 7,
       "updated_at": "2026-12-04T03:32:16.037000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-04T14:30:40.469000+00:00",
+      "duration_minutes": null,
+      "incident_id": "83bjmhsq2yj4",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/32l2pd73fvbx",
+      "status": "investigating",
+      "title": "SMS Delivery Delays from Twilio to Telefonica Peru",
+      "update_count": 2,
+      "updated_at": "2026-12-04T15:32:55.291000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, APAC"
+      ],
+      "created_at": "2026-12-04T08:07:50.901000+00:00",
+      "duration_minutes": null,
+      "incident_id": "8mbm0yphhrq3",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/zk748tk2rjhs",
+      "status": "identified",
+      "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
+      "update_count": 7,
+      "updated_at": "2026-12-04T15:45:39.610000+00:00"
     },
     {
       "category": "comms",
@@ -609,6 +768,25 @@
     },
     {
       "category": "comms",
+      "components": [
+        "Flex Insights"
+      ],
+      "created_at": "2026-12-04T09:12:12.390000+00:00",
+      "duration_minutes": 60.9,
+      "incident_id": "ls3zq9qjht8s",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T10:13:07.403000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/pq6c22ql2hxl",
+      "status": "resolved",
+      "title": "Errors Loading Flex Insights",
+      "update_count": 3,
+      "updated_at": "2026-12-04T10:13:07.433000+00:00"
+    },
+    {
+      "category": "comms",
       "components": [],
       "created_at": "2026-12-03T12:41:21.770000+00:00",
       "duration_minutes": 28.6,
@@ -642,6 +820,63 @@
       "title": "SMS Delivery Failures from Twilio to A1 Austria",
       "update_count": 6,
       "updated_at": "2026-12-03T12:00:02.047000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-04T10:42:30.485000+00:00",
+      "duration_minutes": null,
+      "incident_id": "v01wg42xzlds",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/3xfd1mpn58h1",
+      "status": "investigating",
+      "title": "SMS Delivery Delays from Twilio to Lebara France",
+      "update_count": 3,
+      "updated_at": "2026-12-04T13:43:30.148000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Programmable Messaging API"
+      ],
+      "created_at": "2026-12-04T11:51:19.446000+00:00",
+      "duration_minutes": 18.5,
+      "incident_id": "y8gwjx9vrtcm",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T12:09:49.499000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/dlt5sdzfkc4m",
+      "status": "resolved",
+      "title": "Programmable Messaging API Errors and Latency",
+      "update_count": 2,
+      "updated_at": "2026-12-04T12:09:49.527000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-04T13:40:18.063000+00:00",
+      "duration_minutes": null,
+      "incident_id": "yj5rhgrbppbq",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/jl4kw0ykdndh",
+      "status": "identified",
+      "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
+      "update_count": 4,
+      "updated_at": "2026-12-04T15:38:20.872000+00:00"
     },
     {
       "category": "comms",
@@ -697,7 +932,27 @@
       "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
       "update_count": 4,
       "updated_at": "2026-12-03T15:47:34.946000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Web Portal",
+        "Zoom Subscriptions"
+      ],
+      "created_at": "2026-12-04T09:00:54.878000+00:00",
+      "duration_minutes": 55.7,
+      "incident_id": "sj6cgwyt5p5r",
+      "provider_id": "zoom",
+      "provider_name": "Zoom",
+      "resolved_at": "2026-12-04T09:56:39.822000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/9njbq9flk6d0",
+      "status": "resolved",
+      "title": "Service Degradation Affecting Zoom Billing and Payments Pages",
+      "update_count": 3,
+      "updated_at": "2026-12-04T10:19:01.347000+00:00"
     }
   ],
-  "runs": 1
+  "runs": 2
 }
