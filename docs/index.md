@@ -1,10 +1,10 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,290 incidents**. Updated 2026-12-03.
+Cross-vendor incident data for 25 providers. Corpus: **24,314 incidents**. Updated 2026-12-04.
 
 ## Last 30 days
 
-- Incidents recorded: **456**
+- Incidents recorded: **459**
 - Major or worse: **38**
 
 ## Reliability by provider (all time)
@@ -15,17 +15,17 @@ Cross-vendor incident data for 25 providers. Corpus: **24,290 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 328 | 69m | 480m |
-| Cloudflare | cdn | 6938 | 239m | 510m |
+| Cloudflare | cdn | 6943 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
-| DigitalOcean | cloud | 513 | 145m | 575m |
+| DigitalOcean | cloud | 514 | 145m | 575m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 265 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 689 | 67m | 277m |
-| Grafana Cloud | observability | 811 | 93m | 1133m |
+| GitHub | devtools | 691 | 67m | 277m |
+| Grafana Cloud | observability | 814 | 92m | 1133m |
 | HashiCorp Cloud | devtools | 51 | 163m | 2748m |
-| MongoDB Atlas | data | 281 | 120m | 1396m |
+| MongoDB Atlas | data | 282 | 120m | 1393m |
 | Netlify | paas | 236 | 41m | 236m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
@@ -33,35 +33,50 @@ Cross-vendor incident data for 25 providers. Corpus: **24,290 incidents**. Updat
 | Sentry | observability | 356 | 83m | 353m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11403 | 273m | 1137m |
-| Vercel | paas | 399 | 72m | 360m |
-| Zoom | comms | 223 | 102m | 1438m |
+| Twilio | comms | 11413 | 273m | 1137m |
+| Vercel | paas | 400 | 72m | 359m |
+| Zoom | comms | 224 | 102m | 1436m |
 
-## New since last run (12)
+## New since last run (24)
 
-- **Cloudflare** — Network Performance Issues in Dallas–Fort Worth (`minor`)
-- **Cloudflare** — Cloudflare Pages and Workers Builds Outage (`minor`)
-- **GitHub** — Disruption with some GitHub services (`minor`)
-- **GitHub** — Incident with Webhooks and Actions (`critical`)
-- **GitHub** — Disruption with some GitHub services (`minor`)
-- **MongoDB Atlas** — Stream Processing in Degraded State (`minor`)
-- **MongoDB Atlas** — Degraded Atlas Login (`minor`)
-- **Supabase** — Image Transformation errors in us-east-1 (`minor`)
-- **Twilio** — SMS Delivery Receipt Delays from Twilio Alphanumeric Sender Type to MTS Russia (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Viettel Vietnam (`minor`)
-- **Twilio** — Silent Network Authentication (SNA) Failure Increase and Gateway API (Lookup API) Failure Increase on T-Mobile in United States (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Entel Peru (`minor`)
+- **Cloudflare** — Network Performance Issues in Helsinki (`minor`)
+- **Cloudflare** — Network Performance Issues in Dallas and Amsterdam (`minor`)
+- **Cloudflare** — Issues with Sending Email on recent workers paid accounts (`minor`)
+- **Cloudflare** — Elevated R2 and Stream Error Rates in Tel Aviv (`none`)
+- **Cloudflare** — Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues (`minor`)
+- **GitHub** — Incident with Actions (`minor`)
+- **GitHub** — Disruption with some GitHub services (`critical`)
+- **DigitalOcean** — Managed Kubernetes Worker Node Connectivity (`minor`)
+- **MongoDB Atlas** — Delays in Atlas Cluster Management Operations (`minor`)
+- **Grafana Cloud** — Grafana Cloud - Page loading errors (`minor`)
+- **Grafana Cloud** — Partial Read Path Outage For Cloud Profiles (`major`)
+- **Grafana Cloud** — Logs: Degraded performance of Alert Rules. (`minor`)
+- **Vercel** — Elevated errors purchasing .app, .dev and .com domains (`none`)
+- **Twilio** — Routing Issues with Emergency Calls in the US and Canada (`minor`)
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Tigo Guatemala (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Lebara Germany (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Telefonica Colombia (`minor`)
+- **Twilio** — SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom (`minor`)
+- **Twilio** — On Call Engineers are Investigating (`none`)
+- **Twilio** — SMS Delivery Failures from Twilio to A1 Austria (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Tigo Guatemala (`minor`)
+- **Zoom** — Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region (`minor`)
 
-## Updated since last run (8)
+## Updated since last run (11)
 
-- **Cloudflare** — Network Performance Issues in Istanbul, Turkey → `resolved`
+- **Cloudflare** — Network Performance Issues in Dallas–Fort Worth → `resolved`
 - **Cloudflare** — Cloudflare Workers API errors during script uploads → `resolved`
-- **Snowflake** — INC20000372 → `postmortem`
-- **HashiCorp Cloud** — Temporary limitations for users on Free Subscription → `resolved`
-- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender ID to MTN Yemen → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Claro Colombia → `resolved`
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Alphanumeric Senders and Short Codes to Multiple Networks in Mexico → `resolved`
-- **Zoom** — Service Degradation Affecting Zoom Phone Outbound Calls for a Subset of Users in China → `resolved`
+- **GitHub** — Disruption with some GitHub services → `resolved`
+- **GitHub** — Incident with Actions → `resolved`
+- **Snowflake** — INC20000337 → `postmortem`
+- **Snowflake** — INC20000336 → `postmortem`
+- **Snowflake** — INC20000319 → `postmortem`
+- **Snowflake** — INC20000290 → `postmortem`
+- **Snowflake** — INC20000217 → `postmortem`
+- **Snowflake** — INC20000211 → `postmortem`
+- **Twilio** — Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines → `resolved`
 
 ---
 

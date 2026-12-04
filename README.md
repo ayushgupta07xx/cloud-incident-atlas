@@ -31,21 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-03 07:00 UTC` &nbsp;·&nbsp; **12 new** and **8 updated** incidents &nbsp;·&nbsp; 24,290 total
+**Last ingest** &nbsp;`2026-12-04 07:25 UTC` &nbsp;·&nbsp; **24 new** and **11 updated** incidents &nbsp;·&nbsp; 24,314 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 7 |
-| Cloudflare | 4 |
-| GitHub | 3 |
-| MongoDB Atlas | 2 |
-| Supabase | 1 |
-| Snowflake | 1 |
+| Twilio | 11 |
+| Cloudflare | 7 |
+| Snowflake | 6 |
+| GitHub | 4 |
+| Grafana Cloud | 3 |
+| DigitalOcean | 1 |
 
 Most severe this run:
 
-- `critical` **GitHub** — Incident with Webhooks and Actions
-- `critical` **Snowflake** — INC20000372
+- `critical` **GitHub** — Disruption with some GitHub services
+- `critical` **Snowflake** — INC20000211
+- `major` **Grafana Cloud** — Partial Read Path Outage For Cloud Profiles
 
 <!-- STATUS:END -->
 
