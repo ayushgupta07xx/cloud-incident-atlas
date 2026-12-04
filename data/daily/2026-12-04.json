@@ -1,0 +1,703 @@
+{
+  "changed": [
+    {
+      "category": "cdn",
+      "components": [
+        "Network"
+      ],
+      "created_at": "2026-12-02T18:57:36.914000+00:00",
+      "duration_minutes": 1454.2,
+      "incident_id": "90i6uc320kvj",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-03T19:11:51.611000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/90i6uc320kvj",
+      "status": "resolved",
+      "title": "Network Performance Issues in Dallas\u2013Fort Worth",
+      "update_count": 4,
+      "updated_at": "2026-12-03T19:11:51.611000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Dashboard",
+        "Workers",
+        "API"
+      ],
+      "created_at": "2026-11-30T23:31:16.510000+00:00",
+      "duration_minutes": 16.5,
+      "incident_id": "zjz0mjlrqcm1",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-11-30T23:47:49.019000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/zjz0mjlrqcm1",
+      "status": "resolved",
+      "title": "Cloudflare Workers API errors during script uploads",
+      "update_count": 3,
+      "updated_at": "2026-11-30T23:47:49.019000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Actions"
+      ],
+      "created_at": "2026-11-29T03:22:08.213000+00:00",
+      "duration_minutes": 26.1,
+      "incident_id": "0fj57jwq889s",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-11-29T03:48:17.022000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/16fzv2z31r0q",
+      "status": "resolved",
+      "title": "Incident with Actions",
+      "update_count": 4,
+      "updated_at": "2026-12-03T14:50:00.276000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Copilot AI Model Providers"
+      ],
+      "created_at": "2026-12-02T12:37:44.462000+00:00",
+      "duration_minutes": 15.7,
+      "incident_id": "4vb3myg6142y",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-02T12:53:24.370000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/pf9wn8kj0jh1",
+      "status": "resolved",
+      "title": "Disruption with some GitHub services",
+      "update_count": 5,
+      "updated_at": "2026-12-03T21:31:35.373000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Virtual Warehouses",
+        "Snowpark Container Services"
+      ],
+      "created_at": "2026-11-07T02:38:51+00:00",
+      "duration_minutes": 125.5,
+      "incident_id": "6dlxq4rs00th",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-11-07T04:44:20.916000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/290fxmq7sbz1",
+      "status": "postmortem",
+      "title": "INC20000337",
+      "update_count": 4,
+      "updated_at": "2026-12-03T23:09:41.592000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Databases, Tables, and Views",
+        "Databases, Tables, and Views",
+        "Databases, Tables, and Views",
+        "Databases, Tables, and Views",
+        "Databases, Tables, and Views",
+        "Databases, Tables, and Views"
+      ],
+      "created_at": "2026-09-14T04:48:03.739000+00:00",
+      "duration_minutes": 81.1,
+      "incident_id": "8c1snlr8gskb",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-09-14T06:09:06.758000+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/l0wx56h7s2gh",
+      "status": "postmortem",
+      "title": "INC20000217",
+      "update_count": 5,
+      "updated_at": "2026-12-03T23:15:20.800000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Virtual Warehouses"
+      ],
+      "created_at": "2026-10-29T04:29:50+00:00",
+      "duration_minutes": 1287.6,
+      "incident_id": "9ssl44lx0my9",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-10-30T01:57:25.096000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/pg7wwchv5118",
+      "status": "postmortem",
+      "title": "INC20000319",
+      "update_count": 13,
+      "updated_at": "2026-12-03T23:12:04.140000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Databases, Tables, and Views"
+      ],
+      "created_at": "2026-10-19T00:26:41.540000+00:00",
+      "duration_minutes": 44.4,
+      "incident_id": "lym8hrq57fn8",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-10-19T01:11:06.040000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ckmc9hdvv4zn",
+      "status": "postmortem",
+      "title": "INC20000290",
+      "update_count": 3,
+      "updated_at": "2026-12-03T23:12:57.219000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Databases, Tables, and Views",
+        "Virtual Warehouses",
+        "Data Loading and Unloading",
+        "Applications",
+        "Snowpark Container Services",
+        "AI and ML",
+        "Organization and Account Management",
+        "Alerts and Notifications",
+        "Business Continuity"
+      ],
+      "created_at": "2026-09-09T21:53:21+00:00",
+      "duration_minutes": 118.1,
+      "incident_id": "wkhkwq8lfmb2",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-09-09T23:51:29.458000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/fzt53bjlcwhs",
+      "status": "postmortem",
+      "title": "INC20000211",
+      "update_count": 5,
+      "updated_at": "2026-12-03T19:53:12.798000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Virtual Warehouses",
+        "Virtual Warehouses",
+        "Snowpark Container Services",
+        "Snowpark Container Services"
+      ],
+      "created_at": "2026-11-06T23:32:50.982000+00:00",
+      "duration_minutes": 200.1,
+      "incident_id": "x3qhhkdr8yqw",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-11-07T02:52:54.111000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/nh3575zzxkv4",
+      "status": "postmortem",
+      "title": "INC20000336",
+      "update_count": 5,
+      "updated_at": "2026-12-03T23:08:56.839000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, APAC"
+      ],
+      "created_at": "2026-11-02T05:41:31.845000+00:00",
+      "duration_minutes": 46141.8,
+      "incident_id": "q0wmp98qd05h",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T06:43:22.134000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/tbsjgc4grpsw",
+      "status": "resolved",
+      "title": "Voice Call Failures from a Subset of Twilio Philippines Phone Numbers to Multiple Networks in Philippines",
+      "update_count": 47,
+      "updated_at": "2026-12-04T06:43:22.250000+00:00"
+    }
+  ],
+  "date": "2026-12-04",
+  "new": [
+    {
+      "category": "cdn",
+      "components": [
+        "Helsinki, Finland - (HEL)"
+      ],
+      "created_at": "2026-12-04T00:18:16.479000+00:00",
+      "duration_minutes": 1360.7,
+      "incident_id": "2t8v134lo6g8",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-04T22:59:00+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/2t8v134lo6g8",
+      "status": "resolved",
+      "title": "Network Performance Issues in Helsinki",
+      "update_count": 1,
+      "updated_at": "2026-12-04T00:18:41.772000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Workers"
+      ],
+      "created_at": "2026-12-03T20:51:38.221000+00:00",
+      "duration_minutes": 6.9,
+      "incident_id": "d9zakjmbx6h6",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-03T20:58:33.406000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/d9zakjmbx6h6",
+      "status": "resolved",
+      "title": "Issues with Sending Email on recent workers paid accounts",
+      "update_count": 2,
+      "updated_at": "2026-12-03T20:58:33.406000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Amsterdam, Netherlands - (AMS)",
+        "Dallas, United States - (DFW)"
+      ],
+      "created_at": "2026-12-03T18:25:29.023000+00:00",
+      "duration_minutes": 450.8,
+      "incident_id": "ocom6bohjq7l",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-04T01:56:17.680000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/ocom6bohjq7l",
+      "status": "resolved",
+      "title": "Network Performance Issues in Dallas and Amsterdam",
+      "update_count": 3,
+      "updated_at": "2026-12-04T01:56:17.680000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "R2"
+      ],
+      "created_at": "2026-12-03T19:46:32.832000+00:00",
+      "duration_minutes": null,
+      "incident_id": "pjdo8v7olx8x",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-03T19:05:00+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/pjdo8v7olx8x",
+      "status": "resolved",
+      "title": "Elevated R2 and Stream Error Rates in Tel Aviv",
+      "update_count": 1,
+      "updated_at": "2026-12-03T19:46:52.090000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Cloudflare One Client",
+        "Cloudflare WAN",
+        "Cloudflare One Appliance",
+        "Tunnel"
+      ],
+      "created_at": "2026-12-03T11:12:01.506000+00:00",
+      "duration_minutes": 76.4,
+      "incident_id": "wmdkamb5j18j",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-03T12:28:26.334000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/wmdkamb5j18j",
+      "status": "resolved",
+      "title": "Cloudflare Tunnel, Cloudflare One Appliance and Cloudflare One Client Registration Issues",
+      "update_count": 3,
+      "updated_at": "2026-12-03T12:28:26.334000+00:00"
+    },
+    {
+      "category": "cloud",
+      "components": [
+        "Global",
+        "Cloud Firewall"
+      ],
+      "created_at": "2026-12-03T13:03:34.592000+00:00",
+      "duration_minutes": null,
+      "incident_id": "xwt4pl9m092s",
+      "provider_id": "digitalocean",
+      "provider_name": "DigitalOcean",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/v5c1nmrzf8v3",
+      "status": "monitoring",
+      "title": "Managed Kubernetes Worker Node Connectivity",
+      "update_count": 2,
+      "updated_at": "2026-12-03T19:16:36.140000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Copilot AI Model Providers"
+      ],
+      "created_at": "2026-12-03T11:29:40.634000+00:00",
+      "duration_minutes": 28.3,
+      "incident_id": "1hp0szvgfvx1",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-03T11:57:58.987000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/44r0zc0cdyxh",
+      "status": "resolved",
+      "title": "Disruption with some GitHub services",
+      "update_count": 7,
+      "updated_at": "2026-12-03T11:57:59.011000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Actions"
+      ],
+      "created_at": "2026-12-04T01:00:28.085000+00:00",
+      "duration_minutes": 89.7,
+      "incident_id": "v78mpshn6902",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-04T02:30:11.506000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ty2lj8g7ps5q",
+      "status": "resolved",
+      "title": "Incident with Actions",
+      "update_count": 7,
+      "updated_at": "2026-12-04T02:30:11.534000+00:00"
+    },
+    {
+      "category": "observability",
+      "components": [],
+      "created_at": "2026-12-04T00:00:16.180000+00:00",
+      "duration_minutes": null,
+      "incident_id": "0sk9q611b3gm",
+      "provider_id": "grafana",
+      "provider_name": "Grafana Cloud",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/htbhywsh92kj",
+      "status": "investigating",
+      "title": "Grafana Cloud - Page loading errors",
+      "update_count": 1,
+      "updated_at": "2026-12-04T00:11:25.991000+00:00"
+    },
+    {
+      "category": "observability",
+      "components": [
+        "AWS US East (VA) - prod-us-east-3"
+      ],
+      "created_at": "2026-12-03T20:53:22.701000+00:00",
+      "duration_minutes": 25.5,
+      "incident_id": "12dbhc8pn8ky",
+      "provider_id": "grafana",
+      "provider_name": "Grafana Cloud",
+      "resolved_at": "2026-12-03T21:18:54.222000+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/dz62pfrry836",
+      "status": "resolved",
+      "title": "Partial Read Path Outage For Cloud Profiles",
+      "update_count": 3,
+      "updated_at": "2026-12-03T21:18:54.246000+00:00"
+    },
+    {
+      "category": "observability",
+      "components": [
+        "GCP US Central - prod-us-central-0"
+      ],
+      "created_at": "2026-12-03T15:19:28.466000+00:00",
+      "duration_minutes": 58.4,
+      "incident_id": "ngf5pjbzldbh",
+      "provider_id": "grafana",
+      "provider_name": "Grafana Cloud",
+      "resolved_at": "2026-12-03T16:17:51.405000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/9dnd6g88gl16",
+      "status": "resolved",
+      "title": "Logs: Degraded performance of Alert Rules.",
+      "update_count": 3,
+      "updated_at": "2026-12-03T16:17:51.426000+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "MongoDB Cloud"
+      ],
+      "created_at": "2026-12-03T15:56:07.996000+00:00",
+      "duration_minutes": 236.2,
+      "incident_id": "35s563pmhwvc",
+      "provider_id": "mongodb",
+      "provider_name": "MongoDB Atlas",
+      "resolved_at": "2026-12-03T19:52:19.635000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/7ph31wqblrh7",
+      "status": "resolved",
+      "title": "Delays in Atlas Cluster Management Operations",
+      "update_count": 5,
+      "updated_at": "2026-12-03T19:52:19.658000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-03T13:41:46.033000+00:00",
+      "duration_minutes": 725.2,
+      "incident_id": "18j2zrfpxpvm",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T01:46:57.410000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/cxc79lxyrz0s",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+      "update_count": 6,
+      "updated_at": "2026-12-04T01:46:57.434000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-03T14:34:48.832000+00:00",
+      "duration_minutes": 187.7,
+      "incident_id": "2hsyny07kd5g",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-03T17:42:30.663000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/y4t028zdbpr4",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Telefonica Colombia",
+      "update_count": 4,
+      "updated_at": "2026-12-03T17:42:30.686000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-03T07:41:03.301000+00:00",
+      "duration_minutes": 143.2,
+      "incident_id": "2x897fd55bv9",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-03T10:04:17.504000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/5w95ylfjfpys",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Tigo Guatemala",
+      "update_count": 4,
+      "updated_at": "2026-12-03T10:04:17.540000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-03T16:01:27.241000+00:00",
+      "duration_minutes": 690.8,
+      "incident_id": "4dc3f6gcrsbt",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T03:32:16.009000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ygwpgqbh92sw",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in France",
+      "update_count": 7,
+      "updated_at": "2026-12-04T03:32:16.037000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-03T16:55:14.730000+00:00",
+      "duration_minutes": null,
+      "incident_id": "fgdrpf1bnjh1",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/75v7w67ks461",
+      "status": "monitoring",
+      "title": "SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom",
+      "update_count": 6,
+      "updated_at": "2026-12-04T05:50:57.294000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-03T18:14:48.737000+00:00",
+      "duration_minutes": null,
+      "incident_id": "gxbmpdd7hg6q",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/8lzqflgz0vgm",
+      "status": "monitoring",
+      "title": "SMS Delivery Delays from Twilio to Lebara Germany",
+      "update_count": 7,
+      "updated_at": "2026-12-04T05:50:23.849000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "PSTN"
+      ],
+      "created_at": "2026-12-03T13:26:44.476000+00:00",
+      "duration_minutes": 918.7,
+      "incident_id": "lbbq2yyw2mw2",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T04:45:26.536000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/zr93qdpxsrng",
+      "status": "resolved",
+      "title": "Routing Issues with Emergency Calls in the US and Canada",
+      "update_count": 6,
+      "updated_at": "2026-12-04T04:45:26.652000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [],
+      "created_at": "2026-12-03T12:41:21.770000+00:00",
+      "duration_minutes": 28.6,
+      "incident_id": "m81xp3xxn1pn",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-03T13:10:00.256000+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": "https://stspg.io/9qfrvjk0rmvh",
+      "status": "resolved",
+      "title": "On Call Engineers are Investigating",
+      "update_count": 2,
+      "updated_at": "2026-12-03T13:10:00.283000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-03T08:09:47.923000+00:00",
+      "duration_minutes": 230.2,
+      "incident_id": "t2fd6zvbtr80",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-03T12:00:02.010000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/wryc5tyxm74r",
+      "status": "resolved",
+      "title": "SMS Delivery Failures from Twilio to A1 Austria",
+      "update_count": 6,
+      "updated_at": "2026-12-03T12:00:02.047000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-03T18:19:47.821000+00:00",
+      "duration_minutes": 350.7,
+      "incident_id": "ynhhctd2h83b",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-04T00:10:31.443000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/q91gtmbf96rt",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio Alphanumeric Sender Type to Africell Angola",
+      "update_count": 5,
+      "updated_at": "2026-12-04T00:10:31.473000+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [],
+      "created_at": "2026-12-01T19:00:00+00:00",
+      "duration_minutes": 0.0,
+      "incident_id": "qmwv4z7cdkq8",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "resolved_at": "2026-12-01T19:00:00+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": "https://stspg.io/0ml4wy8vyppr",
+      "status": "resolved",
+      "title": "Elevated errors purchasing .app, .dev and .com domains",
+      "update_count": 1,
+      "updated_at": "2026-12-03T15:35:20.373000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Calling (Inbound/Outbound)"
+      ],
+      "created_at": "2026-12-03T14:06:39.416000+00:00",
+      "duration_minutes": 100.9,
+      "incident_id": "84spswllgdxr",
+      "provider_id": "zoom",
+      "provider_name": "Zoom",
+      "resolved_at": "2026-12-03T15:47:34.919000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/1p78yn3v4n4q",
+      "status": "resolved",
+      "title": "Service Degradation Affecting Zoom Phone Inbound and Outbound Calls in Colombia region",
+      "update_count": 4,
+      "updated_at": "2026-12-03T15:47:34.946000+00:00"
+    }
+  ],
+  "runs": 1
+}
