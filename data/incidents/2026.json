@@ -122491,7 +122491,7 @@
     "status": "resolved",
     "title": "Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot",
     "update_count": 7,
-    "updated_at": "2026-11-10T00:05:52.370000+00:00"
+    "updated_at": "2026-12-04T18:40:34.706000+00:00"
   },
   {
     "category": "comms",
@@ -127289,7 +127289,7 @@
     "status": "resolved",
     "title": "MAI Code 2 Degredation",
     "update_count": 3,
-    "updated_at": "2026-11-25T12:03:55.281000+00:00"
+    "updated_at": "2026-12-05T00:42:10.714000+00:00"
   },
   {
     "category": "comms",
@@ -129657,18 +129657,18 @@
       "Voice, APAC"
     ],
     "created_at": "2026-12-04T08:07:50.901000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 1315.6,
     "incident_id": "8mbm0yphhrq3",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-05T06:03:25.167000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/zk748tk2rjhs",
-    "status": "identified",
-    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore",
-    "update_count": 7,
-    "updated_at": "2026-12-04T15:45:39.610000+00:00"
+    "status": "resolved",
+    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore",
+    "update_count": 11,
+    "updated_at": "2026-12-05T06:03:25.193000+00:00"
   },
   {
     "category": "comms",
@@ -129734,18 +129734,18 @@
       "SMS, Europe"
     ],
     "created_at": "2026-12-04T10:42:30.485000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 788.1,
     "incident_id": "v01wg42xzlds",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-04T23:50:34.785000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/3xfd1mpn58h1",
-    "status": "investigating",
+    "status": "resolved",
     "title": "SMS Delivery Delays from Twilio to Lebara France",
-    "update_count": 3,
-    "updated_at": "2026-12-04T13:43:30.148000+00:00"
+    "update_count": 6,
+    "updated_at": "2026-12-04T23:50:34.812000+00:00"
   },
   {
     "category": "comms",
@@ -129821,8 +129821,8 @@
     "shortlink": "https://stspg.io/jl4kw0ykdndh",
     "status": "identified",
     "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France",
-    "update_count": 4,
-    "updated_at": "2026-12-04T15:38:20.872000+00:00"
+    "update_count": 8,
+    "updated_at": "2026-12-05T20:54:28.488000+00:00"
   },
   {
     "category": "comms",
@@ -129830,18 +129830,18 @@
       "SMS, Latin America"
     ],
     "created_at": "2026-12-04T14:30:40.469000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 452.8,
     "incident_id": "83bjmhsq2yj4",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-04T22:03:30.701000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/32l2pd73fvbx",
-    "status": "investigating",
-    "title": "SMS Delivery Delays from Twilio to Telefonica Peru",
-    "update_count": 2,
-    "updated_at": "2026-12-04T15:32:55.291000+00:00"
+    "status": "resolved",
+    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+    "update_count": 9,
+    "updated_at": "2026-12-04T22:03:30.735000+00:00"
   },
   {
     "category": "devtools",
@@ -129855,18 +129855,18 @@
       "Smarter Testing"
     ],
     "created_at": "2026-12-04T15:01:41.856000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 593.2,
     "incident_id": "jd568lzt1ryg",
     "provider_id": "circleci",
     "provider_name": "CircleCI",
-    "resolved_at": null,
+    "resolved_at": "2026-12-05T00:54:52.689000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/24z0y8jyls4w",
-    "status": "identified",
+    "status": "resolved",
     "title": "Issues with loading pipeline data",
-    "update_count": 4,
-    "updated_at": "2026-12-04T16:16:44.511000+00:00"
+    "update_count": 17,
+    "updated_at": "2026-12-05T00:54:52.717000+00:00"
   },
   {
     "category": "cdn",
@@ -129874,18 +129874,18 @@
       "R2"
     ],
     "created_at": "2026-12-04T15:36:29.188000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 257.8,
     "incident_id": "9g6zesv79jq6",
     "provider_id": "cloudflare",
     "provider_name": "Cloudflare",
-    "resolved_at": null,
+    "resolved_at": "2026-12-04T19:54:18.077000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://www.cloudflarestatus.com/incidents/9g6zesv79jq6",
-    "status": "investigating",
+    "status": "resolved",
     "title": "Elevated R2 latency for North America region",
-    "update_count": 1,
-    "updated_at": "2026-12-04T15:44:46.500000+00:00"
+    "update_count": 3,
+    "updated_at": "2026-12-04T19:54:18.077000+00:00"
   },
   {
     "category": "comms",
@@ -129893,17 +129893,206 @@
       "SMS, Europe"
     ],
     "created_at": "2026-12-04T15:57:27.181000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 422.9,
     "incident_id": "3zvcs99dx6pg",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-04T23:00:21.104000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/0gqfwlwxl9bx",
+    "status": "resolved",
+    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
+    "update_count": 5,
+    "updated_at": "2026-12-04T23:00:21.140000+00:00"
+  },
+  {
+    "category": "ai",
+    "components": [],
+    "created_at": "2026-12-04T19:10:39+00:00",
+    "duration_minutes": null,
+    "incident_id": "01M917EE0Y1DMFPWYC5PNV4KP1",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "resolved_at": null,
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": null,
+    "status": "monitoring",
+    "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+    "update_count": 2,
+    "updated_at": "2026-12-04T19:40:22+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Voice, Europe"
+    ],
+    "created_at": "2026-12-04T21:57:28.057000+00:00",
+    "duration_minutes": 252.1,
+    "incident_id": "sxlg5n9zm5n4",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-05T02:09:32.927000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/zc4pqvvgk91v",
+    "status": "resolved",
+    "title": "Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania",
+    "update_count": 9,
+    "updated_at": "2026-12-05T02:09:32.957000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Workers"
+    ],
+    "created_at": "2026-12-04T22:39:46.603000+00:00",
+    "duration_minutes": 60.0,
+    "incident_id": "8xps7rlanp4j",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-04T23:39:46.574000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/8xps7rlanp4j",
+    "status": "resolved",
+    "title": "Workers for Platforms deploy errors in Wrangler",
+    "update_count": 3,
+    "updated_at": "2026-12-04T23:39:46.574000+00:00"
+  },
+  {
+    "category": "ai",
+    "components": [],
+    "created_at": "2026-12-04T22:46:18+00:00",
+    "duration_minutes": 1234.1,
+    "incident_id": "01M91KSA0G2CSC3N9HSRBXSWJC",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "resolved_at": "2026-12-05T19:20:24+00:00",
+    "severity": "major",
+    "severity_rank": 2,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "Elevated error rates in the Agents API",
+    "update_count": 5,
+    "updated_at": "2026-12-05T19:20:24+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "PSTN"
+    ],
+    "created_at": "2026-12-04T23:10:05.921000+00:00",
+    "duration_minutes": 89.3,
+    "incident_id": "662d5018vbn2",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-05T00:39:23.302000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/97xhbf0s3vyf",
+    "status": "resolved",
+    "title": "Voice API Errors Modifying Calls",
+    "update_count": 4,
+    "updated_at": "2026-12-05T00:39:23.332000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Zoom AICW"
+    ],
+    "created_at": "2026-12-05T02:44:01.454000+00:00",
+    "duration_minutes": 17.6,
+    "incident_id": "9ngjwvlryh3r",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-05T03:01:38.256000+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": "https://stspg.io/zh2dyzz43jt4",
+    "status": "resolved",
+    "title": "Service Degradation Affecting Zoom AI Suite Website",
+    "update_count": 2,
+    "updated_at": "2026-12-05T03:01:38.286000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Latin America"
+    ],
+    "created_at": "2026-12-05T03:51:41.487000+00:00",
+    "duration_minutes": null,
+    "incident_id": "ycwqz0sbrgzm",
     "provider_id": "twilio",
     "provider_name": "Twilio",
     "resolved_at": null,
     "severity": "minor",
     "severity_rank": 1,
-    "shortlink": "https://stspg.io/0gqfwlwxl9bx",
-    "status": "identified",
-    "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany",
-    "update_count": 2,
-    "updated_at": "2026-12-04T16:15:22.313000+00:00"
+    "shortlink": "https://stspg.io/w9hw7qv8zs8r",
+    "status": "monitoring",
+    "title": "SMS Delivery Failures from Twilio to Telefonica Peru",
+    "update_count": 9,
+    "updated_at": "2026-12-05T16:29:33.200000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Middle East & Africa"
+    ],
+    "created_at": "2026-12-05T13:24:51.176000+00:00",
+    "duration_minutes": 208.0,
+    "incident_id": "6bh4gmrdvv6c",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-05T16:52:49.859000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/yl0jw8bnkpqj",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to MTN Nigeria",
+    "update_count": 4,
+    "updated_at": "2026-12-05T16:52:49.891000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Pages",
+      "Workers Builds",
+      "Workflows"
+    ],
+    "created_at": "2026-12-05T14:08:13.437000+00:00",
+    "duration_minutes": 167.8,
+    "incident_id": "u03uuo520xhp",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-05T16:55:59.759000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/u03uuo520xhp",
+    "status": "resolved",
+    "title": "Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM",
+    "update_count": 3,
+    "updated_at": "2026-12-05T16:55:59.759000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Dar es Salaam, Tanzania - (DAR)",
+      "R2"
+    ],
+    "created_at": "2026-12-05T15:58:01.904000+00:00",
+    "duration_minutes": 15.0,
+    "incident_id": "hy3lj647bygg",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-05T16:13:01.257000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/hy3lj647bygg",
+    "status": "resolved",
+    "title": "Elevated R2 error rates in Dar es Salaam",
+    "update_count": 3,
+    "updated_at": "2026-12-05T16:13:01.257000+00:00"
   }
 ]
