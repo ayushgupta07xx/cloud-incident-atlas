@@ -4,8 +4,8 @@
 
 | Provider | Category | Incidents | Median MTTR | p90 MTTR | Longest |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Twilio | comms | 11420 | 4.5h | 19.0h | 1174.9h |
-| Cloudflare | cdn | 6946 | 4.0h | 8.5h | 5350.4h |
+| Twilio | comms | 11424 | 4.5h | 19.0h | 1174.9h |
+| Cloudflare | cdn | 6949 | 4.0h | 8.5h | 5350.4h |
 | Grafana Cloud | observability | 814 | 1.5h | 18.9h | 2571.2h |
 | GitHub | devtools | 691 | 1.1h | 4.6h | 62.0h |
 | DigitalOcean | cloud | 514 | 2.4h | 9.6h | 304.2h |
@@ -18,9 +18,9 @@
 | Elastic Cloud | observability | 265 | 3.2h | 24.4h | 708.5h |
 | Netlify | paas | 236 | 41m | 3.9h | 347.3h |
 | Discord | comms | 228 | 56m | 4.9h | 664.8h |
-| Zoom | comms | 225 | 1.7h | 23.9h | 1944.0h |
+| Zoom | comms | 226 | 1.7h | 23.9h | 1944.0h |
 | Snowflake | data | 218 | 2.0h | 10.0h | 1844.0h |
-| OpenAI | ai | 155 | 1.8h | 12.7h | 93.5h |
+| OpenAI | ai | 157 | 1.8h | 13.0h | 93.5h |
 | Datadog | observability | 128 | 1.2h | 3.7h | 49.9h |
 | New Relic | observability | 112 | 1.0h | 5.1h | 52.3h |
 | Amazon Web Services | cloud | 97 | — | — | — |
@@ -34,10 +34,10 @@
 
 | Category | Providers | Incidents | Major or worse |
 | --- | ---: | ---: | ---: |
-| ai | 1 | 155 | 20 |
-| cdn | 1 | 6946 | 148 |
+| ai | 1 | 157 | 21 |
+| cdn | 1 | 6949 | 148 |
 | cloud | 4 | 620 | 37 |
-| comms | 3 | 11873 | 123 |
+| comms | 3 | 11878 | 123 |
 | data | 3 | 769 | 282 |
 | devtools | 5 | 1179 | 256 |
 | observability | 5 | 1676 | 598 |

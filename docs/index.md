@@ -1,10 +1,10 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,327 incidents**. Updated 2026-12-04.
+Cross-vendor incident data for 25 providers. Corpus: **24,337 incidents**. Updated 2026-12-05.
 
 ## Last 30 days
 
-- Incidents recorded: **465**
+- Incidents recorded: **455**
 - Major or worse: **35**
 
 ## Reliability by provider (all time)
@@ -14,8 +14,8 @@ Cross-vendor incident data for 25 providers. Corpus: **24,327 incidents**. Updat
 | Atlassian | devtools | 39 | 120m | 2244m |
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
-| CircleCI | devtools | 329 | 69m | 480m |
-| Cloudflare | cdn | 6946 | 239m | 510m |
+| CircleCI | devtools | 329 | 70m | 481m |
+| Cloudflare | cdn | 6949 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 514 | 145m | 575m |
@@ -29,35 +29,38 @@ Cross-vendor incident data for 25 providers. Corpus: **24,327 incidents**. Updat
 | Netlify | paas | 236 | 41m | 236m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
-| OpenAI | ai | 155 | 109m | 760m |
+| OpenAI | ai | 157 | 110m | 782m |
 | Sentry | observability | 357 | 82m | 352m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11420 | 273m | 1138m |
+| Twilio | comms | 11424 | 273m | 1138m |
 | Vercel | paas | 400 | 72m | 359m |
-| Zoom | comms | 225 | 102m | 1434m |
+| Zoom | comms | 226 | 101m | 1432m |
 
-## New since last run (13)
+## New since last run (10)
 
-- **Cloudflare** — Elevated R2 latency for North America region (`minor`)
-- **Cloudflare** — Cloudflare Observability Dashboard / API (`minor`)
-- **Cloudflare** — Network Performance Issues in Western North America (`minor`)
-- **CircleCI** — Issues with loading pipeline data (`minor`)
-- **Sentry** — JS Event ingestion delayed (`minor`)
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Telefonica Peru (`minor`)
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France (`minor`)
-- **Twilio** — Programmable Messaging API Errors and Latency (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Lebara France (`minor`)
-- **Twilio** — Errors Loading Flex Insights (`minor`)
-- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to SingTel Singapore (`minor`)
-- **Zoom** — Service Degradation Affecting Zoom Billing and Payments Pages (`minor`)
+- **Cloudflare** — Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM (`minor`)
+- **Cloudflare** — Elevated R2 error rates in Dar es Salaam (`minor`)
+- **Cloudflare** — Workers for Platforms deploy errors in Wrangler (`minor`)
+- **OpenAI** — Elevated error rates in the Agents API (`major`)
+- **OpenAI** — Intermittent errors starting and resuming Codex Cloud tasks (`none`)
+- **Twilio** — SMS Delivery Delays from Twilio to MTN Nigeria (`minor`)
+- **Twilio** — SMS Delivery Failures from Twilio to Telefonica Peru (`minor`)
+- **Twilio** — Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania (`minor`)
+- **Twilio** — Voice API Errors Modifying Calls (`minor`)
+- **Zoom** — Service Degradation Affecting Zoom AI Suite Website (`none`)
 
-## Updated since last run (3)
+## Updated since last run (9)
 
-- **Grafana Cloud** — Grafana Cloud - Page loading errors → `resolved`
-- **Twilio** — SMS Delivery Delays and Failures from Twilio to Lebara United Kingdom → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Lebara Germany → `resolved`
+- **Cloudflare** — Elevated R2 latency for North America region → `resolved`
+- **GitHub** — MAI Code 2 Degredation → `resolved`
+- **GitHub** — Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot → `resolved`
+- **CircleCI** — Issues with loading pipeline data → `resolved`
+- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Lebara France → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany → `resolved`
+- **Twilio** — SMS Delivery Failures from Twilio to Telefonica Peru → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France → `identified`
 
 ---
 

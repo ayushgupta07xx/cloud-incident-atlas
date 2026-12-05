@@ -31,16 +31,21 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-04 16:20 UTC` &nbsp;·&nbsp; **13 new** and **3 updated** incidents &nbsp;·&nbsp; 24,327 total
+**Last ingest** &nbsp;`2026-12-05 21:20 UTC` &nbsp;·&nbsp; **10 new** and **9 updated** incidents &nbsp;·&nbsp; 24,337 total
 
 | Provider | Incidents |
 | --- | ---: |
 | Twilio | 9 |
-| Cloudflare | 3 |
-| CircleCI | 1 |
-| Sentry | 1 |
+| Cloudflare | 4 |
+| OpenAI | 2 |
+| GitHub | 2 |
 | Zoom | 1 |
-| Grafana Cloud | 1 |
+| CircleCI | 1 |
+
+Most severe this run:
+
+- `major` **OpenAI** — Elevated error rates in the Agents API
+- `major` **GitHub** — Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot
 
 <!-- STATUS:END -->
 
