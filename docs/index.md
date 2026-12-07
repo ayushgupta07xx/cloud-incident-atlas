@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,337 incidents**. Updated 2026-12-05.
+Cross-vendor incident data for 25 providers. Corpus: **24,348 incidents**. Updated 2026-12-07.
 
 ## Last 30 days
 
-- Incidents recorded: **455**
-- Major or worse: **35**
+- Incidents recorded: **436**
+- Major or worse: **34**
 
 ## Reliability by provider (all time)
 
@@ -15,10 +15,10 @@ Cross-vendor incident data for 25 providers. Corpus: **24,337 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 329 | 70m | 481m |
-| Cloudflare | cdn | 6949 | 239m | 510m |
+| Cloudflare | cdn | 6951 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
-| DigitalOcean | cloud | 514 | 145m | 575m |
+| DigitalOcean | cloud | 514 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 265 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
@@ -29,38 +29,36 @@ Cross-vendor incident data for 25 providers. Corpus: **24,337 incidents**. Updat
 | Netlify | paas | 236 | 41m | 236m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 69 | 107m | 340m |
-| OpenAI | ai | 157 | 110m | 782m |
+| OpenAI | ai | 160 | 110m | 777m |
 | Sentry | observability | 357 | 82m | 352m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11424 | 273m | 1138m |
+| Twilio | comms | 11430 | 273m | 1140m |
 | Vercel | paas | 400 | 72m | 359m |
 | Zoom | comms | 226 | 101m | 1432m |
 
-## New since last run (10)
+## New since last run (11)
 
-- **Cloudflare** — Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM (`minor`)
-- **Cloudflare** — Elevated R2 error rates in Dar es Salaam (`minor`)
-- **Cloudflare** — Workers for Platforms deploy errors in Wrangler (`minor`)
-- **OpenAI** — Elevated error rates in the Agents API (`major`)
-- **OpenAI** — Intermittent errors starting and resuming Codex Cloud tasks (`none`)
-- **Twilio** — SMS Delivery Delays from Twilio to MTN Nigeria (`minor`)
-- **Twilio** — SMS Delivery Failures from Twilio to Telefonica Peru (`minor`)
-- **Twilio** — Voice Call Failures between a Subset of Twilio Phone Numbers and Multiple Networks in Romania (`minor`)
-- **Twilio** — Voice API Errors Modifying Calls (`minor`)
-- **Zoom** — Service Degradation Affecting Zoom AI Suite Website (`none`)
+- **Cloudflare** — Elevated R2 errors in Tel Aviv region (`minor`)
+- **Cloudflare** — Elevated R2 errors for buckets in Western North America (`minor`)
+- **OpenAI** — Elevated errors with ChatGPT conversations (`minor`)
+- **OpenAI** — Delayed sign-in verification in ChatGPT (`minor`)
+- **OpenAI** — Elevated errors in ChatGPT conversations (`minor`)
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Romania (`minor`)
+- **Twilio** — New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to BSNL India (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Airtel Nigeria (`minor`)
+- **Twilio** — Voice Call Failures and Post Dial Delay From a Subset of Twilio Phone Numbers to T-Mobile United States (`minor`)
+- **Twilio** — Issue Preventing Account-Related Emails (`minor`)
 
-## Updated since last run (9)
+## Updated since last run (6)
 
-- **Cloudflare** — Elevated R2 latency for North America region → `resolved`
-- **GitHub** — MAI Code 2 Degredation → `resolved`
-- **GitHub** — Degraded availability for GPT-5.3 Codex and GPT-5.6 models in Copilot → `resolved`
-- **CircleCI** — Issues with loading pipeline data → `resolved`
-- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Singapore → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Lebara France → `resolved`
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Telekom Germany → `resolved`
+- **GitHub** — Temporary degradation of Copilot Connectors (Preview) → `resolved`
+- **GitHub** — Disruption with Email Delivery → `resolved`
+- **DigitalOcean** — Managed Kubernetes Worker Node Connectivity → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France → `resolved`
 - **Twilio** — SMS Delivery Failures from Twilio to Telefonica Peru → `resolved`
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Bouygues Telecom France → `identified`
+- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Egypt → `identified`
 
 ---
 
