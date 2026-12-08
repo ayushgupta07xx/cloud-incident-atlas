@@ -31,15 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-07 15:43 UTC` &nbsp;·&nbsp; **11 new** and **6 updated** incidents &nbsp;·&nbsp; 24,348 total
+**Last ingest** &nbsp;`2026-12-08 21:34 UTC` &nbsp;·&nbsp; **18 new** and **13 updated** incidents &nbsp;·&nbsp; 24,366 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 9 |
+| Twilio | 11 |
+| Cloudflare | 6 |
+| GitHub | 5 |
 | OpenAI | 3 |
-| Cloudflare | 2 |
-| GitHub | 2 |
-| DigitalOcean | 1 |
+| Grafana Cloud | 2 |
+| Netlify | 2 |
+
+Most severe this run:
+
+- `critical` **GitHub** — Disruption with GitHub Actions
+- `critical` **GitHub** — Investigating degraded experiences across GitHub products
+- `critical` **Snowflake** — INC20000369
 
 <!-- STATUS:END -->
 
