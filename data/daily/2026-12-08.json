@@ -1,0 +1,612 @@
+{
+  "changed": [
+    {
+      "category": "devtools",
+      "components": [
+        "Pipelines & Workflows",
+        "CircleCI API",
+        "CircleCI UI",
+        "CircleCI Webhooks",
+        "CircleCI Insights",
+        "Notifications & Status Updates",
+        "Smarter Testing"
+      ],
+      "created_at": "2026-12-04T15:01:41.856000+00:00",
+      "duration_minutes": 593.2,
+      "incident_id": "jd568lzt1ryg",
+      "provider_id": "circleci",
+      "provider_name": "CircleCI",
+      "resolved_at": "2026-12-05T00:54:52.689000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/24z0y8jyls4w",
+      "status": "postmortem",
+      "title": "Issues with loading pipeline data",
+      "update_count": 18,
+      "updated_at": "2026-12-08T01:08:28.599000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Copilot AI Model Providers"
+      ],
+      "created_at": "2026-12-02T12:37:44.462000+00:00",
+      "duration_minutes": 15.7,
+      "incident_id": "4vb3myg6142y",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-02T12:53:24+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/pf9wn8kj0jh1",
+      "status": "resolved",
+      "title": "Disruption with some GitHub services",
+      "update_count": 5,
+      "updated_at": "2026-12-07T16:22:08.327000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Copilot AI Model Providers"
+      ],
+      "created_at": "2026-11-24T13:44:07.213000+00:00",
+      "duration_minutes": 30.0,
+      "incident_id": "d56dzxzzlw0b",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-11-24T14:14:05.736000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/d5wbprv122kh",
+      "status": "resolved",
+      "title": "Degraded Availability for MAI Code 2 in Copilot",
+      "update_count": 6,
+      "updated_at": "2026-12-08T04:31:04.134000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Git Operations",
+        "Webhooks",
+        "API Requests",
+        "Issues",
+        "Pull Requests",
+        "Actions",
+        "Packages",
+        "Pages"
+      ],
+      "created_at": "2026-11-25T15:55:19.609000+00:00",
+      "duration_minutes": 56.9,
+      "incident_id": "qn8mfv6q5hlx",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-11-25T16:52:16.287000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/5qj9j0p5g4cr",
+      "status": "resolved",
+      "title": "Investigating degraded experiences across GitHub products",
+      "update_count": 28,
+      "updated_at": "2026-12-08T18:30:57.649000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Actions"
+      ],
+      "created_at": "2026-12-04T01:00:28.085000+00:00",
+      "duration_minutes": 89.7,
+      "incident_id": "v78mpshn6902",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-04T02:30:11.506000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ty2lj8g7ps5q",
+      "status": "resolved",
+      "title": "Incident with Actions",
+      "update_count": 7,
+      "updated_at": "2026-12-08T19:47:24.660000+00:00"
+    },
+    {
+      "category": "ai",
+      "components": [],
+      "created_at": "2026-12-04T19:10:39+00:00",
+      "duration_minutes": 4227.4,
+      "incident_id": "01M917EE0Y1DMFPWYC5PNV4KP1",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "resolved_at": "2026-12-07T17:38:05+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Intermittent errors starting and resuming Codex Cloud tasks",
+      "update_count": 3,
+      "updated_at": "2026-12-07T17:38:05+00:00"
+    },
+    {
+      "category": "ai",
+      "components": [],
+      "created_at": "2026-12-07T02:58:56+00:00",
+      "duration_minutes": 874.9,
+      "incident_id": "01M9771AXPCZWVY3RR7NRE11N6",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "resolved_at": "2026-12-07T17:33:52+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Elevated errors with ChatGPT conversations",
+      "update_count": 3,
+      "updated_at": "2026-12-07T17:33:53+00:00"
+    },
+    {
+      "category": "data",
+      "components": [
+        "Databases, Tables, and Views",
+        "Data Loading and Unloading",
+        "Applications",
+        "Snowpark Container Services",
+        "Security and Privacy Features"
+      ],
+      "created_at": "2026-11-21T06:52:33.696000+00:00",
+      "duration_minutes": 318.8,
+      "incident_id": "95brjqssx82l",
+      "provider_id": "snowflake",
+      "provider_name": "Snowflake",
+      "resolved_at": "2026-11-21T12:11:18.963000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/th9vrl6h0mpg",
+      "status": "postmortem",
+      "title": "INC20000369",
+      "update_count": 7,
+      "updated_at": "2026-12-08T10:28:22.564000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Europe"
+      ],
+      "created_at": "2026-12-07T14:41:14.657000+00:00",
+      "duration_minutes": 931.8,
+      "incident_id": "ccv96c1v4h02",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-08T06:13:02.677000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/5jy8z2wghdkn",
+      "status": "resolved",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Romania",
+      "update_count": 9,
+      "updated_at": "2026-12-08T06:13:02.710000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-07T11:42:22.437000+00:00",
+      "duration_minutes": 358.9,
+      "incident_id": "h15xwj648p3d",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-07T17:41:14.720000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/nw3dgnssxp1j",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Airtel Nigeria",
+      "update_count": 6,
+      "updated_at": "2026-12-07T17:41:14.748000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, APAC"
+      ],
+      "created_at": "2026-12-07T12:12:07.083000+00:00",
+      "duration_minutes": 246.2,
+      "incident_id": "s98xd8b3wjx5",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-07T16:18:19.275000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/qdwkwhd02lw4",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to BSNL India",
+      "update_count": 5,
+      "updated_at": "2026-12-07T16:18:19.303000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, North America"
+      ],
+      "created_at": "2026-12-07T07:22:30.989000+00:00",
+      "duration_minutes": 532.6,
+      "incident_id": "yfds4v5qxn2s",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-07T16:15:06.754000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/9zcnpyrkjgdq",
+      "status": "resolved",
+      "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
+      "update_count": 6,
+      "updated_at": "2026-12-07T16:15:06.779000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "PHONE NUMBERS"
+      ],
+      "created_at": "2026-12-07T13:28:34.430000+00:00",
+      "duration_minutes": 983.1,
+      "incident_id": "z3r4n1dpy4rk",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-08T05:51:42.380000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/b0jtf2vjtzkn",
+      "status": "resolved",
+      "title": "New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues",
+      "update_count": 7,
+      "updated_at": "2026-12-08T05:51:42.420000+00:00"
+    }
+  ],
+  "date": "2026-12-08",
+  "new": [
+    {
+      "category": "cdn",
+      "components": [
+        "Stream",
+        "Subscriptions"
+      ],
+      "created_at": "2026-12-07T20:20:41.362000+00:00",
+      "duration_minutes": 40.5,
+      "incident_id": "bo4qdywxb4v1",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-07T21:01:10.008000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1",
+      "status": "resolved",
+      "title": "Stream Subscription Update Issue",
+      "update_count": 2,
+      "updated_at": "2026-12-07T21:01:10.008000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Cloud Network Interconnect (CNI)"
+      ],
+      "created_at": "2026-12-08T18:14:10.138000+00:00",
+      "duration_minutes": null,
+      "incident_id": "nmqedpx9x5rc",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
+      "status": "monitoring",
+      "title": "Unable to Change CNI Configuration",
+      "update_count": 3,
+      "updated_at": "2026-12-08T19:54:43.261000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Network",
+        "Auckland, New Zealand - (AKL)"
+      ],
+      "created_at": "2026-12-08T08:37:21.189000+00:00",
+      "duration_minutes": null,
+      "incident_id": "s2g82n3biqra",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-08T07:43:00+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/s2g82n3biqra",
+      "status": "resolved",
+      "title": "Elevated latency and 5xx errors in Auckland",
+      "update_count": 1,
+      "updated_at": "2026-12-08T08:37:38.924000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Paris, France - (CDG)"
+      ],
+      "created_at": "2026-12-07T16:12:55.372000+00:00",
+      "duration_minutes": 113.1,
+      "incident_id": "sx0zydi694sa",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-07T18:06:01.612000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/sx0zydi694sa",
+      "status": "resolved",
+      "title": "Cloudflare Network Interconnect Performance Issues",
+      "update_count": 3,
+      "updated_at": "2026-12-07T18:06:01.612000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "Access"
+      ],
+      "created_at": "2026-12-08T17:20:54.240000+00:00",
+      "duration_minutes": 36.5,
+      "incident_id": "uyxfli4eltgp",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-08T17:57:24.055000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/uyxfli4eltgp",
+      "status": "resolved",
+      "title": "Access Configuration Update Delays",
+      "update_count": 3,
+      "updated_at": "2026-12-08T17:57:24.055000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "R2"
+      ],
+      "created_at": "2026-12-07T18:20:38.285000+00:00",
+      "duration_minutes": 27.9,
+      "incident_id": "wwzyc199f9ae",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-07T18:48:33.055000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/wwzyc199f9ae",
+      "status": "resolved",
+      "title": "Degraded R2 download performance in Western North America",
+      "update_count": 3,
+      "updated_at": "2026-12-07T18:48:33.055000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Actions",
+        "Pages"
+      ],
+      "created_at": "2026-12-07T19:29:21.279000+00:00",
+      "duration_minutes": 40.0,
+      "incident_id": "53t083fsgv4t",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-07T20:09:21.968000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/cnznxb68y8n8",
+      "status": "resolved",
+      "title": "Disruption with GitHub Actions",
+      "update_count": 7,
+      "updated_at": "2026-12-07T20:09:21.995000+00:00"
+    },
+    {
+      "category": "observability",
+      "components": [
+        "AWS Japan - prod-ap-northeast-0"
+      ],
+      "created_at": "2026-12-07T22:37:56.382000+00:00",
+      "duration_minutes": 4.9,
+      "incident_id": "731mhqd106d0",
+      "provider_id": "grafana",
+      "provider_name": "Grafana Cloud",
+      "resolved_at": "2026-12-07T22:42:50.714000+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/831mqct4bkjx",
+      "status": "resolved",
+      "title": "Grafana Cloud Logs: Degraded Reads and Writes",
+      "update_count": 2,
+      "updated_at": "2026-12-07T22:42:50.741000+00:00"
+    },
+    {
+      "category": "observability",
+      "components": [
+        "Integrations"
+      ],
+      "created_at": "2026-12-08T20:15:27.483000+00:00",
+      "duration_minutes": null,
+      "incident_id": "c7twjhwr6tw6",
+      "provider_id": "grafana",
+      "provider_name": "Grafana Cloud",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/007ykps5jv08",
+      "status": "monitoring",
+      "title": "PostgreSQL Datasources Failing",
+      "update_count": 3,
+      "updated_at": "2026-12-08T21:11:46.864000+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [
+        "Analytics"
+      ],
+      "created_at": "2026-12-08T10:35:46.603000+00:00",
+      "duration_minutes": 19.9,
+      "incident_id": "cn7t01y9gf8b",
+      "provider_id": "netlify",
+      "provider_name": "Netlify",
+      "resolved_at": "2026-12-08T10:55:40.493000+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/dr4wrm0czywz",
+      "status": "resolved",
+      "title": "Analytics and Billing Usage Metrics Delayed or Unavailable",
+      "update_count": 4,
+      "updated_at": "2026-12-08T10:55:41.230000+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [
+        "Build Pipeline",
+        "Agent Runners"
+      ],
+      "created_at": "2026-12-08T15:00:22.151000+00:00",
+      "duration_minutes": 141.8,
+      "incident_id": "s5c71nrz121q",
+      "provider_id": "netlify",
+      "provider_name": "Netlify",
+      "resolved_at": "2026-12-08T17:22:10.979000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/849dwrdljcb8",
+      "status": "resolved",
+      "title": "Some Agent Runner changes not pushing to Netlify Git",
+      "update_count": 2,
+      "updated_at": "2026-12-08T17:22:12.107000+00:00"
+    },
+    {
+      "category": "ai",
+      "components": [],
+      "created_at": "2026-12-08T07:00:16+00:00",
+      "duration_minutes": 4.2,
+      "incident_id": "01M9A77Y1ESXC8R0B0SV7Q3M8F",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "resolved_at": "2026-12-08T07:04:31+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Elevated errors with ChatGPT conversations",
+      "update_count": 2,
+      "updated_at": "2026-12-08T07:04:31+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-08T19:43:04.998000+00:00",
+      "duration_minutes": null,
+      "incident_id": "452cgkbrq4xt",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/mbqytgtd9w2p",
+      "status": "monitoring",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
+      "update_count": 3,
+      "updated_at": "2026-12-08T20:10:41.712000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Console"
+      ],
+      "created_at": "2026-12-08T12:52:54.166000+00:00",
+      "duration_minutes": 221.8,
+      "incident_id": "5v6pt74jndgz",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-08T16:34:41.680000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/h93jgm9hdr87",
+      "status": "resolved",
+      "title": "Issues with Twilio Console Invitations and Organization Domain Listing Pages",
+      "update_count": 5,
+      "updated_at": "2026-12-08T16:34:41.705000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Latin America"
+      ],
+      "created_at": "2026-12-08T02:22:19.884000+00:00",
+      "duration_minutes": 0.0,
+      "incident_id": "dhy0sqdl07fs",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-08T02:22:19.950000+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": "https://stspg.io/3b8gxhmbdzjb",
+      "status": "resolved",
+      "title": "Voice Call Failures from Vivo Brazil to a Subset of Twilio Brazil Phone Numbers",
+      "update_count": 1,
+      "updated_at": "2026-12-08T02:22:19.960000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Other"
+      ],
+      "created_at": "2026-12-08T00:05:51.498000+00:00",
+      "duration_minutes": null,
+      "incident_id": "p0jm5bbqmk93",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/7dl7qprc04zw",
+      "status": "monitoring",
+      "title": "Bulk Messaging Lifecycle Event Issues",
+      "update_count": 3,
+      "updated_at": "2026-12-08T04:58:41.432000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-07T23:23:43.106000+00:00",
+      "duration_minutes": 781.0,
+      "incident_id": "q16s5r5776cp",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-08T12:24:43.181000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/002c31kd7x44",
+      "status": "resolved",
+      "title": "SMS Delivery Failures from Twilio to Natcom Haiti",
+      "update_count": 7,
+      "updated_at": "2026-12-08T12:24:43.206000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-08T13:49:06.047000+00:00",
+      "duration_minutes": null,
+      "incident_id": "q55gr9tqd0ny",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/qzrgmlrfn8fr",
+      "status": "identified",
+      "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
+      "update_count": 5,
+      "updated_at": "2026-12-08T19:53:13.321000+00:00"
+    }
+  ],
+  "runs": 1
+}
