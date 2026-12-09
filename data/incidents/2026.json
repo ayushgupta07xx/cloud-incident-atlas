@@ -128798,7 +128798,7 @@
     "status": "resolved",
     "title": "Intermittent Issues with Release Downloads",
     "update_count": 5,
-    "updated_at": "2026-12-01T20:27:42.724000+00:00"
+    "updated_at": "2026-12-09T17:22:15.009000+00:00"
   },
   {
     "category": "paas",
@@ -129290,7 +129290,7 @@
     "status": "resolved",
     "title": "Disruption with some GitHub services",
     "update_count": 7,
-    "updated_at": "2026-12-03T11:57:59.011000+00:00"
+    "updated_at": "2026-12-09T16:26:16.388000+00:00"
   },
   {
     "category": "comms",
@@ -130420,18 +130420,18 @@
       "Other"
     ],
     "created_at": "2026-12-08T00:05:51.498000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 1503.5,
     "incident_id": "p0jm5bbqmk93",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-09T01:09:23.879000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/7dl7qprc04zw",
-    "status": "monitoring",
-    "title": "Bulk Messaging Lifecycle Event Issues",
-    "update_count": 3,
-    "updated_at": "2026-12-08T04:58:41.432000+00:00"
+    "status": "resolved",
+    "title": "Bulk Messaging Lifecycle Event Delays and Duplicate Events",
+    "update_count": 4,
+    "updated_at": "2026-12-09T01:09:23.904000+00:00"
   },
   {
     "category": "comms",
@@ -130543,8 +130543,8 @@
     "shortlink": "https://stspg.io/qzrgmlrfn8fr",
     "status": "identified",
     "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
-    "update_count": 5,
-    "updated_at": "2026-12-08T19:53:13.321000+00:00"
+    "update_count": 7,
+    "updated_at": "2026-12-09T07:59:18.438000+00:00"
   },
   {
     "category": "paas",
@@ -130591,18 +130591,18 @@
       "Cloud Network Interconnect (CNI)"
     ],
     "created_at": "2026-12-08T18:14:10.138000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 353.0,
     "incident_id": "nmqedpx9x5rc",
     "provider_id": "cloudflare",
     "provider_name": "Cloudflare",
-    "resolved_at": null,
+    "resolved_at": "2026-12-09T00:07:10.954000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://www.cloudflarestatus.com/incidents/nmqedpx9x5rc",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "Unable to Change CNI Configuration",
-    "update_count": 3,
-    "updated_at": "2026-12-08T19:54:43.261000+00:00"
+    "update_count": 4,
+    "updated_at": "2026-12-09T00:07:10.954000+00:00"
   },
   {
     "category": "comms",
@@ -130610,18 +130610,18 @@
       "SMS, Europe"
     ],
     "created_at": "2026-12-08T19:43:04.998000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 171.4,
     "incident_id": "452cgkbrq4xt",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-08T22:34:27.822000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/mbqytgtd9w2p",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia",
-    "update_count": 3,
-    "updated_at": "2026-12-08T20:10:41.712000+00:00"
+    "update_count": 4,
+    "updated_at": "2026-12-08T22:34:27.852000+00:00"
   },
   {
     "category": "observability",
@@ -130629,17 +130629,308 @@
       "Integrations"
     ],
     "created_at": "2026-12-08T20:15:27.483000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 89.1,
     "incident_id": "c7twjhwr6tw6",
     "provider_id": "grafana",
     "provider_name": "Grafana Cloud",
-    "resolved_at": null,
+    "resolved_at": "2026-12-08T21:44:32.599000+00:00",
     "severity": "major",
     "severity_rank": 2,
     "shortlink": "https://stspg.io/007ykps5jv08",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "PostgreSQL Datasources Failing",
+    "update_count": 4,
+    "updated_at": "2026-12-08T21:44:32.627000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Durable Objects",
+      "Artifacts",
+      "AI Search",
+      "Containers",
+      "D1",
+      "Workers Assets",
+      "Workflows"
+    ],
+    "created_at": "2026-12-09T00:27:26.764000+00:00",
+    "duration_minutes": 21.3,
+    "incident_id": "iobqz9kw2ahz",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T00:48:45.831000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/iobqz9kw2ahz",
+    "status": "resolved",
+    "title": "Increased Errors for Durable Objects and Downstream Services in Paris datacenter",
+    "update_count": 2,
+    "updated_at": "2026-12-09T01:18:30.423000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "LEGACY MARKETING CAMPAIGNS US"
+    ],
+    "created_at": "2026-12-09T02:25:03.305000+00:00",
+    "duration_minutes": 29.1,
+    "incident_id": "7jm8cdh0n2m2",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-09T02:54:07.827000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/kw0hrtyd87qz",
+    "status": "resolved",
+    "title": "Legacy Marketing Campaigns Unavailable",
     "update_count": 3,
-    "updated_at": "2026-12-08T21:11:46.864000+00:00"
+    "updated_at": "2026-12-09T02:54:07.857000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Latin America"
+    ],
+    "created_at": "2026-12-09T03:26:31.573000+00:00",
+    "duration_minutes": 706.6,
+    "incident_id": "j6dttmzb6kc5",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-09T15:13:07.391000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/kfh3n4fz3qpx",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+    "update_count": 8,
+    "updated_at": "2026-12-09T15:13:07.420000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMPP"
+    ],
+    "created_at": "2026-12-09T04:50:56.209000+00:00",
+    "duration_minutes": 53.2,
+    "incident_id": "ry8wl6dsh02g",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-09T05:44:09.372000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/tlp9qdv7zhyw",
+    "status": "resolved",
+    "title": "SMPP API Inbound Message Failures",
+    "update_count": 3,
+    "updated_at": "2026-12-09T05:44:09.491000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "LEGACY MARKETING CAMPAIGNS US"
+    ],
+    "created_at": "2026-12-09T08:27:42.540000+00:00",
+    "duration_minutes": null,
+    "incident_id": "4b8xxyq2j3p5",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/q6qh9b976x3y",
+    "status": "monitoring",
+    "title": "Legacy Marketing Campaigns Issues",
+    "update_count": 5,
+    "updated_at": "2026-12-09T15:55:47.837000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Network",
+      "Karachi, Pakistan - (KHI)"
+    ],
+    "created_at": "2026-12-09T14:03:26.250000+00:00",
+    "duration_minutes": null,
+    "incident_id": "b5j7tkb3urz5",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T13:51:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/b5j7tkb3urz5",
+    "status": "resolved",
+    "title": "Increased HTTP Errors from Karachi, Pakistan",
+    "update_count": 1,
+    "updated_at": "2026-12-09T14:03:41.858000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Network",
+      "Los Angeles, United States - (LAX)"
+    ],
+    "created_at": "2026-12-09T14:44:29.210000+00:00",
+    "duration_minutes": null,
+    "incident_id": "t434k4xonhkg",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T14:12:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/t434k4xonhkg",
+    "status": "resolved",
+    "title": "Increased HTTP Errors from Los Angeles, USA",
+    "update_count": 1,
+    "updated_at": "2026-12-09T14:44:47.634000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Voice, Latin America"
+    ],
+    "created_at": "2026-12-09T15:49:51.520000+00:00",
+    "duration_minutes": null,
+    "incident_id": "zksp7rxf7cqq",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/hzrdvb2pltwy",
+    "status": "identified",
+    "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
+    "update_count": 5,
+    "updated_at": "2026-12-09T20:39:10.463000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-09T16:11:55+00:00",
+    "duration_minutes": null,
+    "incident_id": "01M9DS6RZCX399J3JDHHHVJ65W",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": null,
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": null,
+    "status": "investigating",
+    "title": "HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS)",
+    "update_count": 1,
+    "updated_at": "2026-12-09T16:13:31+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Oran, Algeria - (ORN)"
+    ],
+    "created_at": "2026-12-09T18:25:09.989000+00:00",
+    "duration_minutes": null,
+    "incident_id": "4x5x2l0xduu8",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T18:12:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/4x5x2l0xduu8",
+    "status": "resolved",
+    "title": "Increased HTTP Errors in Oran, Algeria",
+    "update_count": 1,
+    "updated_at": "2026-12-09T18:25:28.293000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "ZoomMate"
+    ],
+    "created_at": "2026-12-09T18:34:39.940000+00:00",
+    "duration_minutes": 41.4,
+    "incident_id": "46gxqcgp3jyt",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-09T19:16:02.792000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/9d72b8zl0lyg",
+    "status": "resolved",
+    "title": "Service Degradation Affecting A Subset of Users with ZoomMate",
+    "update_count": 4,
+    "updated_at": "2026-12-09T19:16:02.816000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Middle East & Africa"
+    ],
+    "created_at": "2026-12-09T19:03:59.230000+00:00",
+    "duration_minutes": null,
+    "incident_id": "7k7ydzpxt8yc",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/ymqcqxzdnjgl",
+    "status": "identified",
+    "title": "SMS Delivery Delays from Twilio to MTN Ghana",
+    "update_count": 2,
+    "updated_at": "2026-12-09T20:06:20.215000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Latin America"
+    ],
+    "created_at": "2026-12-09T19:05:13.331000+00:00",
+    "duration_minutes": null,
+    "incident_id": "g92szn67gr29",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/8dgjml24j9zj",
+    "status": "identified",
+    "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
+    "update_count": 3,
+    "updated_at": "2026-12-09T20:24:02.623000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Dashboard"
+    ],
+    "created_at": "2026-12-09T19:24:26.729000+00:00",
+    "duration_minutes": null,
+    "incident_id": "g80h2zlfznd0",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
+    "status": "monitoring",
+    "title": "Cloudflare Dashboard issues in EU region",
+    "update_count": 3,
+    "updated_at": "2026-12-09T20:31:05.038000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "PHONE NUMBERS"
+    ],
+    "created_at": "2026-12-09T20:09:14.645000+00:00",
+    "duration_minutes": null,
+    "incident_id": "8s2j0lgm0vjg",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/834smrz10bmd",
+    "status": "investigating",
+    "title": "Portability Check Errors for US Port-in Numbers",
+    "update_count": 2,
+    "updated_at": "2026-12-09T20:13:56.919000+00:00"
   }
 ]

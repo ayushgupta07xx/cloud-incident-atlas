@@ -6,7 +6,7 @@
       "providers": 1
     },
     "cdn": {
-      "incident_count": 6957,
+      "incident_count": 6962,
       "major_or_worse": 148,
       "providers": 1
     },
@@ -16,7 +16,7 @@
       "providers": 4
     },
     "comms": {
-      "incident_count": 11890,
+      "incident_count": 11899,
       "major_or_worse": 123,
       "providers": 3
     },
@@ -26,8 +26,8 @@
       "providers": 3
     },
     "devtools": {
-      "incident_count": 1180,
-      "major_or_worse": 257,
+      "incident_count": 1181,
+      "major_or_worse": 258,
       "providers": 5
     },
     "observability": {
@@ -120,21 +120,21 @@
     },
     "cloudflare": {
       "category": "cdn",
-      "incident_count": 6957,
+      "incident_count": 6962,
       "longest_incident_minutes": 321024.0,
       "mean_severity_rank": 0.36,
-      "mttr_minutes_mean": 462.4,
+      "mttr_minutes_mean": 462.3,
       "mttr_minutes_median": 239.0,
       "mttr_minutes_p90": 510.0,
       "open_count": 6,
       "provider_name": "Cloudflare",
-      "resolved_count": 6951,
-      "resolved_with_duration": 6908,
+      "resolved_count": 6956,
+      "resolved_with_duration": 6910,
       "severity_mix": {
         "critical": 30,
         "maintenance": 4243,
         "major": 118,
-        "minor": 2150,
+        "minor": 2155,
         "none": 416
       },
       "stats_note": null
@@ -288,13 +288,13 @@
       "incident_count": 816,
       "longest_incident_minutes": 154274.7,
       "mean_severity_rank": 1.07,
-      "mttr_minutes_mean": 932.5,
-      "mttr_minutes_median": 91.8,
-      "mttr_minutes_p90": 1132.4,
-      "open_count": 2,
+      "mttr_minutes_mean": 931.5,
+      "mttr_minutes_median": 91.1,
+      "mttr_minutes_p90": 1132.2,
+      "open_count": 1,
       "provider_name": "Grafana Cloud",
-      "resolved_count": 814,
-      "resolved_with_duration": 814,
+      "resolved_count": 815,
+      "resolved_with_duration": 815,
       "severity_mix": {
         "critical": 51,
         "maintenance": 120,
@@ -306,18 +306,18 @@
     },
     "hashicorp": {
       "category": "devtools",
-      "incident_count": 51,
+      "incident_count": 52,
       "longest_incident_minutes": 17035.0,
-      "mean_severity_rank": 1.31,
+      "mean_severity_rank": 1.35,
       "mttr_minutes_mean": 1127.0,
       "mttr_minutes_median": 163.2,
       "mttr_minutes_p90": 2747.5,
-      "open_count": 0,
+      "open_count": 1,
       "provider_name": "HashiCorp Cloud",
       "resolved_count": 51,
       "resolved_with_duration": 51,
       "severity_mix": {
-        "critical": 4,
+        "critical": 5,
         "major": 14,
         "minor": 27,
         "none": 6
@@ -493,21 +493,21 @@
     },
     "twilio": {
       "category": "comms",
-      "incident_count": 11436,
+      "incident_count": 11444,
       "longest_incident_minutes": 70493.0,
       "mean_severity_rank": 0.52,
-      "mttr_minutes_mean": 815.7,
+      "mttr_minutes_mean": 815.5,
       "mttr_minutes_median": 273.0,
-      "mttr_minutes_p90": 1137.8,
-      "open_count": 83,
+      "mttr_minutes_p90": 1138.9,
+      "open_count": 86,
       "provider_name": "Twilio",
-      "resolved_count": 11353,
-      "resolved_with_duration": 11353,
+      "resolved_count": 11358,
+      "resolved_with_duration": 11358,
       "severity_mix": {
         "critical": 4,
         "maintenance": 4719,
         "major": 40,
-        "minor": 5877,
+        "minor": 5885,
         "none": 796
       },
       "stats_note": null
@@ -535,61 +535,61 @@
     },
     "zoom": {
       "category": "comms",
-      "incident_count": 226,
+      "incident_count": 227,
       "longest_incident_minutes": 116640.0,
-      "mean_severity_rank": 0.46,
-      "mttr_minutes_mean": 1802.0,
-      "mttr_minutes_median": 101.2,
-      "mttr_minutes_p90": 1432.4,
+      "mean_severity_rank": 0.47,
+      "mttr_minutes_mean": 1794.2,
+      "mttr_minutes_median": 101.1,
+      "mttr_minutes_p90": 1430.5,
       "open_count": 1,
       "provider_name": "Zoom",
-      "resolved_count": 225,
-      "resolved_with_duration": 225,
+      "resolved_count": 226,
+      "resolved_with_duration": 226,
       "severity_mix": {
         "maintenance": 62,
-        "minor": 105,
+        "minor": 106,
         "none": 59
       },
       "stats_note": null
     }
   },
-  "generated_at": "2026-12-08T21:34:41.475224+00:00",
+  "generated_at": "2026-12-09T20:42:06.536912+00:00",
   "last_30_days": {
     "by_provider": {
       "aws": 13,
       "circleci": 5,
-      "cloudflare": 108,
+      "cloudflare": 111,
       "confluent": 1,
       "digitalocean": 3,
-      "discord": 2,
-      "github": 30,
+      "discord": 1,
+      "github": 27,
       "grafana": 15,
-      "hashicorp": 8,
+      "hashicorp": 9,
       "mongodb": 3,
       "netlify": 5,
-      "openai": 28,
+      "openai": 27,
       "sentry": 6,
       "snowflake": 5,
       "supabase": 13,
-      "twilio": 172,
+      "twilio": 171,
       "vercel": 4,
       "zoom": 27
     },
-    "incident_count": 448,
-    "major_or_worse": 38,
+    "incident_count": 446,
+    "major_or_worse": 36,
     "window_days": 30
   },
   "last_90_days": {
     "by_provider": {
       "aws": 29,
       "azure": 1,
-      "circleci": 23,
-      "cloudflare": 289,
+      "circleci": 22,
+      "cloudflare": 292,
       "confluent": 15,
       "datadog": 6,
       "digitalocean": 9,
       "discord": 13,
-      "elastic": 12,
+      "elastic": 11,
       "gcp": 2,
       "github": 75,
       "grafana": 64,
@@ -598,18 +598,18 @@
       "netlify": 21,
       "newrelic": 9,
       "npm": 8,
-      "openai": 106,
-      "sentry": 20,
-      "snowflake": 21,
-      "supabase": 69,
-      "twilio": 522,
-      "vercel": 18,
-      "zoom": 71
+      "openai": 103,
+      "sentry": 18,
+      "snowflake": 20,
+      "supabase": 67,
+      "twilio": 524,
+      "vercel": 17,
+      "zoom": 69
     },
-    "incident_count": 1431,
-    "major_or_worse": 174,
+    "incident_count": 1423,
+    "major_or_worse": 168,
     "window_days": 90
   },
   "providers_tracked": 25,
-  "total_incidents": 24366
+  "total_incidents": 24381
 }
