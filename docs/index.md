@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,366 incidents**. Updated 2026-12-08.
+Cross-vendor incident data for 25 providers. Corpus: **24,381 incidents**. Updated 2026-12-09.
 
 ## Last 30 days
 
-- Incidents recorded: **448**
-- Major or worse: **38**
+- Incidents recorded: **446**
+- Major or worse: **36**
 
 ## Reliability by provider (all time)
 
@@ -15,7 +15,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,366 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 329 | 70m | 481m |
-| Cloudflare | cdn | 6957 | 239m | 510m |
+| Cloudflare | cdn | 6962 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 514 | 145m | 578m |
@@ -23,8 +23,8 @@ Cross-vendor incident data for 25 providers. Corpus: **24,366 incidents**. Updat
 | Elastic Cloud | observability | 265 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 692 | 67m | 276m |
-| Grafana Cloud | observability | 816 | 92m | 1132m |
-| HashiCorp Cloud | devtools | 51 | 163m | 2748m |
+| Grafana Cloud | observability | 816 | 91m | 1132m |
+| HashiCorp Cloud | devtools | 52 | 163m | 2748m |
 | MongoDB Atlas | data | 282 | 120m | 1393m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
@@ -33,46 +33,37 @@ Cross-vendor incident data for 25 providers. Corpus: **24,366 incidents**. Updat
 | Sentry | observability | 357 | 82m | 352m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11436 | 273m | 1138m |
+| Twilio | comms | 11444 | 273m | 1139m |
 | Vercel | paas | 400 | 72m | 359m |
-| Zoom | comms | 226 | 101m | 1432m |
+| Zoom | comms | 227 | 101m | 1430m |
 
-## New since last run (18)
+## New since last run (15)
 
-- **Cloudflare** — Unable to Change CNI Configuration (`minor`)
-- **Cloudflare** — Access Configuration Update Delays (`minor`)
-- **Cloudflare** — Elevated latency and 5xx errors in Auckland (`minor`)
-- **Cloudflare** — Stream Subscription Update Issue (`minor`)
-- **Cloudflare** — Degraded R2 download performance in Western North America (`minor`)
-- **Cloudflare** — Cloudflare Network Interconnect Performance Issues (`minor`)
-- **GitHub** — Disruption with GitHub Actions (`critical`)
-- **Grafana Cloud** — PostgreSQL Datasources Failing (`major`)
-- **Grafana Cloud** — Grafana Cloud Logs: Degraded Reads and Writes (`major`)
-- **Netlify** — Some Agent Runner changes not pushing to Netlify Git (`minor`)
-- **Netlify** — Analytics and Billing Usage Metrics Delayed or Unavailable (`major`)
-- **OpenAI** — Elevated errors with ChatGPT conversations (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia (`minor`)
-- **Twilio** — Issues with Twilio Console Invitations and Organization Domain Listing Pages (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Airtel Tigo Ghana (`minor`)
-- **Twilio** — SMS Delivery Failures from Twilio to Natcom Haiti (`minor`)
-- **Twilio** — Voice Call Failures from Vivo Brazil to a Subset of Twilio Brazil Phone Numbers (`none`)
-- **Twilio** — Bulk Messaging Lifecycle Event Issues (`minor`)
+- **Cloudflare** — Cloudflare Dashboard issues in EU region (`minor`)
+- **Cloudflare** — Increased HTTP Errors in Oran, Algeria (`minor`)
+- **Cloudflare** — Increased HTTP Errors from Los Angeles, USA (`minor`)
+- **Cloudflare** — Increased HTTP Errors from Karachi, Pakistan (`minor`)
+- **Cloudflare** — Increased Errors for Durable Objects and Downstream Services in Paris datacenter (`minor`)
+- **HashiCorp Cloud** — HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS) (`critical`)
+- **Twilio** — Portability Check Errors for US Port-in Numbers (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Tigo Paraguay (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to MTN Ghana (`minor`)
+- **Twilio** — Voice Call Failures from a Subset of Twilio Phone Numbers to Chile (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Tigo Paraguay (`minor`)
+- **Twilio** — Legacy Marketing Campaigns Issues (`minor`)
+- **Twilio** — SMPP API Inbound Message Failures (`minor`)
+- **Twilio** — Legacy Marketing Campaigns Unavailable (`minor`)
+- **Zoom** — Service Degradation Affecting A Subset of Users with ZoomMate (`minor`)
 
-## Updated since last run (13)
+## Updated since last run (7)
 
-- **GitHub** — Incident with Actions → `resolved`
+- **Cloudflare** — Unable to Change CNI Configuration → `resolved`
 - **GitHub** — Disruption with some GitHub services → `resolved`
-- **GitHub** — Investigating degraded experiences across GitHub products → `resolved`
-- **GitHub** — Degraded Availability for MAI Code 2 in Copilot → `resolved`
-- **Snowflake** — INC20000369 → `postmortem`
-- **CircleCI** — Issues with loading pipeline data → `postmortem`
-- **OpenAI** — Intermittent errors starting and resuming Codex Cloud tasks → `resolved`
-- **OpenAI** — Elevated errors with ChatGPT conversations → `resolved`
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Romania → `resolved`
-- **Twilio** — New Requests Submitted via Exclusive Number Order Form Not Appearing in Zendesk Queues → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Airtel Nigeria → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to BSNL India → `resolved`
-- **Twilio** — Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States → `resolved`
+- **GitHub** — Intermittent Issues with Release Downloads → `resolved`
+- **Grafana Cloud** — PostgreSQL Datasources Failing → `resolved`
+- **Twilio** — Bulk Messaging Lifecycle Event Delays and Duplicate Events → `resolved`
+- **Twilio** — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Beeline Russia → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Airtel Tigo Ghana → `identified`
 
 ---
 
