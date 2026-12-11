@@ -129098,7 +129098,7 @@
     "status": "resolved",
     "title": "Incident with Webhooks and Actions",
     "update_count": 17,
-    "updated_at": "2026-12-02T20:51:24.555000+00:00"
+    "updated_at": "2026-12-10T17:27:24.793000+00:00"
   },
   {
     "category": "data",
@@ -130533,18 +130533,18 @@
       "SMS, Middle East & Africa"
     ],
     "created_at": "2026-12-08T13:49:06.047000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 2288.1,
     "incident_id": "q55gr9tqd0ny",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-10T03:57:12.640000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/qzrgmlrfn8fr",
-    "status": "identified",
+    "status": "resolved",
     "title": "SMS Delivery Delays from Twilio to Airtel Tigo Ghana",
-    "update_count": 7,
-    "updated_at": "2026-12-09T07:59:18.438000+00:00"
+    "update_count": 11,
+    "updated_at": "2026-12-10T03:57:12.672000+00:00"
   },
   {
     "category": "paas",
@@ -130646,8 +130646,8 @@
     "category": "cdn",
     "components": [
       "Durable Objects",
-      "Artifacts",
       "AI Search",
+      "Artifacts",
       "Containers",
       "D1",
       "Workers Assets",
@@ -130730,18 +130730,18 @@
       "LEGACY MARKETING CAMPAIGNS US"
     ],
     "created_at": "2026-12-09T08:27:42.540000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 1100.7,
     "incident_id": "4b8xxyq2j3p5",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-10T02:48:26.516000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/q6qh9b976x3y",
-    "status": "monitoring",
-    "title": "Legacy Marketing Campaigns Issues",
-    "update_count": 5,
-    "updated_at": "2026-12-09T15:55:47.837000+00:00"
+    "status": "resolved",
+    "title": "Legacy Marketing Campaigns Contact Visibility Issues",
+    "update_count": 7,
+    "updated_at": "2026-12-10T02:48:26.546000+00:00"
   },
   {
     "category": "cdn",
@@ -130797,10 +130797,10 @@
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/hzrdvb2pltwy",
-    "status": "identified",
+    "status": "monitoring",
     "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
-    "update_count": 5,
-    "updated_at": "2026-12-09T20:39:10.463000+00:00"
+    "update_count": 9,
+    "updated_at": "2026-12-10T13:22:24.400000+00:00"
   },
   {
     "category": "devtools",
@@ -130863,18 +130863,18 @@
       "SMS, Middle East & Africa"
     ],
     "created_at": "2026-12-09T19:03:59.230000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 250.2,
     "incident_id": "7k7ydzpxt8yc",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-09T23:14:13.786000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/ymqcqxzdnjgl",
-    "status": "identified",
+    "status": "resolved",
     "title": "SMS Delivery Delays from Twilio to MTN Ghana",
-    "update_count": 2,
-    "updated_at": "2026-12-09T20:06:20.215000+00:00"
+    "update_count": 4,
+    "updated_at": "2026-12-09T23:14:13.814000+00:00"
   },
   {
     "category": "comms",
@@ -130882,18 +130882,18 @@
       "SMS, Latin America"
     ],
     "created_at": "2026-12-09T19:05:13.331000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 1665.1,
     "incident_id": "g92szn67gr29",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-10T22:50:18.542000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/8dgjml24j9zj",
-    "status": "identified",
+    "status": "resolved",
     "title": "SMS Delivery Delays from Twilio to Tigo Paraguay",
-    "update_count": 3,
-    "updated_at": "2026-12-09T20:24:02.623000+00:00"
+    "update_count": 10,
+    "updated_at": "2026-12-10T22:50:18.567000+00:00"
   },
   {
     "category": "cdn",
@@ -130901,18 +130901,18 @@
       "Dashboard"
     ],
     "created_at": "2026-12-09T19:24:26.729000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 78.6,
     "incident_id": "g80h2zlfznd0",
     "provider_id": "cloudflare",
     "provider_name": "Cloudflare",
-    "resolved_at": null,
+    "resolved_at": "2026-12-09T20:43:01.787000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://www.cloudflarestatus.com/incidents/g80h2zlfznd0",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "Cloudflare Dashboard issues in EU region",
-    "update_count": 3,
-    "updated_at": "2026-12-09T20:31:05.038000+00:00"
+    "update_count": 4,
+    "updated_at": "2026-12-09T20:43:01.787000+00:00"
   },
   {
     "category": "comms",
@@ -130920,17 +130920,558 @@
       "PHONE NUMBERS"
     ],
     "created_at": "2026-12-09T20:09:14.645000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 570.3,
     "incident_id": "8s2j0lgm0vjg",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T05:39:35.267000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/834smrz10bmd",
+    "status": "resolved",
+    "title": "Portability Check Errors for US Port-in Numbers",
+    "update_count": 8,
+    "updated_at": "2026-12-10T05:39:35.293000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "AWS US East (OH) - prod-us-east-0",
+      "AWS US East (VA) - prod-us-east-3"
+    ],
+    "created_at": "2026-12-09T20:47:15.131000+00:00",
+    "duration_minutes": 106.7,
+    "incident_id": "06jxr7gq7rn6",
+    "provider_id": "grafana",
+    "provider_name": "Grafana Cloud",
+    "resolved_at": "2026-12-09T22:33:54.566000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/3rs00n75072h",
+    "status": "resolved",
+    "title": "Grafana Cloud: AWS IoT SiteWise data source queries failing",
+    "update_count": 3,
+    "updated_at": "2026-12-09T22:33:54.601000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "WARP"
+    ],
+    "created_at": "2026-12-09T21:06:25.570000+00:00",
+    "duration_minutes": 9.2,
+    "incident_id": "rrefzjyk20ah",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T21:15:39.245000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/rrefzjyk20ah",
+    "status": "resolved",
+    "title": "Consumer WARP Errors",
+    "update_count": 2,
+    "updated_at": "2026-12-09T21:15:39.245000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Workers",
+      "Pages"
+    ],
+    "created_at": "2026-12-09T21:13:19.268000+00:00",
+    "duration_minutes": 16.4,
+    "incident_id": "snoxwzsrkfqo",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T21:29:43.041000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/snoxwzsrkfqo",
+    "status": "resolved",
+    "title": "Increased errors with Cloudflare Workers and Pages Uploads",
+    "update_count": 3,
+    "updated_at": "2026-12-09T21:29:43.041000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Zoom Phone",
+      "Zoom Contact Center"
+    ],
+    "created_at": "2026-12-09T21:31:14.331000+00:00",
+    "duration_minutes": 623.6,
+    "incident_id": "qk87c6g0q94f",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-10T07:54:50.127000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/dcdbh3ms7rfc",
+    "status": "resolved",
+    "title": "Service degradation affecting Number Feature changes for a subset of North American telephone numbers",
+    "update_count": 7,
+    "updated_at": "2026-12-10T07:54:50.235000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Audit Logs"
+    ],
+    "created_at": "2026-12-09T21:58:34.416000+00:00",
+    "duration_minutes": null,
+    "incident_id": "1nr1elmmgf2x",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T18:45:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/1nr1elmmgf2x",
+    "status": "resolved",
+    "title": "Temporary Audit logs ingestion issues",
+    "update_count": 1,
+    "updated_at": "2026-12-09T21:58:51.419000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-10T00:46:11+00:00",
+    "duration_minutes": 178.9,
+    "incident_id": "01M9EPMD71E1QWAGN2FBKBKB4P",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": "2026-12-10T03:45:08+00:00",
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "HCP Registry Availability",
+    "update_count": 2,
+    "updated_at": "2026-12-10T03:45:08+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Europe"
+    ],
+    "created_at": "2026-12-10T06:24:09.253000+00:00",
+    "duration_minutes": 421.9,
+    "incident_id": "ts8g482mbn9q",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T13:26:02.728000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/2z6mq6d5s8g5",
+    "status": "resolved",
+    "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender Type to UCom Armenia",
+    "update_count": 5,
+    "updated_at": "2026-12-10T13:26:02.755000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Middle East & Africa"
+    ],
+    "created_at": "2026-12-10T07:22:02.776000+00:00",
+    "duration_minutes": 434.5,
+    "incident_id": "t5lsyxj8jgzw",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T14:36:34.006000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/nfslph22y1b4",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to Vodafone Ghana",
+    "update_count": 7,
+    "updated_at": "2026-12-10T14:36:34.030000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Europe"
+    ],
+    "created_at": "2026-12-10T07:24:47.792000+00:00",
+    "duration_minutes": 366.8,
+    "incident_id": "8hzgcyx9r0f8",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T13:31:33.014000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/lt3cqspz53w4",
+    "status": "resolved",
+    "title": "SMS Delivery Receipt Delays from Twilio to Lycamobile United Kingdom",
+    "update_count": 5,
+    "updated_at": "2026-12-10T13:31:33.045000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS Long Code, North America",
+      "SMS Short Code, North America",
+      "SMS Toll-Free, North America"
+    ],
+    "created_at": "2026-12-10T08:03:43.823000+00:00",
+    "duration_minutes": 191.5,
+    "incident_id": "nngw5r0k0gd9",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T11:15:16.734000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/m8c3k4bgw8wg",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to Shelcomm United States",
+    "update_count": 4,
+    "updated_at": "2026-12-10T11:15:16.845000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Console"
+    ],
+    "created_at": "2026-12-10T09:11:37.403000+00:00",
+    "duration_minutes": 93.8,
+    "incident_id": "hl1yhc6hf1m5",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T10:45:23.350000+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": "https://stspg.io/r65wchj4y15w",
+    "status": "resolved",
+    "title": "Elastic SIP Trunking Console Issues",
+    "update_count": 3,
+    "updated_at": "2026-12-10T10:45:23.375000+00:00"
+  },
+  {
+    "category": "cloud",
+    "components": [
+      "Amsterdam",
+      "AMS3",
+      "AMS3",
+      "AMS3",
+      "AMS3",
+      "AMS3",
+      "AMS3"
+    ],
+    "created_at": "2026-12-10T09:21:41.546000+00:00",
+    "duration_minutes": 395.6,
+    "incident_id": "35b72d67n9qw",
+    "provider_id": "digitalocean",
+    "provider_name": "DigitalOcean",
+    "resolved_at": "2026-12-10T15:57:16.283000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/yzqznjf8kv5b",
+    "status": "resolved",
+    "title": "AMS3 Network Connectivity",
+    "update_count": 6,
+    "updated_at": "2026-12-10T15:57:16.309000+00:00"
+  },
+  {
+    "category": "ai",
+    "components": [],
+    "created_at": "2026-12-10T09:32:04+00:00",
+    "duration_minutes": 68.6,
+    "incident_id": "01M9FMQASSJSZ0Q3SJ4NW2ZMPN",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "resolved_at": "2026-12-10T10:40:41+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "Elevated errors with ChatGPT web and Codex Web",
+    "update_count": 5,
+    "updated_at": "2026-12-10T10:40:41+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "File Transfers: File, Video, Pictures, Voice"
+    ],
+    "created_at": "2026-12-10T10:40:41.079000+00:00",
+    "duration_minutes": 282.9,
+    "incident_id": "xd6vg7qtykrf",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-10T15:23:37.258000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/qt9645svhttv",
+    "status": "resolved",
+    "title": "Service Degradation Affecting Google Drive File sharing in Zoom Client",
+    "update_count": 5,
+    "updated_at": "2026-12-10T15:23:37.282000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "AWS US East - prod-us-east-3: API",
+      "AWS US East - prod-us-east-3: Public Probes"
+    ],
+    "created_at": "2026-12-10T11:17:26.597000+00:00",
+    "duration_minutes": 32.8,
+    "incident_id": "yf563tv5g5z4",
+    "provider_id": "grafana",
+    "provider_name": "Grafana Cloud",
+    "resolved_at": "2026-12-10T11:50:11.860000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/k4jf9d57r3dm",
+    "status": "resolved",
+    "title": "Synthetic Monitoring \u2013 checks using secrets failing (AWS US East, VA)",
+    "update_count": 3,
+    "updated_at": "2026-12-10T11:50:11.885000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [
+      "Docker Jobs"
+    ],
+    "created_at": "2026-12-10T11:43:38.137000+00:00",
+    "duration_minutes": 31.8,
+    "incident_id": "2dwz8ny2sds7",
+    "provider_id": "circleci",
+    "provider_name": "CircleCI",
+    "resolved_at": "2026-12-10T12:15:25.614000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/dqm2d0b36rqj",
+    "status": "resolved",
+    "title": "Some ARM Gen2 Docker jobs delayed",
+    "update_count": 5,
+    "updated_at": "2026-12-10T12:15:25.638000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [],
+    "created_at": "2026-12-10T11:53:04.238000+00:00",
+    "duration_minutes": 280.7,
+    "incident_id": "xgmf2gi54roi",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-10T16:33:45.421000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/xgmf2gi54roi",
+    "status": "resolved",
+    "title": "SSL Certificate Provisioning Delays",
+    "update_count": 3,
+    "updated_at": "2026-12-10T16:33:45.421000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Beirut, Lebanon - (BEY)",
+      "Lagos, Nigeria - (LOS)",
+      "Luanda, Angola - (LAD)",
+      "Abidjan, C\u00f4te d\u2019Ivoire - (ABJ)"
+    ],
+    "created_at": "2026-12-10T14:57:27.599000+00:00",
+    "duration_minutes": 608.9,
+    "incident_id": "fcxza02y1yhq",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-11T01:06:19.875000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/fcxza02y1yhq",
+    "status": "resolved",
+    "title": "Increased HTTP Errors in a few locations in the Middle East and Africa",
+    "update_count": 4,
+    "updated_at": "2026-12-11T01:06:19.875000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "PHONE NUMBERS"
+    ],
+    "created_at": "2026-12-10T15:24:59.590000+00:00",
+    "duration_minutes": 97.5,
+    "incident_id": "71b9qjs66nfj",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T17:02:27.249000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/7swhy388dnhm",
+    "status": "resolved",
+    "title": "Portability Check Errors for US Port-in Numbers",
+    "update_count": 3,
+    "updated_at": "2026-12-10T17:02:27.278000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-10T16:00:00+00:00",
+    "duration_minutes": 0.0,
+    "incident_id": "b88q5hs9vljn",
+    "provider_id": "github",
+    "provider_name": "GitHub",
+    "resolved_at": "2026-12-10T16:00:00+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": "https://stspg.io/hq5y3z9g58bs",
+    "status": "resolved",
+    "title": "Incident with Multiple GitHub Services",
+    "update_count": 1,
+    "updated_at": "2026-12-10T16:44:29.495000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [
+      "Issues",
+      "Pull Requests",
+      "Actions"
+    ],
+    "created_at": "2026-12-10T17:16:56.537000+00:00",
+    "duration_minutes": 15.5,
+    "incident_id": "07jlls0lbzmr",
+    "provider_id": "github",
+    "provider_name": "GitHub",
+    "resolved_at": "2026-12-10T17:32:26.784000+00:00",
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": "https://stspg.io/63dlnl09zxzw",
+    "status": "resolved",
+    "title": "Disruption with some GitHub services",
+    "update_count": 8,
+    "updated_at": "2026-12-10T17:32:26.810000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Logs"
+    ],
+    "created_at": "2026-12-10T17:22:31.139000+00:00",
+    "duration_minutes": null,
+    "incident_id": "q0xt1rlnok88",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-09T21:20:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/q0xt1rlnok88",
+    "status": "resolved",
+    "title": "Temporary disruption in logpush delivery",
+    "update_count": 1,
+    "updated_at": "2026-12-10T17:22:48.577000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [
+      "Copilot"
+    ],
+    "created_at": "2026-12-10T18:01:50.840000+00:00",
+    "duration_minutes": 58.7,
+    "incident_id": "t1q0vzcsl87y",
+    "provider_id": "github",
+    "provider_name": "GitHub",
+    "resolved_at": "2026-12-10T19:00:35.538000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/1c77lncpsvrs",
+    "status": "resolved",
+    "title": "Incident with Copilot",
+    "update_count": 6,
+    "updated_at": "2026-12-10T19:00:35.565000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS Short Code, North America"
+    ],
+    "created_at": "2026-12-10T19:28:35.034000+00:00",
+    "duration_minutes": 200.5,
+    "incident_id": "xskzbp5dv8qf",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-10T22:49:06.471000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/4md3jz0ydz48",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes to Multiple Networks in United States",
+    "update_count": 4,
+    "updated_at": "2026-12-10T22:49:06.494000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Registrar"
+    ],
+    "created_at": "2026-12-10T19:39:36.127000+00:00",
+    "duration_minutes": 86.9,
+    "incident_id": "elh0a0nqx1s3",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-10T21:06:30.450000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/elh0a0nqx1s3",
+    "status": "resolved",
+    "title": "Delayed Domain Registration",
+    "update_count": 2,
+    "updated_at": "2026-12-10T21:06:30.450000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "GCP US Central - prod-us-central-5: Querying"
+    ],
+    "created_at": "2026-12-10T20:47:13.443000+00:00",
+    "duration_minutes": 27.7,
+    "incident_id": "jvvhb5wshsn7",
+    "provider_id": "grafana",
+    "provider_name": "Grafana Cloud",
+    "resolved_at": "2026-12-10T21:14:58.394000+00:00",
+    "severity": "major",
+    "severity_rank": 2,
+    "shortlink": "https://stspg.io/4nstywvyqhcw",
+    "status": "resolved",
+    "title": "Metrics read path outage affecting cortex-dedicated-14",
+    "update_count": 2,
+    "updated_at": "2026-12-10T21:14:58.416000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS Short Code, North America",
+      "SMS Toll-Free, North America",
+      "SMS Toll-Free, North America"
+    ],
+    "created_at": "2026-12-11T02:20:58.563000+00:00",
+    "duration_minutes": null,
+    "incident_id": "2wqtj4gw1tkx",
     "provider_id": "twilio",
     "provider_name": "Twilio",
     "resolved_at": null,
     "severity": "minor",
     "severity_rank": 1,
-    "shortlink": "https://stspg.io/834smrz10bmd",
+    "shortlink": "https://stspg.io/wk5fxtbx7503",
+    "status": "monitoring",
+    "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
+    "update_count": 4,
+    "updated_at": "2026-12-11T04:33:25.780000+00:00"
+  },
+  {
+    "category": "ai",
+    "components": [],
+    "created_at": "2026-12-11T04:31:26+00:00",
+    "duration_minutes": null,
+    "incident_id": "01M9HNXJMJS7GX6CTBV93TCCWH",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "resolved_at": null,
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": null,
     "status": "investigating",
-    "title": "Portability Check Errors for US Port-in Numbers",
-    "update_count": 2,
-    "updated_at": "2026-12-09T20:13:56.919000+00:00"
+    "title": "Elevated errors with Codex and ChatGPT conversations",
+    "update_count": 1,
+    "updated_at": "2026-12-11T04:31:26+00:00"
   }
 ]
