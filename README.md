@@ -31,22 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-11 04:48 UTC` &nbsp;·&nbsp; **28 new** and **9 updated** incidents &nbsp;·&nbsp; 24,409 total
+**Last ingest** &nbsp;`2026-12-12 00:44 UTC` &nbsp;·&nbsp; **11 new** and **7 updated** incidents &nbsp;·&nbsp; 24,420 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 14 |
-| Cloudflare | 9 |
-| GitHub | 4 |
-| Grafana Cloud | 3 |
+| Twilio | 5 |
+| HashiCorp Cloud | 3 |
+| Cloudflare | 2 |
 | OpenAI | 2 |
-| Zoom | 2 |
+| GitHub | 2 |
+| npm | 1 |
 
 Most severe this run:
 
+- `critical` **Grafana Cloud** — Grafana Cloud Logs: query failures in prod-us-central-5
+- `critical` **Sentry** — UI/API unavailable
 - `critical` **GitHub** — Disruption with some GitHub services
-- `critical` **HashiCorp Cloud** — HCP Registry Availability
-- `critical` **GitHub** — Incident with Webhooks and Actions
 
 <!-- STATUS:END -->
 
