@@ -128486,8 +128486,8 @@
   {
     "category": "cdn",
     "components": [
-      "Dashboard",
       "Workers",
+      "Dashboard",
       "API"
     ],
     "created_at": "2026-11-30T23:31:16.510000+00:00",
@@ -130789,18 +130789,18 @@
       "Voice, Latin America"
     ],
     "created_at": "2026-12-09T15:49:51.520000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 3251.9,
     "incident_id": "zksp7rxf7cqq",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-11T22:01:46.491000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/hzrdvb2pltwy",
-    "status": "monitoring",
-    "title": "Voice Call Failures from a Subset of Twilio Phone Numbers to Chile",
-    "update_count": 9,
-    "updated_at": "2026-12-10T13:22:24.400000+00:00"
+    "status": "resolved",
+    "title": "Voice Call Failures From a Subset of Twilio Phone Numbers to Chile",
+    "update_count": 11,
+    "updated_at": "2026-12-11T22:01:46.513000+00:00"
   },
   {
     "category": "devtools",
@@ -130816,8 +130816,8 @@
     "shortlink": null,
     "status": "investigating",
     "title": "HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS)",
-    "update_count": 1,
-    "updated_at": "2026-12-09T16:13:31+00:00"
+    "update_count": 2,
+    "updated_at": "2026-12-11T20:33:51+00:00"
   },
   {
     "category": "cdn",
@@ -131339,7 +131339,7 @@
     "status": "resolved",
     "title": "Disruption with some GitHub services",
     "update_count": 8,
-    "updated_at": "2026-12-10T17:32:26.810000+00:00"
+    "updated_at": "2026-12-11T21:08:25.346000+00:00"
   },
   {
     "category": "cdn",
@@ -131377,7 +131377,7 @@
     "status": "resolved",
     "title": "Incident with Copilot",
     "update_count": 6,
-    "updated_at": "2026-12-10T19:00:35.565000+00:00"
+    "updated_at": "2026-12-11T19:07:08.735000+00:00"
   },
   {
     "category": "comms",
@@ -131444,34 +131444,241 @@
       "SMS Toll-Free, North America"
     ],
     "created_at": "2026-12-11T02:20:58.563000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 254.0,
     "incident_id": "2wqtj4gw1tkx",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-11T06:34:59.213000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/wk5fxtbx7503",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada",
-    "update_count": 4,
-    "updated_at": "2026-12-11T04:33:25.780000+00:00"
+    "update_count": 5,
+    "updated_at": "2026-12-11T06:34:59.235000+00:00"
   },
   {
     "category": "ai",
     "components": [],
     "created_at": "2026-12-11T04:31:26+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 115.9,
     "incident_id": "01M9HNXJMJS7GX6CTBV93TCCWH",
     "provider_id": "openai",
     "provider_name": "OpenAI",
-    "resolved_at": null,
+    "resolved_at": "2026-12-11T06:27:21+00:00",
     "severity": "none",
     "severity_rank": 0,
     "shortlink": null,
-    "status": "investigating",
+    "status": "resolved",
     "title": "Elevated errors with Codex and ChatGPT conversations",
+    "update_count": 5,
+    "updated_at": "2026-12-11T06:27:21+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [
+      "Package publishing"
+    ],
+    "created_at": "2026-12-11T09:04:59.929000+00:00",
+    "duration_minutes": 402.7,
+    "incident_id": "mt54q6hdbt5g",
+    "provider_id": "npm",
+    "provider_name": "npm",
+    "resolved_at": "2026-12-11T15:47:44.884000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/f171ft06yffh",
+    "status": "resolved",
+    "title": "Delays in package publish with provenance",
+    "update_count": 5,
+    "updated_at": "2026-12-11T15:47:48.727000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "GCP US Central - prod-us-central-5"
+    ],
+    "created_at": "2026-12-11T10:07:06+00:00",
+    "duration_minutes": 65.4,
+    "incident_id": "p42xv1pzllx8",
+    "provider_id": "grafana",
+    "provider_name": "Grafana Cloud",
+    "resolved_at": "2026-12-11T11:12:29.392000+00:00",
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": "https://stspg.io/d07s453vnc5b",
+    "status": "resolved",
+    "title": "Grafana Cloud Logs: query failures in prod-us-central-5",
+    "update_count": 3,
+    "updated_at": "2026-12-11T11:12:29.420000+00:00"
+  },
+  {
+    "category": "ai",
+    "components": [],
+    "created_at": "2026-12-11T12:19:44+00:00",
+    "duration_minutes": 42.2,
+    "incident_id": "01M9JGQ2Q4W0YCBJ9Y7MK83G1A",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "resolved_at": "2026-12-11T13:01:59+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work",
+    "update_count": 4,
+    "updated_at": "2026-12-11T13:01:59+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "Dashboard",
+      "API"
+    ],
+    "created_at": "2026-12-11T16:03:58.100000+00:00",
+    "duration_minutes": 108.5,
+    "incident_id": "jxmb2sv2dh0y",
+    "provider_id": "sentry",
+    "provider_name": "Sentry",
+    "resolved_at": "2026-12-11T17:52:26.677000+00:00",
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": "https://stspg.io/wz67d6jrgvjk",
+    "status": "resolved",
+    "title": "UI/API unavailable",
+    "update_count": 3,
+    "updated_at": "2026-12-11T17:52:26.701000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "R2"
+    ],
+    "created_at": "2026-12-11T16:15:03.308000+00:00",
+    "duration_minutes": 15.2,
+    "incident_id": "j1mkfnyzehvm",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-11T16:30:12.366000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/j1mkfnyzehvm",
+    "status": "resolved",
+    "title": "Elevated R2 error rates in Eastern North America region",
+    "update_count": 3,
+    "updated_at": "2026-12-11T16:30:12.366000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-11T18:29:56+00:00",
+    "duration_minutes": null,
+    "incident_id": "01M9K5WY0RV2QVQ3CG9ZPWTGAY",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "identified",
+    "title": "HashiCorp has identified a temporary degradation of service affecting certain HCP Vault Dedicated functions",
     "update_count": 1,
-    "updated_at": "2026-12-11T04:31:26+00:00"
+    "updated_at": "2026-12-11T18:31:46+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-11T18:43:25+00:00",
+    "duration_minutes": null,
+    "incident_id": "01M9K6NM06TM54JF4Z9VVEAK8V",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "identified",
+    "title": "HashiCorp has identified a temporary degradation of service affecting certain HCP Infragraph snapshots",
+    "update_count": 1,
+    "updated_at": "2026-12-11T18:44:18+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Voice, Europe"
+    ],
+    "created_at": "2026-12-11T20:17:08.785000+00:00",
+    "duration_minutes": null,
+    "incident_id": "9l7nrhgl678r",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/ft960bmqwg8g",
+    "status": "identified",
+    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+    "update_count": 4,
+    "updated_at": "2026-12-12T00:16:32.067000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Middle East & Africa"
+    ],
+    "created_at": "2026-12-11T23:01:08.957000+00:00",
+    "duration_minutes": null,
+    "incident_id": "5ydxx6s1mjkg",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/w4rjn5dkzy70",
+    "status": "identified",
+    "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel",
+    "update_count": 3,
+    "updated_at": "2026-12-12T00:04:52.511000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Mailsend: Comms API",
+      "API v3",
+      "SMTP",
+      "API v2"
+    ],
+    "created_at": "2026-12-11T23:43:44.328000+00:00",
+    "duration_minutes": null,
+    "incident_id": "z7l0d6syzdkq",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/trstbj1ln1d7",
+    "status": "identified",
+    "title": "Yahoo Spam Reports Not Being Received",
+    "update_count": 2,
+    "updated_at": "2026-12-11T23:59:02.908000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Clinical Notes"
+    ],
+    "created_at": "2026-12-12T00:01:00.279000+00:00",
+    "duration_minutes": null,
+    "incident_id": "yrmsrrbg9153",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/msv0jnr2p56g",
+    "status": "identified",
+    "title": "Service Degradation Affecting Zoom Clinical Notes in United States",
+    "update_count": 2,
+    "updated_at": "2026-12-12T00:18:21.868000+00:00"
   }
 ]
