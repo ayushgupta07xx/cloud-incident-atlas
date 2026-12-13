@@ -1,10 +1,10 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,420 incidents**. Updated 2026-12-12.
+Cross-vendor incident data for 25 providers. Corpus: **24,422 incidents**. Updated 2026-12-13.
 
 ## Last 30 days
 
-- Incidents recorded: **439**
+- Incidents recorded: **409**
 - Major or worse: **35**
 
 ## Reliability by provider (all time)
@@ -33,33 +33,22 @@ Cross-vendor incident data for 25 providers. Corpus: **24,420 incidents**. Updat
 | Sentry | observability | 358 | 83m | 351m |
 | Snowflake | data | 218 | 121m | 598m |
 | Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11455 | 273m | 1145m |
+| Twilio | comms | 11457 | 273m | 1147m |
 | Vercel | paas | 400 | 72m | 359m |
-| Zoom | comms | 230 | 102m | 1427m |
+| Zoom | comms | 230 | 101m | 1425m |
 
-## New since last run (11)
+## New since last run (2)
 
-- **Cloudflare** — Elevated R2 error rates in Eastern North America region (`minor`)
-- **npm** — Delays in package publish with provenance (`minor`)
-- **HashiCorp Cloud** — HashiCorp has identified a temporary degradation of service affecting certain HCP Infragraph snapshots (`minor`)
-- **HashiCorp Cloud** — HashiCorp has identified a temporary degradation of service affecting certain HCP Vault Dedicated functions (`minor`)
-- **Grafana Cloud** — Grafana Cloud Logs: query failures in prod-us-central-5 (`critical`)
-- **Sentry** — UI/API unavailable (`critical`)
-- **OpenAI** — Elevated errors with ChatGPT conversations on Business, Education and Team plans, and Work (`minor`)
-- **Twilio** — Yahoo Spam Reports Not Being Received (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric and Long Codes to Orange Israel (`minor`)
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria (`minor`)
-- **Zoom** — Service Degradation Affecting Zoom Clinical Notes in United States (`minor`)
+- **Twilio** — SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Avea Turkey (`minor`)
 
-## Updated since last run (7)
+## Updated since last run (5)
 
-- **Cloudflare** — Cloudflare Workers API errors during script uploads → `resolved`
-- **GitHub** — Incident with Copilot → `resolved`
-- **GitHub** — Disruption with some GitHub services → `resolved`
-- **HashiCorp Cloud** — HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS) → `investigating`
-- **OpenAI** — Elevated errors with Codex and ChatGPT conversations → `resolved`
-- **Twilio** — Voice Call Failures From a Subset of Twilio Phone Numbers to Chile → `resolved`
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Short Codes and Toll-Free Numbers to Rogers Wireless Canada → `resolved`
+- **GitHub** — Disruption with GitHub Actions → `resolved`
+- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel → `resolved`
+- **Twilio** — Yahoo Spam Report Delays for Email → `monitoring`
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `monitoring`
+- **Zoom** — Service Degradation Affecting Zoom Clinical Notes in United States → `resolved`
 
 ---
 
