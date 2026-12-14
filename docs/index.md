@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,422 incidents**. Updated 2026-12-13.
+Cross-vendor incident data for 25 providers. Corpus: **24,450 incidents**. Updated 2026-12-14.
 
 ## Last 30 days
 
-- Incidents recorded: **409**
-- Major or worse: **35**
+- Incidents recorded: **416**
+- Major or worse: **37**
 
 ## Reliability by provider (all time)
 
@@ -14,41 +14,64 @@ Cross-vendor incident data for 25 providers. Corpus: **24,422 incidents**. Updat
 | Atlassian | devtools | 39 | 120m | 2244m |
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
-| CircleCI | devtools | 330 | 69m | 481m |
-| Cloudflare | cdn | 6970 | 239m | 510m |
+| CircleCI | devtools | 331 | 69m | 481m |
+| Cloudflare | cdn | 6972 | 239m | 510m |
 | Confluent Cloud | data | 269 | 195m | 1585m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
-| Elastic Cloud | observability | 265 | 192m | 1462m |
+| Elastic Cloud | observability | 266 | 192m | 1462m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 695 | 66m | 274m |
-| Grafana Cloud | observability | 820 | 91m | 1131m |
+| GitHub | devtools | 696 | 66m | 274m |
+| Grafana Cloud | observability | 824 | 91m | 1131m |
 | HashiCorp Cloud | devtools | 55 | 164m | 2625m |
-| MongoDB Atlas | data | 282 | 120m | 1393m |
+| MongoDB Atlas | data | 283 | 120m | 1390m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
-| OpenAI | ai | 164 | 110m | 853m |
+| OpenAI | ai | 165 | 110m | 873m |
 | Sentry | observability | 358 | 83m | 351m |
-| Snowflake | data | 218 | 121m | 598m |
-| Supabase | paas | 473 | 148m | 1265m |
-| Twilio | comms | 11457 | 273m | 1147m |
+| Snowflake | data | 219 | 122m | 598m |
+| Supabase | paas | 474 | 148m | 1258m |
+| Twilio | comms | 11468 | 274m | 1149m |
 | Vercel | paas | 400 | 72m | 359m |
-| Zoom | comms | 230 | 101m | 1425m |
+| Zoom | comms | 234 | 101m | 1421m |
 
-## New since last run (2)
+## New since last run (28)
 
-- **Twilio** — SMS Delivery Delays and Failures From a Subset of Twilio Short Codes to Multiple Networks in India (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Avea Turkey (`minor`)
+- **Cloudflare** — Network Performance Issues in Luoyang Beijiao, China (`minor`)
+- **Cloudflare** — Network Performance Issues in Paris, France (`minor`)
+- **GitHub** — Incident with Webhooks (`minor`)
+- **Snowflake** — INC20000401 (`minor`)
+- **MongoDB Atlas** — MongoDB Atlas: Clusters in Azure may be unavailable (`minor`)
+- **CircleCI** — Error creating pipelines due to bad deployment (`none`)
+- **Elastic Cloud** — Issues with Deployments on Azure (`critical`)
+- **Grafana Cloud** — Cost Managment and Billing Dashboards Loading Indefinitely (`major`)
+- **Grafana Cloud** — Fleet Management pipeline updates failing for some customers (`major`)
+- **Grafana Cloud** — Frontend Observability degraded performance in prod-eu-west-3 (`major`)
+- **Grafana Cloud** — Degraded ingestion performance on Azure US Central (us-central-7) (`minor`)
+- **Supabase** — Logs and Metrics Issues (`minor`)
+- **OpenAI** — Elevated error rates in ChatGPT, Codex (`minor`)
+- **Twilio** — MMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Small Networks in United States (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to GrameenPhone Bangladesh (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Orange Burkina Faso (`minor`)
+- **Twilio** — SMS Delivery Failures from Twilio to Crnogorski Telekom Montenegro (`minor`)
+- **Twilio** — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Multiple Networks in Netherlands (`minor`)
+- **Twilio** — WhatsApp Business API Message Delays (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Cellcom Israel (`minor`)
+- **Twilio** — Voice Call Failures From Twilio Phone Numbers to Bulgaria (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to CleverENABLE Netherlands (`minor`)
+- **Twilio** — Voice Call Failures From Network Subscriber to a Subset of Twilio Israel Phone Numbers (`minor`)
+- **Zoom** — Subset of users may have experienced issues with Zoom Phone Voicemail and Recording (`none`)
 
 ## Updated since last run (5)
 
-- **GitHub** — Disruption with GitHub Actions → `resolved`
-- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender IDs and Long Codes to Orange Israel → `resolved`
-- **Twilio** — Yahoo Spam Report Delays for Email → `monitoring`
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `monitoring`
-- **Zoom** — Service Degradation Affecting Zoom Clinical Notes in United States → `resolved`
+- **Cloudflare** — Cloudflare Workers API errors during script uploads → `resolved`
+- **GitHub** — Increased latency for GitHub notifications → `resolved`
+- **HashiCorp Cloud** — HashiCorp has identified unauthorized access within the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS) → `investigating`
+- **Twilio** — Yahoo Spam Report Delays for Email → `resolved`
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Telenor Bulgaria → `resolved`
 
 ---
 
