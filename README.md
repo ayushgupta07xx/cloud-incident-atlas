@@ -31,22 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-14 21:10 UTC` &nbsp;·&nbsp; **28 new** and **5 updated** incidents &nbsp;·&nbsp; 24,450 total
+**Last ingest** &nbsp;`2026-12-16 04:32 UTC` &nbsp;·&nbsp; **21 new** and **15 updated** incidents &nbsp;·&nbsp; 24,471 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 13 |
-| Grafana Cloud | 4 |
-| Zoom | 4 |
-| Cloudflare | 3 |
-| GitHub | 2 |
-| Snowflake | 1 |
+| Twilio | 15 |
+| OpenAI | 5 |
+| HashiCorp Cloud | 4 |
+| Grafana Cloud | 3 |
+| Zoom | 3 |
+| Cloudflare | 2 |
 
 Most severe this run:
 
-- `critical` **Elastic Cloud** — Issues with Deployments on Azure
+- `critical` **Grafana Cloud** — Issues Accessing Grafana prod-eu-west-0
 - `critical` **HashiCorp Cloud** — HashiCorp has identified unauthorized access within the HCP Terraform environment (previ
-- `major` **Grafana Cloud** — Cost Managment and Billing Dashboards Loading Indefinitely
+- `critical` **Elastic Cloud** — Issues with Deployments on Azure
 
 <!-- STATUS:END -->
 
