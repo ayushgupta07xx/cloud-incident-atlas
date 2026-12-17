@@ -31,21 +31,21 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-16 17:03 UTC` &nbsp;·&nbsp; **4 new** and **11 updated** incidents &nbsp;·&nbsp; 24,475 total
+**Last ingest** &nbsp;`2026-12-17 17:21 UTC` &nbsp;·&nbsp; **12 new** and **9 updated** incidents &nbsp;·&nbsp; 24,487 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 5 |
-| Cloudflare | 4 |
-| OpenAI | 2 |
-| HashiCorp Cloud | 1 |
-| Vercel | 1 |
-| Elastic Cloud | 1 |
+| Twilio | 6 |
+| Cloudflare | 5 |
+| GitHub | 3 |
+| Confluent Cloud | 1 |
+| Sentry | 1 |
+| Supabase | 1 |
 
 Most severe this run:
 
 - `critical` **Elastic Cloud** — Issues with Deployments on Azure
-- `major` **Grafana Cloud** — Frontend Observability degraded performance in prod-eu-west-3
+- `major` **Supabase** — Delayed project operations in EU regions
 
 <!-- STATUS:END -->
 
