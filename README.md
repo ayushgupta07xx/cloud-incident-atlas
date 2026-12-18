@@ -31,21 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-17 17:21 UTC` &nbsp;·&nbsp; **12 new** and **9 updated** incidents &nbsp;·&nbsp; 24,487 total
+**Last ingest** &nbsp;`2026-12-18 14:17 UTC` &nbsp;·&nbsp; **17 new** and **10 updated** incidents &nbsp;·&nbsp; 24,504 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 6 |
+| Twilio | 7 |
 | Cloudflare | 5 |
-| GitHub | 3 |
-| Confluent Cloud | 1 |
-| Sentry | 1 |
-| Supabase | 1 |
+| Supabase | 4 |
+| OpenAI | 3 |
+| Zoom | 3 |
+| Elastic Cloud | 2 |
 
 Most severe this run:
 
+- `critical` **Grafana Cloud** — Various Errors in prod-us-east-0
 - `critical` **Elastic Cloud** — Issues with Deployments on Azure
-- `major` **Supabase** — Delayed project operations in EU regions
+- `major` **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions
 
 <!-- STATUS:END -->
 
