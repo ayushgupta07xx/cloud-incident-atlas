@@ -31,20 +31,19 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-18 14:17 UTC` &nbsp;·&nbsp; **17 new** and **10 updated** incidents &nbsp;·&nbsp; 24,504 total
+**Last ingest** &nbsp;`2026-12-19 17:41 UTC` &nbsp;·&nbsp; **11 new** and **8 updated** incidents &nbsp;·&nbsp; 24,515 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 7 |
-| Cloudflare | 5 |
-| Supabase | 4 |
-| OpenAI | 3 |
+| Twilio | 6 |
+| Cloudflare | 3 |
 | Zoom | 3 |
+| GitHub | 2 |
+| OpenAI | 2 |
 | Elastic Cloud | 2 |
 
 Most severe this run:
 
-- `critical` **Grafana Cloud** — Various Errors in prod-us-east-0
 - `critical` **Elastic Cloud** — Issues with Deployments on Azure
 - `major` **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions
 

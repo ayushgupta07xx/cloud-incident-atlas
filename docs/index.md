@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,504 incidents**. Updated 2026-12-18.
+Cross-vendor incident data for 25 providers. Corpus: **24,515 incidents**. Updated 2026-12-19.
 
 ## Last 30 days
 
-- Incidents recorded: **398**
-- Major or worse: **43**
+- Incidents recorded: **388**
+- Major or worse: **40**
 
 ## Reliability by provider (all time)
 
@@ -15,60 +15,52 @@ Cross-vendor incident data for 25 providers. Corpus: **24,504 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6981 | 239m | 510m |
+| Cloudflare | cdn | 6982 | 239m | 510m |
 | Confluent Cloud | data | 270 | 194m | 1578m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
-| Elastic Cloud | observability | 267 | 192m | 1462m |
+| Elastic Cloud | observability | 267 | 192m | 1616m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 698 | 66m | 272m |
-| Grafana Cloud | observability | 826 | 91m | 1132m |
+| GitHub | devtools | 699 | 66m | 271m |
+| Grafana Cloud | observability | 827 | 92m | 1132m |
 | HashiCorp Cloud | devtools | 57 | 179m | 4920m |
 | MongoDB Atlas | data | 283 | 120m | 1390m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
-| OpenAI | ai | 173 | 111m | 895m |
+| OpenAI | ai | 175 | 111m | 875m |
 | Sentry | observability | 359 | 84m | 351m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 478 | 148m | 1242m |
-| Twilio | comms | 11486 | 274m | 1154m |
+| Twilio | comms | 11491 | 274m | 1154m |
 | Vercel | paas | 402 | 72m | 357m |
-| Zoom | comms | 238 | 101m | 1420m |
+| Zoom | comms | 239 | 102m | 1427m |
 
-## New since last run (17)
+## New since last run (11)
 
-- **Cloudflare** — Incorrect geo location for some Cloudflare WARP users (`minor`)
-- **Cloudflare** — Increased latency and packet loss in Mumbai and New Delhi. (`minor`)
-- **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions (`major`)
-- **Grafana Cloud** — Various Errors in prod-us-east-0 (`critical`)
-- **Supabase** — Intermittent 526 errors when connecting to projects (`minor`)
-- **Supabase** — Some users experiencing issues accessing the dashboard (`major`)
-- **Supabase** — Supavisor degradation in ap-south-1 from 18:10-18:25 UTC on 17 December (`minor`)
-- **OpenAI** — Issue creating new support requests (`none`)
-- **OpenAI** — Elevated errors with ChatGPT Work conversations (`none`)
-- **Twilio** — Messaging Delivery Status Information Issues (`minor`)
-- **Twilio** — Automated Alert: No Customer Impact (`none`)
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Digitel Venezuela (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Tigo Bolivia (`minor`)
-- **Twilio** — Voice Log Archives Page Errors in Console (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Tigo Guatemala (`minor`)
-- **Zoom** — Service Degradation Affecting Zoom Simulive Webinar (`minor`)
-- **Zoom** — Service Degradation Affecting Outbound Calling for a Subset of Users in Argentina (`minor`)
+- **Cloudflare** — PagerDuty Alert Delivery Delays (`minor`)
+- **GitHub** — Incident with GitHub services (`none`)
+- **Grafana Cloud** — Delayed Product Activation for Newly Created Stacks in prod-eu-west-4 (`minor`)
+- **OpenAI** — Issues with Codex reviews, ChatGPT Automations, and API webhooks (`minor`)
+- **OpenAI** — Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) (`minor`)
+- **Twilio** — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia (`minor`)
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Cogeno Canada (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Freedom Canada (`minor`)
+- **Twilio** — Voice Insights Events and Metrics Issues in US East and Ireland (`none`)
+- **Zoom** — Service Degradation Affecting Zoom Contact Center Chat Messages (`minor`)
 
-## Updated since last run (10)
+## Updated since last run (8)
 
-- **Cloudflare** — Network Performance Issues in Asia Pacific → `resolved`
-- **Cloudflare** — Increased HTTP Response Times → `identified`
+- **Cloudflare** — Increased HTTP Response Times → `resolved`
 - **Cloudflare** — Increased Errors for Durable Objects and Downstream Services in Paris datacenter → `resolved`
-- **HashiCorp Cloud** — We are providing an update on the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). → `monitoring`
-- **Elastic Cloud** — Issues with Deployments on Azure → `monitoring`
-- **Sentry** — Error event processing is delayed → `resolved`
-- **Supabase** — Delayed project operations in EU regions → `resolved`
-- **OpenAI** — Elevated errors with ChatGPT conversations → `resolved`
-- **Twilio** — Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia → `identified`
-- **Zoom** — Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center → `monitoring`
+- **GitHub** — Disruption with some GitHub services due to Docker outage → `resolved`
+- **Elastic Cloud** — Issues with Deployments on Azure → `resolved`
+- **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `identified`
+- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia → `identified`
+- **Zoom** — Service Degradation Affecting Zoom Simulive Webinar → `resolved`
+- **Zoom** — Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center → `resolved`
 
 ---
 
