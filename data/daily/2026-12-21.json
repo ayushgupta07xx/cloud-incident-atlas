@@ -1,0 +1,252 @@
+{
+  "changed": [
+    {
+      "category": "observability",
+      "components": [],
+      "created_at": "2026-12-17T17:46:29.655000+00:00",
+      "duration_minutes": null,
+      "incident_id": "jth48zp1stsp",
+      "provider_id": "elastic",
+      "provider_name": "Elastic Cloud",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/dkc6mdh8v0lc",
+      "status": "identified",
+      "title": "Azure Snapshot Corruption affecting certain Elasticsearch versions",
+      "update_count": 7,
+      "updated_at": "2026-12-21T09:54:17.970000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [],
+      "created_at": "2026-12-16T16:07:38+00:00",
+      "duration_minutes": 6669.7,
+      "incident_id": "01M9ZSQYQBMCWB0DVP40P8WEY5",
+      "provider_id": "hashicorp",
+      "provider_name": "HashiCorp Cloud",
+      "resolved_at": "2026-12-21T07:17:19+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "HCP Boundary Managing Clusters Degradation",
+      "update_count": 5,
+      "updated_at": "2026-12-21T07:17:19+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Other"
+      ],
+      "created_at": "2026-12-19T15:39:06.683000+00:00",
+      "duration_minutes": null,
+      "incident_id": "0dqqkr2kcdk8",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/frbzwytst7vp",
+      "status": "identified",
+      "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
+      "update_count": 7,
+      "updated_at": "2026-12-20T23:36:47.982000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Latin America"
+      ],
+      "created_at": "2026-12-14T15:34:11.907000+00:00",
+      "duration_minutes": null,
+      "incident_id": "g546y8dlg4rl",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ggt5n7cdcnmz",
+      "status": "identified",
+      "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
+      "update_count": 21,
+      "updated_at": "2026-12-21T00:31:12.257000+00:00"
+    }
+  ],
+  "date": "2026-12-21",
+  "new": [
+    {
+      "category": "cdn",
+      "components": [
+        "S\u00e3o Paulo, Brazil - (GRU)"
+      ],
+      "created_at": "2026-12-19T19:35:20.034000+00:00",
+      "duration_minutes": 1218.5,
+      "incident_id": "1se6byabmz0c",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-20T15:53:47.100000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/1se6byabmz0c",
+      "status": "resolved",
+      "title": "Network Performance Issues in S\u00e3o Paulo, Brazil",
+      "update_count": 4,
+      "updated_at": "2026-12-20T15:53:47.100000+00:00"
+    },
+    {
+      "category": "ai",
+      "components": [],
+      "created_at": "2026-12-20T01:03:17+00:00",
+      "duration_minutes": 162.6,
+      "incident_id": "01MA8FJX2WRMQ34T4AB3ATABZZ",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "resolved_at": "2026-12-20T03:45:50+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Elevated errors and latency across several APIs",
+      "update_count": 3,
+      "updated_at": "2026-12-20T03:45:50+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, APAC"
+      ],
+      "created_at": "2026-12-21T11:52:29.811000+00:00",
+      "duration_minutes": null,
+      "incident_id": "0y1x3804xzk4",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/d35vcrpqdpgf",
+      "status": "identified",
+      "title": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
+      "update_count": 2,
+      "updated_at": "2026-12-21T11:55:47.390000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-21T02:09:38.530000+00:00",
+      "duration_minutes": null,
+      "incident_id": "4949qdplgtrm",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/jhtxcb45g1zs",
+      "status": "monitoring",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
+      "update_count": 5,
+      "updated_at": "2026-12-21T08:15:51.028000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, APAC",
+        "Voice, Middle East & Africa",
+        "Voice, Europe",
+        "Voice, North America",
+        "Voice, Latin America"
+      ],
+      "created_at": "2026-12-21T11:18:51.876000+00:00",
+      "duration_minutes": null,
+      "incident_id": "jcy8q2yk8vlm",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/d0yqhhtl965q",
+      "status": "monitoring",
+      "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
+      "update_count": 3,
+      "updated_at": "2026-12-21T11:20:57.772000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-20T12:56:40.169000+00:00",
+      "duration_minutes": 490.1,
+      "incident_id": "x23b19jqz34g",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-20T21:06:44.733000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/dtjq2t9z2y02",
+      "status": "resolved",
+      "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia",
+      "update_count": 6,
+      "updated_at": "2026-12-20T21:06:44.755000+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [
+        "ARN1 - Stockholm, Sweden",
+        "BOM1 - Mumbai, India",
+        "CDG1 - Paris, France, Europe",
+        "CLE1 - Cleveland, East US",
+        "CPT1 - Cape Town, South Africa",
+        "DUB1 - Dublin, Ireland",
+        "FRA1 - Frankfurt, Germany, Europe",
+        "GRU1 - S\u00e3o Paulo, Brazil",
+        "HKG1 - Hong Kong",
+        "HND1 - Tokyo, Japan",
+        "IAD1 - Washington DC, USA",
+        "ICN1 - Seoul, South Korea",
+        "KIX1 - Osaka, Japan",
+        "LHR1 - London, UK",
+        "PDX1 - Portland, West US",
+        "SFO1 - San Francisco, CA, USA",
+        "SIN1 - Singapore",
+        "SYD1 - Sydney, Australia",
+        "YUL1 - Montr\u00e9al, Canada"
+      ],
+      "created_at": "2026-12-20T20:19:12.102000+00:00",
+      "duration_minutes": 190.2,
+      "incident_id": "lvsvjh9pl9wm",
+      "provider_id": "vercel",
+      "provider_name": "Vercel",
+      "resolved_at": "2026-12-20T23:29:23.724000+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/hpyv3rdptmv5",
+      "status": "resolved",
+      "title": "Elevated CDN request and function errors",
+      "update_count": 2,
+      "updated_at": "2026-12-20T23:29:23.746000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Zoom Canvas"
+      ],
+      "created_at": "2026-12-21T04:23:00.731000+00:00",
+      "duration_minutes": 62.9,
+      "incident_id": "2tv1xzmbqn1k",
+      "provider_id": "zoom",
+      "provider_name": "Zoom",
+      "resolved_at": "2026-12-21T05:25:52.082000+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": "https://stspg.io/szbt470hmzb7",
+      "status": "resolved",
+      "title": "Service Degradation Affecting Zoom Canvas in US Region",
+      "update_count": 2,
+      "updated_at": "2026-12-21T05:25:52.106000+00:00"
+    }
+  ],
+  "runs": 1
+}
