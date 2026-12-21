@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,515 incidents**. Updated 2026-12-19.
+Cross-vendor incident data for 25 providers. Corpus: **24,523 incidents**. Updated 2026-12-21.
 
 ## Last 30 days
 
-- Incidents recorded: **388**
-- Major or worse: **40**
+- Incidents recorded: **376**
+- Major or worse: **39**
 
 ## Reliability by provider (all time)
 
@@ -15,7 +15,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,515 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6982 | 239m | 510m |
+| Cloudflare | cdn | 6983 | 239m | 510m |
 | Confluent Cloud | data | 270 | 194m | 1578m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
@@ -24,43 +24,36 @@ Cross-vendor incident data for 25 providers. Corpus: **24,515 incidents**. Updat
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 699 | 66m | 271m |
 | Grafana Cloud | observability | 827 | 92m | 1132m |
-| HashiCorp Cloud | devtools | 57 | 179m | 4920m |
+| HashiCorp Cloud | devtools | 57 | 187m | 5471m |
 | MongoDB Atlas | data | 283 | 120m | 1390m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
-| OpenAI | ai | 175 | 111m | 875m |
+| OpenAI | ai | 176 | 113m | 873m |
 | Sentry | observability | 359 | 84m | 351m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 478 | 148m | 1242m |
-| Twilio | comms | 11491 | 274m | 1154m |
-| Vercel | paas | 402 | 72m | 357m |
-| Zoom | comms | 239 | 102m | 1427m |
+| Twilio | comms | 11495 | 274m | 1154m |
+| Vercel | paas | 403 | 72m | 356m |
+| Zoom | comms | 240 | 101m | 1425m |
 
-## New since last run (11)
+## New since last run (8)
 
-- **Cloudflare** — PagerDuty Alert Delivery Delays (`minor`)
-- **GitHub** — Incident with GitHub services (`none`)
-- **Grafana Cloud** — Delayed Product Activation for Newly Created Stacks in prod-eu-west-4 (`minor`)
-- **OpenAI** — Issues with Codex reviews, ChatGPT Automations, and API webhooks (`minor`)
-- **OpenAI** — Elevated errors across ChatGPT plans (Plus, Pro, Business, Team) (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from Twilio to Celcom Malaysia (`minor`)
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Cogeno Canada (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Tune Talk and XOX Malaysia (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Freedom Canada (`minor`)
-- **Twilio** — Voice Insights Events and Metrics Issues in US East and Ireland (`none`)
-- **Zoom** — Service Degradation Affecting Zoom Contact Center Chat Messages (`minor`)
+- **Cloudflare** — Network Performance Issues in São Paulo, Brazil (`minor`)
+- **Vercel** — Elevated CDN request and function errors (`major`)
+- **OpenAI** — Elevated errors and latency across several APIs (`major`)
+- **Twilio** — SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam (`minor`)
+- **Twilio** — Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries (`minor`)
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait (`minor`)
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to WOM Colombia (`minor`)
+- **Zoom** — Service Degradation Affecting Zoom Canvas in US Region (`none`)
 
-## Updated since last run (8)
+## Updated since last run (4)
 
-- **Cloudflare** — Increased HTTP Response Times → `resolved`
-- **Cloudflare** — Increased Errors for Durable Objects and Downstream Services in Paris datacenter → `resolved`
-- **GitHub** — Disruption with some GitHub services due to Docker outage → `resolved`
-- **Elastic Cloud** — Issues with Deployments on Azure → `resolved`
+- **HashiCorp Cloud** — HCP Boundary Managing Clusters Degradation → `resolved`
 - **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `identified`
-- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia → `identified`
-- **Zoom** — Service Degradation Affecting Zoom Simulive Webinar → `resolved`
-- **Zoom** — Service Degradation Affecting Inbound Calls for a subset of users with Zoom Contact Center → `resolved`
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Cogeno Canada → `identified`
+- **Twilio** — Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia → `identified`
 
 ---
 
