@@ -132007,10 +132007,10 @@
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/zwsswrpn2m61",
-    "status": "resolved",
+    "status": "postmortem",
     "title": "INC20000401",
-    "update_count": 8,
-    "updated_at": "2026-12-14T05:12:28.793000+00:00"
+    "update_count": 9,
+    "updated_at": "2026-12-21T22:50:48.582000+00:00"
   },
   {
     "category": "ai",
@@ -132292,9 +132292,9 @@
     "severity_rank": 1,
     "shortlink": "https://stspg.io/ggt5n7cdcnmz",
     "status": "identified",
-    "title": "Voice Call Audio Quality Degradation Between Twilio and Multiple Networks in Colombia",
-    "update_count": 21,
-    "updated_at": "2026-12-21T00:31:12.257000+00:00"
+    "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia",
+    "update_count": 22,
+    "updated_at": "2026-12-22T00:31:42.010000+00:00"
   },
   {
     "category": "comms",
@@ -133323,8 +133323,8 @@
     "shortlink": "https://www.cloudflarestatus.com/incidents/qknwl1v68721",
     "status": "investigating",
     "title": "Incorrect geo location for some Cloudflare WARP users",
-    "update_count": 1,
-    "updated_at": "2026-12-18T07:26:16.371000+00:00"
+    "update_count": 2,
+    "updated_at": "2026-12-21T15:35:44.060000+00:00"
   },
   {
     "category": "comms",
@@ -133569,7 +133569,9 @@
   {
     "category": "comms",
     "components": [
-      "Other"
+      "SMS Long Code, North America",
+      "SMS Short Code, North America",
+      "SMS Toll-Free, North America"
     ],
     "created_at": "2026-12-19T15:39:06.683000+00:00",
     "duration_minutes": null,
@@ -133580,10 +133582,10 @@
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/frbzwytst7vp",
-    "status": "identified",
+    "status": "monitoring",
     "title": "SMS Delivery Receipt Delays from Twilio to Cogeno Canada",
-    "update_count": 7,
-    "updated_at": "2026-12-20T23:36:47.982000+00:00"
+    "update_count": 9,
+    "updated_at": "2026-12-22T16:45:51.928000+00:00"
   },
   {
     "category": "cdn",
@@ -133663,7 +133665,7 @@
       "SYD1 - Sydney, Australia",
       "YUL1 - Montr\u00e9al, Canada"
     ],
-    "created_at": "2026-12-20T20:19:12.102000+00:00",
+    "created_at": "2026-12-20T20:19:12+00:00",
     "duration_minutes": 190.2,
     "incident_id": "lvsvjh9pl9wm",
     "provider_id": "vercel",
@@ -133675,7 +133677,7 @@
     "status": "resolved",
     "title": "Elevated CDN request and function errors",
     "update_count": 2,
-    "updated_at": "2026-12-20T23:29:23.746000+00:00"
+    "updated_at": "2026-12-21T18:19:20.458000+00:00"
   },
   {
     "category": "comms",
@@ -133683,18 +133685,18 @@
       "SMS, Middle East & Africa"
     ],
     "created_at": "2026-12-21T02:09:38.530000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 593.8,
     "incident_id": "4949qdplgtrm",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-21T12:03:26.104000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/jhtxcb45g1zs",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait",
-    "update_count": 5,
-    "updated_at": "2026-12-21T08:15:51.028000+00:00"
+    "update_count": 6,
+    "updated_at": "2026-12-21T12:03:26.125000+00:00"
   },
   {
     "category": "comms",
@@ -133725,18 +133727,18 @@
       "Voice, Latin America"
     ],
     "created_at": "2026-12-21T11:18:51.876000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 238.4,
     "incident_id": "jcy8q2yk8vlm",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-21T15:17:18.671000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/d0yqhhtl965q",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries",
-    "update_count": 3,
-    "updated_at": "2026-12-21T11:20:57.772000+00:00"
+    "update_count": 5,
+    "updated_at": "2026-12-21T15:17:18.698000+00:00"
   },
   {
     "category": "comms",
@@ -133744,17 +133746,272 @@
       "SMS, APAC"
     ],
     "created_at": "2026-12-21T11:52:29.811000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 210.4,
     "incident_id": "0y1x3804xzk4",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-21T15:22:55.434000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/d35vcrpqdpgf",
-    "status": "identified",
+    "status": "resolved",
     "title": "SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam",
+    "update_count": 5,
+    "updated_at": "2026-12-21T15:22:55.456000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Flex Admin Console"
+    ],
+    "created_at": "2026-12-21T12:27:19.546000+00:00",
+    "duration_minutes": 70.0,
+    "incident_id": "9mzdh6m4gnh4",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-21T13:37:17.271000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/nly4c3cv5drk",
+    "status": "resolved",
+    "title": "Issues Accessing the Plugins Tab in Flex Contact Center Settings",
+    "update_count": 4,
+    "updated_at": "2026-12-21T13:37:17.302000+00:00"
+  },
+  {
+    "category": "paas",
+    "components": [
+      "Blob"
+    ],
+    "created_at": "2026-12-21T13:38:05.466000+00:00",
+    "duration_minutes": 14.2,
+    "incident_id": "zg1kbyd1497s",
+    "provider_id": "vercel",
+    "provider_name": "Vercel",
+    "resolved_at": "2026-12-21T13:52:16.683000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/dgfx36qnw3x5",
+    "status": "resolved",
+    "title": "Elevated latency and errors in the Blob API in Washington (iad1)",
     "update_count": 2,
-    "updated_at": "2026-12-21T11:55:47.390000+00:00"
+    "updated_at": "2026-12-21T13:52:16.707000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Amsterdam, Netherlands - (AMS)"
+    ],
+    "created_at": "2026-12-21T14:27:17.124000+00:00",
+    "duration_minutes": 234.8,
+    "incident_id": "afbqfnpw4xve",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-21T18:22:07.795000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/afbqfnpw4xve",
+    "status": "resolved",
+    "title": "Increased HTTP Errors in Amsterdam",
+    "update_count": 3,
+    "updated_at": "2026-12-21T18:22:07.795000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Europe"
+    ],
+    "created_at": "2026-12-21T14:46:58.974000+00:00",
+    "duration_minutes": 499.7,
+    "incident_id": "8zhxbd4ylj91",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-21T23:06:39.023000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/nbxphzzy1j6y",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to Lifecell Ukraine",
+    "update_count": 6,
+    "updated_at": "2026-12-21T23:06:39.046000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Calling (Inbound/Outbound)",
+      "Voice (Inbound/Outbound)"
+    ],
+    "created_at": "2026-12-21T15:44:37.216000+00:00",
+    "duration_minutes": 13.7,
+    "incident_id": "ynlgp6grmqp1",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-21T15:58:18.540000+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": "https://stspg.io/7g3yfdz8bx5m",
+    "status": "resolved",
+    "title": "Service degradation caused call drops for Zoom Contact Center and Zoom Phone in the Europe region",
+    "update_count": 2,
+    "updated_at": "2026-12-21T15:58:18.564000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [],
+    "created_at": "2026-12-21T18:12:24.758000+00:00",
+    "duration_minutes": null,
+    "incident_id": "l5wiasj8yc5m",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-19T19:01:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/l5wiasj8yc5m",
+    "status": "resolved",
+    "title": "Elevated R2 error rates in Europe",
+    "update_count": 1,
+    "updated_at": "2026-12-21T18:12:48.107000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "Fleet Management"
+    ],
+    "created_at": "2026-12-21T20:39:05.669000+00:00",
+    "duration_minutes": 247.5,
+    "incident_id": "z9kv3xxmq4yx",
+    "provider_id": "grafana",
+    "provider_name": "Grafana Cloud",
+    "resolved_at": "2026-12-22T00:46:33.983000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/5pvd9yf8vgrh",
+    "status": "resolved",
+    "title": "Fleet management Degraded performance",
+    "update_count": 3,
+    "updated_at": "2026-12-22T00:46:34.010000+00:00"
+  },
+  {
+    "category": "paas",
+    "components": [],
+    "created_at": "2026-12-21T23:11:36+00:00",
+    "duration_minutes": 130.1,
+    "incident_id": "01MADDZVT7FS53SH76SJTJAW3G",
+    "provider_id": "supabase",
+    "provider_name": "Supabase",
+    "resolved_at": "2026-12-22T01:21:39+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "GitHub preview branches stuck at configure",
+    "update_count": 4,
+    "updated_at": "2026-12-22T01:21:39+00:00"
+  },
+  {
+    "category": "data",
+    "components": [
+      "Confluent Cloud"
+    ],
+    "created_at": "2026-12-22T00:26:00.604000+00:00",
+    "duration_minutes": null,
+    "incident_id": "9r2r1wtlv4q5",
+    "provider_id": "confluent",
+    "provider_name": "Confluent Cloud",
+    "resolved_at": null,
+    "severity": "major",
+    "severity_rank": 2,
+    "shortlink": "https://stspg.io/8qc9950mds7v",
+    "status": "identified",
+    "title": "New Confluent Cloud account sign-ups temporarily unavailable",
+    "update_count": 1,
+    "updated_at": "2026-12-22T00:26:00.700000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-22T01:55:08+00:00",
+    "duration_minutes": 42.4,
+    "incident_id": "01MADQB9K6CRMDT4VZCF2M012V",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": "2026-12-22T02:37:30+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "app.terraform.io increased error rates",
+    "update_count": 3,
+    "updated_at": "2026-12-22T02:37:30+00:00"
+  },
+  {
+    "category": "paas",
+    "components": [],
+    "created_at": "2026-12-22T06:14:20+00:00",
+    "duration_minutes": null,
+    "incident_id": "01MAE65WTDXSWXZQQA46GAQ68N",
+    "provider_id": "supabase",
+    "provider_name": "Supabase",
+    "resolved_at": "2026-12-22T04:35:00+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "Project restarts due to backend disk updates",
+    "update_count": 1,
+    "updated_at": "2026-12-22T06:18:38+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-22T15:29:38+00:00",
+    "duration_minutes": 96.2,
+    "incident_id": "01MAF5YPFT3DAGK8JP9826PACJ",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": "2026-12-22T17:05:47+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "app.terraform.io UI latency",
+    "update_count": 3,
+    "updated_at": "2026-12-22T17:05:47+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-22T16:30:56.522000+00:00",
+    "duration_minutes": 12.7,
+    "incident_id": "m2td10j57zfm",
+    "provider_id": "github",
+    "provider_name": "GitHub",
+    "resolved_at": "2026-12-22T16:43:37.452000+00:00",
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": "https://stspg.io/zcn5640kpqlf",
+    "status": "resolved",
+    "title": "Missing Code Scanning/Quality runs on some PRs",
+    "update_count": 4,
+    "updated_at": "2026-12-22T16:43:37.480000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "ZoomMate"
+    ],
+    "created_at": "2026-12-22T16:47:44.443000+00:00",
+    "duration_minutes": 8.4,
+    "incident_id": "l8lk2p2v9sgr",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-22T16:56:11.404000+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": "https://stspg.io/5fdgnnd51g0l",
+    "status": "resolved",
+    "title": "Service Degradation Affecting ZoomMate in US Region",
+    "update_count": 2,
+    "updated_at": "2026-12-22T16:56:11.428000+00:00"
   }
 ]
