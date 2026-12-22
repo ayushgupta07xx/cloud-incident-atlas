@@ -4,19 +4,19 @@
 
 | Provider | Category | Incidents | Median MTTR | p90 MTTR | Longest |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Twilio | comms | 11495 | 4.6h | 19.2h | 1174.9h |
-| Cloudflare | cdn | 6983 | 4.0h | 8.5h | 5350.4h |
-| Grafana Cloud | observability | 827 | 1.5h | 18.9h | 2571.2h |
-| GitHub | devtools | 699 | 1.1h | 4.5h | 62.0h |
+| Twilio | comms | 11497 | 4.6h | 19.2h | 1174.9h |
+| Cloudflare | cdn | 6985 | 4.0h | 8.5h | 5350.4h |
+| Grafana Cloud | observability | 828 | 1.5h | 18.9h | 2571.2h |
+| GitHub | devtools | 700 | 1.1h | 4.5h | 62.0h |
 | DigitalOcean | cloud | 515 | 2.4h | 9.6h | 304.2h |
-| Supabase | paas | 478 | 2.5h | 20.7h | 2129.0h |
-| Vercel | paas | 403 | 1.2h | 5.9h | 339.2h |
+| Supabase | paas | 480 | 2.5h | 20.7h | 2129.0h |
+| Vercel | paas | 404 | 1.2h | 5.9h | 339.2h |
 | Sentry | observability | 359 | 1.4h | 5.8h | 668.4h |
 | CircleCI | devtools | 331 | 1.1h | 8.0h | 96.0h |
 | MongoDB Atlas | data | 283 | 2.0h | 23.2h | 4467.0h |
-| Confluent Cloud | data | 270 | 3.2h | 26.3h | 2821.4h |
+| Confluent Cloud | data | 271 | 3.2h | 26.3h | 2821.4h |
 | Elastic Cloud | observability | 267 | 3.2h | 26.9h | 708.5h |
-| Zoom | comms | 240 | 1.7h | 23.7h | 1944.0h |
+| Zoom | comms | 242 | 1.7h | 23.7h | 1944.0h |
 | Netlify | paas | 238 | 41m | 3.9h | 347.3h |
 | Discord | comms | 228 | 56m | 4.9h | 664.8h |
 | Snowflake | data | 219 | 2.0h | 10.0h | 1844.0h |
@@ -25,7 +25,7 @@
 | New Relic | observability | 112 | 1.0h | 5.1h | 52.3h |
 | Amazon Web Services | cloud | 97 | — | — | — |
 | npm | devtools | 70 | 1.8h | 5.9h | 20.9h |
-| HashiCorp Cloud | devtools | 57 | 3.1h | 91.2h | 283.9h |
+| HashiCorp Cloud | devtools | 59 | 2.9h | 91.1h | 283.9h |
 | Atlassian | devtools | 39 | 2.0h | 37.4h | 261.0h |
 | Google Cloud Platform | cloud | 8 | 8.4h | — | 516.0h |
 | Microsoft Azure | cloud | 1 | — | — | — |
@@ -35,10 +35,10 @@
 | Category | Providers | Incidents | Major or worse |
 | --- | ---: | ---: | ---: |
 | ai | 1 | 176 | 22 |
-| cdn | 1 | 6983 | 148 |
+| cdn | 1 | 6985 | 148 |
 | cloud | 4 | 621 | 37 |
-| comms | 3 | 11963 | 123 |
-| data | 3 | 772 | 282 |
-| devtools | 5 | 1196 | 260 |
-| observability | 5 | 1693 | 610 |
-| paas | 3 | 1119 | 258 |
+| comms | 3 | 11967 | 123 |
+| data | 3 | 773 | 283 |
+| devtools | 5 | 1199 | 261 |
+| observability | 5 | 1694 | 610 |
+| paas | 3 | 1122 | 258 |

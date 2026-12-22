@@ -31,22 +31,22 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-21 11:59 UTC` &nbsp;·&nbsp; **8 new** and **4 updated** incidents &nbsp;·&nbsp; 24,523 total
+**Last ingest** &nbsp;`2026-12-22 17:15 UTC` &nbsp;·&nbsp; **14 new** and **8 updated** incidents &nbsp;·&nbsp; 24,537 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 6 |
-| Cloudflare | 1 |
-| Vercel | 1 |
-| OpenAI | 1 |
-| Zoom | 1 |
-| HashiCorp Cloud | 1 |
+| Twilio | 7 |
+| Cloudflare | 3 |
+| HashiCorp Cloud | 2 |
+| Vercel | 2 |
+| Supabase | 2 |
+| Zoom | 2 |
 
 Most severe this run:
 
+- `critical` **GitHub** — Missing Code Scanning/Quality runs on some PRs
+- `major` **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable
 - `major` **Vercel** — Elevated CDN request and function errors
-- `major` **OpenAI** — Elevated errors and latency across several APIs
-- `major` **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions
 
 <!-- STATUS:END -->
 
