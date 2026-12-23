@@ -1,10 +1,10 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,537 incidents**. Updated 2026-12-22.
+Cross-vendor incident data for 25 providers. Corpus: **24,542 incidents**. Updated 2026-12-23.
 
 ## Last 30 days
 
-- Incidents recorded: **387**
+- Incidents recorded: **384**
 - Major or worse: **41**
 
 ## Reliability by provider (all time)
@@ -15,7 +15,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,537 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6985 | 239m | 510m |
+| Cloudflare | cdn | 6988 | 239m | 510m |
 | Confluent Cloud | data | 271 | 194m | 1578m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
@@ -23,7 +23,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,537 incidents**. Updat
 | Elastic Cloud | observability | 267 | 192m | 1616m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 700 | 66m | 271m |
-| Grafana Cloud | observability | 828 | 92m | 1132m |
+| Grafana Cloud | observability | 829 | 92m | 1132m |
 | HashiCorp Cloud | devtools | 59 | 172m | 5468m |
 | MongoDB Atlas | data | 283 | 120m | 1390m |
 | Netlify | paas | 238 | 41m | 235m |
@@ -32,38 +32,25 @@ Cross-vendor incident data for 25 providers. Corpus: **24,537 incidents**. Updat
 | OpenAI | ai | 176 | 113m | 873m |
 | Sentry | observability | 359 | 84m | 351m |
 | Snowflake | data | 219 | 122m | 598m |
-| Supabase | paas | 480 | 148m | 1240m |
-| Twilio | comms | 11497 | 274m | 1152m |
+| Supabase | paas | 481 | 148m | 1240m |
+| Twilio | comms | 11497 | 274m | 1154m |
 | Vercel | paas | 404 | 72m | 354m |
 | Zoom | comms | 242 | 101m | 1421m |
 
-## New since last run (14)
+## New since last run (5)
 
-- **Cloudflare** — Increased HTTP Errors in Amsterdam (`minor`)
-- **Cloudflare** — Elevated R2 error rates in Europe (`minor`)
-- **GitHub** — Missing Code Scanning/Quality runs on some PRs (`critical`)
-- **HashiCorp Cloud** — app.terraform.io UI latency (`minor`)
-- **HashiCorp Cloud** — app.terraform.io increased error rates (`none`)
-- **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable (`major`)
-- **Grafana Cloud** — Fleet management Degraded performance (`minor`)
-- **Vercel** — Elevated latency and errors in the Blob API in Washington (iad1) (`minor`)
-- **Supabase** — Project restarts due to backend disk updates (`none`)
-- **Supabase** — GitHub preview branches stuck at configure (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Lifecell Ukraine (`minor`)
-- **Twilio** — Issues Accessing the Plugins Tab in Flex Contact Center Settings (`minor`)
-- **Zoom** — Service Degradation Affecting ZoomMate in US Region (`none`)
-- **Zoom** — Service degradation caused call drops for Zoom Contact Center and Zoom Phone in the Europe region (`none`)
+- **Cloudflare** — Increased latency and cache purge delays in London, UK (`minor`)
+- **Cloudflare** — Durable Objects and Downstream Service Errors in Western North America (`minor`)
+- **Cloudflare** — Cloudflare Email Sending Setup Issues (`minor`)
+- **Grafana Cloud** — Delayed personal notifications in IRM (prod-eu-west-0) (`minor`)
+- **Supabase** — Errors while connecting to projects in eu-west-1 on 21 December (`minor`)
 
-## Updated since last run (8)
+## Updated since last run (4)
 
-- **Cloudflare** — Incorrect geo location for some Cloudflare WARP users → `investigating`
-- **Snowflake** — INC20000401 → `postmortem`
-- **Vercel** — Elevated CDN request and function errors → `resolved`
-- **Twilio** — SMS Delivery Delays from Twilio to Multiple Networks in Brunei Darussalam → `resolved`
-- **Twilio** — Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Multiple Countries → `resolved`
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender Type to Ooredoo Kuwait → `resolved`
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Cogeno Canada → `monitoring`
-- **Twilio** — Voice Call Audio Quality Degradation between a Subset of Twilio Phone Numbers and Multiple Networks in Colombia → `identified`
+- **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable → `identified`
+- **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `monitoring`
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Cogeno Canada → `resolved`
+- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia → `identified`
 
 ---
 

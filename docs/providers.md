@@ -5,11 +5,11 @@
 | Provider | Category | Incidents | Median MTTR | p90 MTTR | Longest |
 | --- | --- | ---: | ---: | ---: | ---: |
 | Twilio | comms | 11497 | 4.6h | 19.2h | 1174.9h |
-| Cloudflare | cdn | 6985 | 4.0h | 8.5h | 5350.4h |
-| Grafana Cloud | observability | 828 | 1.5h | 18.9h | 2571.2h |
+| Cloudflare | cdn | 6988 | 4.0h | 8.5h | 5350.4h |
+| Grafana Cloud | observability | 829 | 1.5h | 18.9h | 2571.2h |
 | GitHub | devtools | 700 | 1.1h | 4.5h | 62.0h |
 | DigitalOcean | cloud | 515 | 2.4h | 9.6h | 304.2h |
-| Supabase | paas | 480 | 2.5h | 20.7h | 2129.0h |
+| Supabase | paas | 481 | 2.5h | 20.7h | 2129.0h |
 | Vercel | paas | 404 | 1.2h | 5.9h | 339.2h |
 | Sentry | observability | 359 | 1.4h | 5.8h | 668.4h |
 | CircleCI | devtools | 331 | 1.1h | 8.0h | 96.0h |
@@ -35,10 +35,10 @@
 | Category | Providers | Incidents | Major or worse |
 | --- | ---: | ---: | ---: |
 | ai | 1 | 176 | 22 |
-| cdn | 1 | 6985 | 148 |
+| cdn | 1 | 6988 | 148 |
 | cloud | 4 | 621 | 37 |
 | comms | 3 | 11967 | 123 |
 | data | 3 | 773 | 283 |
 | devtools | 5 | 1199 | 261 |
-| observability | 5 | 1694 | 610 |
-| paas | 3 | 1122 | 258 |
+| observability | 5 | 1695 | 610 |
+| paas | 3 | 1123 | 258 |
