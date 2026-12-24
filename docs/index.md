@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,542 incidents**. Updated 2026-12-23.
+Cross-vendor incident data for 25 providers. Corpus: **24,554 incidents**. Updated 2026-12-24.
 
 ## Last 30 days
 
-- Incidents recorded: **384**
-- Major or worse: **41**
+- Incidents recorded: **377**
+- Major or worse: **37**
 
 ## Reliability by provider (all time)
 
@@ -15,7 +15,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,542 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6988 | 239m | 510m |
+| Cloudflare | cdn | 6992 | 239m | 510m |
 | Confluent Cloud | data | 271 | 194m | 1578m |
 | Datadog | observability | 128 | 72m | 224m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
@@ -23,9 +23,9 @@ Cross-vendor incident data for 25 providers. Corpus: **24,542 incidents**. Updat
 | Elastic Cloud | observability | 267 | 192m | 1616m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 700 | 66m | 271m |
-| Grafana Cloud | observability | 829 | 92m | 1132m |
-| HashiCorp Cloud | devtools | 59 | 172m | 5468m |
-| MongoDB Atlas | data | 283 | 120m | 1390m |
+| Grafana Cloud | observability | 829 | 93m | 1132m |
+| HashiCorp Cloud | devtools | 60 | 179m | 5467m |
+| MongoDB Atlas | data | 284 | 120m | 1387m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
@@ -33,24 +33,32 @@ Cross-vendor incident data for 25 providers. Corpus: **24,542 incidents**. Updat
 | Sentry | observability | 359 | 84m | 351m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 481 | 148m | 1240m |
-| Twilio | comms | 11497 | 274m | 1154m |
+| Twilio | comms | 11503 | 274m | 1154m |
 | Vercel | paas | 404 | 72m | 354m |
 | Zoom | comms | 242 | 101m | 1421m |
 
-## New since last run (5)
+## New since last run (12)
 
-- **Cloudflare** — Increased latency and cache purge delays in London, UK (`minor`)
-- **Cloudflare** — Durable Objects and Downstream Service Errors in Western North America (`minor`)
-- **Cloudflare** — Cloudflare Email Sending Setup Issues (`minor`)
-- **Grafana Cloud** — Delayed personal notifications in IRM (prod-eu-west-0) (`minor`)
-- **Supabase** — Errors while connecting to projects in eu-west-1 on 21 December (`minor`)
+- **Cloudflare** — Increased HTTP 522 Errors in Frankfurt, Germany (`minor`)
+- **Cloudflare** — Elevated errors when creating Workers with static assets (`minor`)
+- **Cloudflare** — Network Performance Issues in Queretaro, Mexico (`none`)
+- **Cloudflare** — AI Gateway TypeSafe Jev models returning 503 errors (`none`)
+- **HashiCorp Cloud** — HCP Terraform – Delays or failures in account confirmation and password reset emails (`minor`)
+- **MongoDB Atlas** — MongoDB Atlas: Activity Feed events and event-triggered alert notifications missing for some Atlas projects (`none`)
+- **Twilio** — SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers (`minor`)
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Zain Saudi Arabia (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to CTBC Brazil (`minor`)
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria (`none`)
+- **Twilio** — SMS Delivery Failures from Twilio to SoftBank Japan (`minor`)
 
-## Updated since last run (4)
+## Updated since last run (5)
 
+- **Cloudflare** — Increased Errors for Durable Objects and Downstream Services in Paris datacenter → `resolved`
 - **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable → `identified`
 - **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `monitoring`
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Cogeno Canada → `resolved`
-- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Colombia → `identified`
+- **Grafana Cloud** — Delayed personal notifications in IRM (prod-eu-west-0) → `resolved`
+- **Twilio** — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia → `identified`
 
 ---
 

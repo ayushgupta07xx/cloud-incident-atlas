@@ -31,14 +31,14 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-23 13:36 UTC` &nbsp;·&nbsp; **5 new** and **4 updated** incidents &nbsp;·&nbsp; 24,542 total
+**Last ingest** &nbsp;`2026-12-24 17:57 UTC` &nbsp;·&nbsp; **12 new** and **5 updated** incidents &nbsp;·&nbsp; 24,554 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Cloudflare | 3 |
-| Twilio | 2 |
-| Grafana Cloud | 1 |
-| Supabase | 1 |
+| Twilio | 7 |
+| Cloudflare | 5 |
+| HashiCorp Cloud | 1 |
+| MongoDB Atlas | 1 |
 | Confluent Cloud | 1 |
 | Elastic Cloud | 1 |
 
