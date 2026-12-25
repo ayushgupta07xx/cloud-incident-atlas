@@ -1,0 +1,141 @@
+{
+  "changed": [
+    {
+      "category": "data",
+      "components": [
+        "Confluent Cloud"
+      ],
+      "created_at": "2026-12-22T00:26:00.604000+00:00",
+      "duration_minutes": null,
+      "incident_id": "9r2r1wtlv4q5",
+      "provider_id": "confluent",
+      "provider_name": "Confluent Cloud",
+      "resolved_at": null,
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/8qc9950mds7v",
+      "status": "identified",
+      "title": "New Confluent Cloud account sign-ups temporarily unavailable",
+      "update_count": 8,
+      "updated_at": "2026-12-25T12:39:26.389000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Europe"
+      ],
+      "created_at": "2026-12-24T15:03:43.264000+00:00",
+      "duration_minutes": 1256.5,
+      "incident_id": "9zt2bx1t3s43",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-25T12:00:15.158000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/kqj5zqymg5q8",
+      "status": "resolved",
+      "title": "SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers",
+      "update_count": 8,
+      "updated_at": "2026-12-25T12:00:15.179000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Latin America"
+      ],
+      "created_at": "2026-12-14T15:34:11.907000+00:00",
+      "duration_minutes": null,
+      "incident_id": "g546y8dlg4rl",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ggt5n7cdcnmz",
+      "status": "identified",
+      "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
+      "update_count": 25,
+      "updated_at": "2026-12-25T00:32:54.566000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Europe"
+      ],
+      "created_at": "2026-12-24T12:48:16.105000+00:00",
+      "duration_minutes": null,
+      "incident_id": "xdm09gdz2xhz",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/qjfn95slsc02",
+      "status": "investigating",
+      "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+      "update_count": 5,
+      "updated_at": "2026-12-25T04:03:22.942000+00:00"
+    }
+  ],
+  "date": "2026-12-25",
+  "new": [
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-25T08:59:53.382000+00:00",
+      "duration_minutes": null,
+      "incident_id": "57w2dmt590k9",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/6bmcrlq5kzbk",
+      "status": "identified",
+      "title": "SMS Delivery Delays from Twilio to Mobile Oman",
+      "update_count": 3,
+      "updated_at": "2026-12-25T12:05:48.782000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-25T14:39:26.674000+00:00",
+      "duration_minutes": null,
+      "incident_id": "j3bvkkyg8h03",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/7xnv8f2rkzw0",
+      "status": "investigating",
+      "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
+      "update_count": 1,
+      "updated_at": "2026-12-25T14:39:26.757000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-25T14:56:50.639000+00:00",
+      "duration_minutes": null,
+      "incident_id": "pcr1xbv1w34w",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/gnqxmdhmt2xb",
+      "status": "investigating",
+      "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+      "update_count": 1,
+      "updated_at": "2026-12-25T14:56:50.871000+00:00"
+    }
+  ],
+  "runs": 1
+}
