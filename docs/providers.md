@@ -4,7 +4,7 @@
 
 | Provider | Category | Incidents | Median MTTR | p90 MTTR | Longest |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Twilio | comms | 11503 | 4.6h | 19.2h | 1174.9h |
+| Twilio | comms | 11506 | 4.6h | 19.2h | 1174.9h |
 | Cloudflare | cdn | 6992 | 4.0h | 8.5h | 5350.4h |
 | Grafana Cloud | observability | 829 | 1.6h | 18.9h | 2571.2h |
 | GitHub | devtools | 700 | 1.1h | 4.5h | 62.0h |
@@ -37,7 +37,7 @@
 | ai | 1 | 176 | 22 |
 | cdn | 1 | 6992 | 148 |
 | cloud | 4 | 621 | 37 |
-| comms | 3 | 11973 | 123 |
+| comms | 3 | 11976 | 123 |
 | data | 3 | 774 | 283 |
 | devtools | 5 | 1200 | 261 |
 | observability | 5 | 1695 | 610 |

@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,554 incidents**. Updated 2026-12-24.
+Cross-vendor incident data for 25 providers. Corpus: **24,557 incidents**. Updated 2026-12-25.
 
 ## Last 30 days
 
-- Incidents recorded: **377**
-- Major or worse: **37**
+- Incidents recorded: **366**
+- Major or worse: **35**
 
 ## Reliability by provider (all time)
 
@@ -33,31 +33,21 @@ Cross-vendor incident data for 25 providers. Corpus: **24,554 incidents**. Updat
 | Sentry | observability | 359 | 84m | 351m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 481 | 148m | 1240m |
-| Twilio | comms | 11503 | 274m | 1154m |
+| Twilio | comms | 11506 | 274m | 1155m |
 | Vercel | paas | 404 | 72m | 354m |
 | Zoom | comms | 242 | 101m | 1421m |
 
-## New since last run (12)
+## New since last run (3)
 
-- **Cloudflare** — Increased HTTP 522 Errors in Frankfurt, Germany (`minor`)
-- **Cloudflare** — Elevated errors when creating Workers with static assets (`minor`)
-- **Cloudflare** — Network Performance Issues in Queretaro, Mexico (`none`)
-- **Cloudflare** — AI Gateway TypeSafe Jev models returning 503 errors (`none`)
-- **HashiCorp Cloud** — HCP Terraform – Delays or failures in account confirmation and password reset emails (`minor`)
-- **MongoDB Atlas** — MongoDB Atlas: Activity Feed events and event-triggered alert notifications missing for some Atlas projects (`none`)
-- **Twilio** — SMS Delivery Failures from Multiple Networks in Sweden to Twilio Phone Numbers (`minor`)
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Zain Saudi Arabia (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to CTBC Brazil (`minor`)
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria (`none`)
-- **Twilio** — SMS Delivery Failures from Twilio to SoftBank Japan (`minor`)
+- **Twilio** — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico (`minor`)
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Mobile Oman (`minor`)
 
-## Updated since last run (5)
+## Updated since last run (4)
 
-- **Cloudflare** — Increased Errors for Durable Objects and Downstream Services in Paris datacenter → `resolved`
 - **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable → `identified`
-- **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `monitoring`
-- **Grafana Cloud** — Delayed personal notifications in IRM (prod-eu-west-0) → `resolved`
+- **Twilio** — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers → `resolved`
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `investigating`
 - **Twilio** — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia → `identified`
 
 ---

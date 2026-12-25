@@ -31,21 +31,16 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-24 17:57 UTC` &nbsp;·&nbsp; **12 new** and **5 updated** incidents &nbsp;·&nbsp; 24,554 total
+**Last ingest** &nbsp;`2026-12-25 15:03 UTC` &nbsp;·&nbsp; **3 new** and **4 updated** incidents &nbsp;·&nbsp; 24,557 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 7 |
-| Cloudflare | 5 |
-| HashiCorp Cloud | 1 |
-| MongoDB Atlas | 1 |
+| Twilio | 6 |
 | Confluent Cloud | 1 |
-| Elastic Cloud | 1 |
 
 Most severe this run:
 
 - `major` **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable
-- `major` **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions
 
 <!-- STATUS:END -->
 
