@@ -31,11 +31,11 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-25 15:03 UTC` &nbsp;·&nbsp; **3 new** and **4 updated** incidents &nbsp;·&nbsp; 24,557 total
+**Last ingest** &nbsp;`2026-12-26 18:11 UTC` &nbsp;·&nbsp; **4 new** and **6 updated** incidents &nbsp;·&nbsp; 24,561 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 6 |
+| Twilio | 9 |
 | Confluent Cloud | 1 |
 
 Most severe this run:

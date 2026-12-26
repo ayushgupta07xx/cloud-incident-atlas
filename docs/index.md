@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,557 incidents**. Updated 2026-12-25.
+Cross-vendor incident data for 25 providers. Corpus: **24,561 incidents**. Updated 2026-12-26.
 
 ## Last 30 days
 
-- Incidents recorded: **366**
-- Major or worse: **35**
+- Incidents recorded: **352**
+- Major or worse: **32**
 
 ## Reliability by provider (all time)
 
@@ -33,22 +33,25 @@ Cross-vendor incident data for 25 providers. Corpus: **24,557 incidents**. Updat
 | Sentry | observability | 359 | 84m | 351m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 481 | 148m | 1240m |
-| Twilio | comms | 11506 | 274m | 1155m |
+| Twilio | comms | 11510 | 274m | 1155m |
 | Vercel | paas | 404 | 72m | 354m |
 | Zoom | comms | 242 | 101m | 1421m |
 
-## New since last run (3)
+## New since last run (4)
 
-- **Twilio** — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico (`minor`)
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Mobile Oman (`minor`)
+- **Twilio** — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States (`minor`)
+- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel (`minor`)
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico (`minor`)
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy (`minor`)
 
-## Updated since last run (4)
+## Updated since last run (6)
 
 - **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable → `identified`
-- **Twilio** — SMS Delivery Failures from Network Subscribers to Twilio Sweden Phone Numbers → `resolved`
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `investigating`
-- **Twilio** — Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia → `identified`
+- **Twilio** — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico → `resolved`
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso → `resolved`
+- **Twilio** — SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman → `identified`
+- **Twilio** — Voice Call Failures From Twilio Phone Numbers to Bulgaria → `identified`
+- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia → `identified`
 
 ---
 
