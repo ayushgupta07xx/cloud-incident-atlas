@@ -132309,9 +132309,9 @@
     "severity_rank": 1,
     "shortlink": "https://stspg.io/ggt5n7cdcnmz",
     "status": "identified",
-    "title": "Voice Call Audio Quality Degradation Between a Subset of Twilio Phone Numbers and Colombia",
-    "update_count": 25,
-    "updated_at": "2026-12-25T00:32:54.566000+00:00"
+    "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+    "update_count": 26,
+    "updated_at": "2026-12-26T00:33:27.835000+00:00"
   },
   {
     "category": "comms",
@@ -133939,8 +133939,8 @@
     "shortlink": "https://stspg.io/8qc9950mds7v",
     "status": "identified",
     "title": "New Confluent Cloud account sign-ups temporarily unavailable",
-    "update_count": 8,
-    "updated_at": "2026-12-25T12:39:26.389000+00:00"
+    "update_count": 10,
+    "updated_at": "2026-12-26T10:37:45.645000+00:00"
   },
   {
     "category": "devtools",
@@ -134312,10 +134312,10 @@
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/qjfn95slsc02",
-    "status": "investigating",
-    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-    "update_count": 5,
-    "updated_at": "2026-12-25T04:03:22.942000+00:00"
+    "status": "identified",
+    "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
+    "update_count": 10,
+    "updated_at": "2026-12-26T08:55:06.173000+00:00"
   },
   {
     "category": "comms",
@@ -134351,9 +134351,9 @@
     "severity_rank": 1,
     "shortlink": "https://stspg.io/6bmcrlq5kzbk",
     "status": "identified",
-    "title": "SMS Delivery Delays from Twilio to Mobile Oman",
-    "update_count": 3,
-    "updated_at": "2026-12-25T12:05:48.782000+00:00"
+    "title": "SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
+    "update_count": 9,
+    "updated_at": "2026-12-26T11:52:18.032000+00:00"
   },
   {
     "category": "comms",
@@ -134361,18 +134361,18 @@
       "SMS, Middle East & Africa"
     ],
     "created_at": "2026-12-25T14:39:26.674000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 269.8,
     "incident_id": "j3bvkkyg8h03",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-25T19:09:13.767000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/7xnv8f2rkzw0",
-    "status": "investigating",
+    "status": "resolved",
     "title": "SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso",
-    "update_count": 1,
-    "updated_at": "2026-12-25T14:39:26.757000+00:00"
+    "update_count": 5,
+    "updated_at": "2026-12-25T19:09:13.793000+00:00"
   },
   {
     "category": "comms",
@@ -134380,17 +134380,98 @@
       "SMS, Latin America"
     ],
     "created_at": "2026-12-25T14:56:50.639000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 739.2,
     "incident_id": "pcr1xbv1w34w",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-26T03:16:02.949000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/gnqxmdhmt2xb",
+    "status": "resolved",
+    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+    "update_count": 6,
+    "updated_at": "2026-12-26T03:16:02.977000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Middle East & Africa"
+    ],
+    "created_at": "2026-12-25T21:33:18.978000+00:00",
+    "duration_minutes": 1050.6,
+    "incident_id": "v7mcln2f8hzw",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-26T15:03:55.152000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/mlnf6z8b19l3",
+    "status": "resolved",
+    "title": "SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel",
+    "update_count": 8,
+    "updated_at": "2026-12-26T15:03:55.179000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Europe"
+    ],
+    "created_at": "2026-12-26T13:25:20.233000+00:00",
+    "duration_minutes": null,
+    "incident_id": "r89cwwzz750z",
     "provider_id": "twilio",
     "provider_name": "Twilio",
     "resolved_at": null,
     "severity": "minor",
     "severity_rank": 1,
-    "shortlink": "https://stspg.io/gnqxmdhmt2xb",
+    "shortlink": "https://stspg.io/kl6yx17jc8v8",
     "status": "investigating",
-    "title": "SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico",
+    "title": "SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy",
+    "update_count": 3,
+    "updated_at": "2026-12-26T16:45:11.438000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Latin America"
+    ],
+    "created_at": "2026-12-26T14:43:03.801000+00:00",
+    "duration_minutes": null,
+    "incident_id": "2t9lbcs0s4mt",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/zzbcqqdrt4xz",
+    "status": "identified",
+    "title": "SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico",
+    "update_count": 3,
+    "updated_at": "2026-12-26T17:50:32.425000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS Long Code, North America",
+      "MMS Long Code, North America",
+      "SMS Short Code, North America",
+      "MMS Short Code, North America",
+      "SMS Toll-Free, North America",
+      "MMS Toll-Free, North America"
+    ],
+    "created_at": "2026-12-26T17:46:20.982000+00:00",
+    "duration_minutes": null,
+    "incident_id": "zsn23gqw4f5n",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/6xkf3m9r5y4z",
+    "status": "investigating",
+    "title": "SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States",
     "update_count": 1,
-    "updated_at": "2026-12-25T14:56:50.871000+00:00"
+    "updated_at": "2026-12-26T17:46:21.467000+00:00"
   }
 ]
