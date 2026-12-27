@@ -31,7 +31,9 @@ python -m src.ingest --dry-run 2>&1 | grep -i -E "failed|  <provider> "
   `url` in `providers.yaml`.
 - **`FAILED: 403`** — a WAF is blocking automated clients. Do not work around
   it. Remove the provider from `providers.yaml` and record why, as was done
-  for Fastly.
+  for Fastly. Look at the body first: an S3 `AccessDenied` for one path while
+  the page itself loads means the file is gone, not that you are blocked. That
+  was Datadog in October 2026; see `atom_history` in `src/providers.py`.
 - **`0 incidents` with no error** — the JSON parsed but the shape changed.
   Inspect the raw payload:
 

@@ -172,7 +172,7 @@ for lx, label in ((24, "SOURCE"), (172, "ADAPT"), (382, "NORMALIZE"), (556, "STO
 
 a.append(node(24, 130, 128, 58, "providers.yaml", ["25 entries"]))
 a.append(link(152, 159, 172))
-a.append(node(172, 96, 156, 126, "adapters", [f"statuspage &#215;{n_sp}", "gcp", "azure_rss", "aws"], accent=True))
+a.append(node(172, 96, 156, 126, "adapters", [f"statuspage &#215;{n_sp}", "gcp", "azure_rss", "aws", "atom_history"], accent=True))
 a.append(link(328, 159, 382))
 a.append(node(382, 130, 142, 58, "normalize", ["one schema"]))
 a.append(link(524, 159, 556))

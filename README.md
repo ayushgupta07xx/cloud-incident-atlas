@@ -15,7 +15,7 @@
 [![Incidents](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/ayushgupta07xx/cloud-incident-atlas/main/data/summary.json&query=%24.total_incidents&label=incidents&color=2EA043&suffix=%20tracked)](https://ayushgupta07xx.github.io/cloud-incident-atlas/)
 [![Providers](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/ayushgupta07xx/cloud-incident-atlas/main/data/summary.json&query=%24.providers_tracked&label=providers&color=2EA043)](https://ayushgupta07xx.github.io/cloud-incident-atlas/providers/)
 ![Span](https://img.shields.io/badge/span-2019%E2%80%932026-2EA043)
-![Tests](https://img.shields.io/badge/tests-38_offline-2EA043)
+![Tests](https://img.shields.io/badge/tests-46_offline-2EA043)
 
 [![Last commit](https://img.shields.io/github/last-commit/ayushgupta07xx/cloud-incident-atlas?label=last%20ingest&color=2EA043)](https://github.com/ayushgupta07xx/cloud-incident-atlas/commits/main)
 
@@ -98,7 +98,7 @@ p90 over fifty implies a comparability that is not there.
 <img src="docs/img/architecture.svg" width="900" alt="providers.yaml to adapters to normalize to corpus, fanning out to four outputs">
 </div>
 
-22 of 25 providers run Atlassian Statuspage, which exposes a uniform v2 JSON API —
+21 of 25 providers run Atlassian Statuspage, which exposes a uniform v2 JSON API —
 so one adapter covers most of the surface and the bespoke feeds get their own.
 **Adding a provider is a one-line change to `providers.yaml`.**
 
@@ -167,7 +167,7 @@ python -m src.ingest              # full run
 python backfill.py                # one-time historical backfill
 python scripts_charts.py          # regenerate README charts from the corpus
 
-pytest tests -q                   # 38 tests, no network
+pytest tests -q                   # 46 tests, no network
 ruff check src tests
 ```
 
@@ -181,6 +181,9 @@ Found and disclosed, not discovered later.
 - **Azure publishes only currently-active incidents.** An empty feed means nothing
   is broken, not that collection failed. There is no public Azure historical feed,
   so it contributes almost nothing outside live outages.
+- **AWS, Azure and Datadog name no severity** (Datadog since it left Statuspage in
+  October 2026). Their records are entered as `minor`, so "Major or worse"
+  undercounts them.
 - **Fastly is excluded.** Its status page returns `403 Invalid request blocked` to
   automated clients on every path. That is an intentional block and is not worked
   around.
@@ -194,7 +197,7 @@ Found and disclosed, not discovered later.
 ## Stack
 
 **Ingest** Python 3.12 · requests · PyYAML
-**Quality** pytest (38 offline tests) · ruff · CI on push and PR
+**Quality** pytest (46 offline tests) · ruff · CI on push and PR
 **Automation** GitHub Actions — ingest, CI, Pages, drift alerting, monthly keepalive
 **Site** MkDocs Material on GitHub Pages
 **Storage** Year-sharded JSON in git; no database
@@ -212,7 +215,7 @@ Found and disclosed, not discovered later.
 | `src/site.py` | Generates the published pages |
 | `scripts/charts.py` | Regenerates README charts from the corpus |
 | `backfill.py` | One-time historical import |
-| `tests/` | 38 offline tests over recorded fixtures |
+| `tests/` | 46 offline tests over recorded fixtures |
 | `RUNBOOK.md` | Diagnosis by symptom |
 
 ---

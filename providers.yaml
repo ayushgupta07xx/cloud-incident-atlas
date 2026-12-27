@@ -15,7 +15,8 @@ providers:
   # --- Atlassian Statuspage (uniform v2 JSON API) ---
   - {id: cloudflare,   name: Cloudflare,          category: cdn,           adapter: statuspage, url: https://www.cloudflarestatus.com}
   - {id: github,       name: GitHub,              category: devtools,      adapter: statuspage, url: https://www.githubstatus.com}
-  - {id: datadog,      name: Datadog,             category: observability, adapter: statuspage, url: https://status.datadoghq.com}
+  # Datadog left Statuspage in October 2026. `since`: older incidents are in the corpus under their old ids.
+  - {id: datadog,      name: Datadog,             category: observability, adapter: atom_history, url: https://status.datadoghq.com, since: "2026-10-28T00:00:00Z"}
   - {id: atlassian,    name: Atlassian,           category: devtools,      adapter: statuspage, url: https://status.atlassian.com}
   - {id: digitalocean, name: DigitalOcean,        category: cloud,         adapter: statuspage, url: https://status.digitalocean.com}
   - {id: npm,          name: npm,                 category: devtools,      adapter: statuspage, url: https://status.npmjs.org}

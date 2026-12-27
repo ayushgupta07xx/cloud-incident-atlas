@@ -286,11 +286,99 @@ def aws_adapter(cfg: dict[str, Any]) -> list[Incident]:
     return out
 
 
+ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
+ATOM_UPDATE = re.compile(
+    r"<small>\s*([A-Z][a-z]{2})\s+(\d{1,2}),\s+(\d{2}):(\d{2})\s+UTC\s*</small>"
+    r"\s*<br\s*/?>\s*<strong>(.*?)</strong>"
+)
+MONTHS = {m: i for i, m in enumerate(
+    ("Jan", "Feb", "Mar", "Apr", "May", "Jun",
+     "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"), start=1)}
+
+
+def _atom_updates(html: str, last: dt.datetime) -> list[tuple[dt.datetime, str]]:
+    """Updates of one entry, newest first. The feed prints them without a
+    year, so it is taken from the entry's own timestamp: an update can never
+    be later than the entry, which puts a December start before a January end."""
+    out: list[tuple[dt.datetime, str]] = []
+    for mon, day, hour, minute, label in ATOM_UPDATE.findall(html):
+        if mon not in MONTHS:
+            continue
+        year = last.year - (MONTHS[mon] > last.month)
+        try:
+            when = dt.datetime(year, MONTHS[mon], int(day), int(hour),
+                               int(minute), tzinfo=dt.timezone.utc)
+        except ValueError:
+            continue
+        out.append((when, label.strip().lower()))
+    return out
+
+
+def atom_history_adapter(cfg: dict[str, Any]) -> list[Incident]:
+    """History feed (Atom) of a status page without the Statuspage API.
+
+    Datadog replaced its Statuspage in October 2026: /api/v2/incidents.json
+    answers 403 since then, /history.atom still carries the last 20 incidents
+    with every update.
+
+    KNOWN GAP: the feed names no severity, so each record gets "minor", as
+    for Azure and AWS. `since` in providers.yaml leaves out what the corpus
+    already holds under the old ids.
+    """
+    root = ET.fromstring(_get(f"{cfg['url'].rstrip('/')}/history.atom").content)
+    since = _parse_ts(cfg.get("since"))
+    out: list[Incident] = []
+
+    for entry in root.iterfind("a:entry", ATOM_NS):
+        updated = _parse_ts(entry.findtext("a:updated", None, ATOM_NS))
+        link = (entry.findtext("a:id", "", ATOM_NS) or "").strip()
+        if updated is None or not link:
+            continue
+        html = entry.findtext("a:content", "", ATOM_NS) or ""
+        updates = _atom_updates(html, updated)
+        if not updates or len(updates) != html.count("<small>"):
+            # No record rather than a guessed start. If the markup changes, all
+            # entries drop out, the count is 0 and the drift alert fires.
+            log.warning("%-14s updates not readable, left out: %s", cfg["id"], link)
+            continue
+        created = min(when for when, _ in updates)
+        if since and created < since:
+            continue
+        # "Update" and "Postmortem" say nothing about whether it is over.
+        when, status = next(
+            (u for u in updates if u[1] not in ("update", "postmortem")), updates[0])
+        resolved = None
+        if status == "resolved":
+            # The entry's stamp has the seconds, but moves if the entry is edited later.
+            resolved = updated if when <= updated < when + dt.timedelta(minutes=1) else when
+
+        out.append(
+            Incident(
+                provider_id=cfg["id"],
+                provider_name=cfg["name"],
+                category=cfg["category"],
+                incident_id=link.rstrip("/").rsplit("/", 1)[-1],
+                title=(entry.findtext("a:title", "", ATOM_NS) or "").strip(),
+                status=status,
+                severity="minor",
+                severity_rank=1,
+                created_at=_iso(created),
+                updated_at=_iso(updated),
+                resolved_at=_iso(resolved),
+                duration_minutes=_duration(created, resolved),
+                shortlink=link,
+                update_count=len(updates),
+            )
+        )
+    return out
+
+
 ADAPTERS: dict[str, Callable[[dict[str, Any]], list[Incident]]] = {
     "statuspage": statuspage_adapter,
     "gcp": gcp_adapter,
     "azure_rss": azure_rss_adapter,
     "aws": aws_adapter,
+    "atom_history": atom_history_adapter,
 }
 
 

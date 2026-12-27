@@ -2,8 +2,8 @@
 
 ## Collection
 
-Twenty-five providers, six days a week. Twenty-two run Atlassian Statuspage and
-share a uniform v2 JSON API; GCP, Azure and AWS have bespoke adapters. A
+Twenty-five providers, six days a week. Twenty-one run Atlassian Statuspage and
+share a uniform v2 JSON API; GCP, Azure, AWS and Datadog have bespoke adapters. A
 provider that fails is skipped, not fatal — one dead feed cannot take down a
 run. If every provider fails the run aborts without writing, so a network
 partition cannot truncate the corpus.
@@ -37,6 +37,10 @@ that is not there.
 - **Azure** publishes only currently-active incidents. An empty feed means
   nothing is broken, not that collection failed. There is no public Azure
   historical feed.
+- **Severity** is not published by AWS, Azure or, since 28 October 2026, Datadog.
+  Their records are entered as `minor`, so "Major or worse" undercounts them.
+- **Datadog** left Statuspage in October 2026. Later incidents come from its
+  Atom history feed, which gives start and update times to the minute.
 - **Fastly** is excluded: its status page returns 403 to automated clients.
 - Scheduled maintenance appears alongside unplanned incidents where a vendor
   files it as an incident. Severity `maintenance` and `none` both rank 0.

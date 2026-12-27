@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # The daily run pushes with GITHUB_TOKEN, and such a push starts no other
+  # workflow. Without this the site stands still while the data goes on.
+  workflow_run:
+    workflows: ["Daily incident ingest"]
+    types: [completed]
+    branches: [main]
 
 permissions:
   contents: read
@@ -22,6 +28,8 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
+        with:
+          ref: main
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"

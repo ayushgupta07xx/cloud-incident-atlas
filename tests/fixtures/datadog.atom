@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Datadog US1 Status - Incident History</title>
+  <link href="https://status.datadoghq.com"></link>
+  <link href="https://status.datadoghq.com/history.atom" rel="self"></link>
+  <updated>2026-12-16T15:47:26Z</updated>
+  <id>https://status.datadoghq.com/</id>
+  <author>
+    <name>Datadog US1 Status</name>
+  </author>
+  <entry>
+    <title>Delayed Monitors Notifications</title>
+    <id>https://status.datadoghq.com/aebc71b0-0267-4d19-9fab-eb48c681b4ad</id>
+    <link href="https://status.datadoghq.com/aebc71b0-0267-4d19-9fab-eb48c681b4ad"></link>
+    <updated>2026-12-16T15:47:26Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Dec 16, 15:47 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 16, 15:03 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 16, 14:55 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 16, 14:52 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating delays in Monitors Notifications for Logs, which began at Dec 16, 2026, 2:05 PM UTC. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Trace Metrics in APM</title>
+    <id>https://status.datadoghq.com/15327dcd-9577-4b48-a05c-0c5936f59563</id>
+    <link href="https://status.datadoghq.com/15327dcd-9577-4b48-a05c-0c5936f59563"></link>
+    <updated>2026-12-14T17:27:23Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Dec 14, 17:27 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 14, 16:59 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 14, 16:26 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the issue and are working towards recovery. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 14, 16:02 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing Trace Metrics in APM.&#xA;As a result of this issue, some users may see missing or delayed trace metrics in APM since Dec 14, 2026, 3:40 PM UTC&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Azure Resource updates</title>
+    <id>https://status.datadoghq.com/2b693a0a-b5ef-4865-ba1e-8d1e019e4dc4</id>
+    <link href="https://status.datadoghq.com/2b693a0a-b5ef-4865-ba1e-8d1e019e4dc4"></link>
+    <updated>2026-12-13T22:32:55Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Dec 13, 22:32 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - We continue to see delays and incomplete data in the Resource Catalog for Azure resources. Some users may see stale information for affected resources since Dec 13, 2026, 6:00 PM UTC&#xA;&#xA;We&amp;#39;ll post updates on the Resource Catalog page in the app so you can track the status of affected resources until the data is fully up to date.&#xA;&#xA;Metrics and events are unaffected. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec 13, 20:01 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are seeing delays and incomplete data when collecting information for Azure resources via our Resource Catalog.&#xA;As a result of this issue, some users may notice stale resources in their resource catalog since Dec 13, 2026, 6:00 PM UTC&#xA;&#xA;Please note that metrics and events are not affected by this incident. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed a Subset of Distribution Metrics</title>
+    <id>https://status.datadoghq.com/1c0b4be1-84bc-43fe-abee-15c704d986bf</id>
+    <link href="https://status.datadoghq.com/1c0b4be1-84bc-43fe-abee-15c704d986bf"></link>
+    <updated>2026-12-09T00:49:41Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Dec  9, 00:49 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec  9, 00:33 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - Recovery is in progress. We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec  9, 00:17 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Dec  9, 00:08 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing a Subset of Distribution Metrics.&#xA;As a result of this issue, some users may see delays or gaps for a subset of metrics on graphs, including APM pages since Dec 8, 2026, 11:55 PM UTC. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Metrics</title>
+    <id>https://status.datadoghq.com/1ead0bf2-469e-4470-8446-cea9d8609e11</id>
+    <link href="https://status.datadoghq.com/1ead0bf2-469e-4470-8446-cea9d8609e11"></link>
+    <updated>2026-11-24T21:32:29Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Nov 24, 21:32 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 24, 21:18 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue and are rolling out mitigations. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 24, 20:51 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing Metrics.&#xA;As a result of this issue, some users may see delays or gaps for metrics on graphs since Nov 24, 2026, 8:30 PM UTC.  To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Monitors CI Test Notifications</title>
+    <id>https://status.datadoghq.com/54f5bd3c-d0ad-4f0d-a4c8-18bcff0ce6f9</id>
+    <link href="https://status.datadoghq.com/54f5bd3c-d0ad-4f0d-a4c8-18bcff0ce6f9"></link>
+    <updated>2026-11-24T17:03:18Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Nov 24, 17:03 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 24, 16:39 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have implemented a fix, recovery has completed - we are now monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 24, 15:51 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We are investigating delays in CI Test Monitors Notifications, which began at Nov 24, 2026, 3:00 PM UTC. We have identified the cause. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed APM Spans data</title>
+    <id>https://status.datadoghq.com/ce52bd2e-a177-4b26-aa72-c4b136e7468d</id>
+    <link href="https://status.datadoghq.com/ce52bd2e-a177-4b26-aa72-c4b136e7468d"></link>
+    <updated>2026-11-23T20:38:32Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Nov 23, 20:38 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 18:24 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have applied a mitigation, delays have stabilized, and we are monitoring recovery. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 17:50 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 17:21 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing APM Spans data.&#xA;As a result of this issue, some users may see delays for APM Spans since Nov 23, 2026, 2:00 PM UTC&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 16:42 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have applied a mitigation, delays have stabilized, and we are seeing recovery as we work through the backlog. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 16:06 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have applied a mitigation, delays have stabilized, and we are seeing recovery as we work through the backlog. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 15:37 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have applied a mitigation, delays have stabilized, and we are seeing recovery as we work through the backlog. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 15:23 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the issue and are working on a mitigation strategy. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 14:49 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the issue and are working on a mitigation strategy. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 14:17 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the issue and are working on a mitigation strategy. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov 23, 13:47 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing APM Spans data.&#xA;As a result of this issue, some users may see delays for APM Spans since Nov 23, 2026, 12:26 PM UTC&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Traces in APM</title>
+    <id>https://status.datadoghq.com/73649a95-ee4d-4c4d-9611-78193d84ebdb</id>
+    <link href="https://status.datadoghq.com/73649a95-ee4d-4c4d-9611-78193d84ebdb"></link>
+    <updated>2026-11-09T20:35:40Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Nov  9, 20:35 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - We have seen recovery on live data for APM. &#xA;&#xA;We are continuing to process the backlog. Some users may still see missing or delayed traces in APM Trace Search while we catch up. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov  9, 16:34 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - The issue has been fixed, and APM Live data is fully available.&#xA;&#xA;We are continuing to process the backlog. Some users may still see missing or delayed traces in APM Trace Search while we catch up. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Nov  9, 16:02 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We are facing increased latency processing Traces in APM Trace Search.&#xA;As a result of this issue, some users may see missing or delayed traces in APM Trace Search since Nov 9, 2026, 3:20 PM UTC.&#xA;Root cause have been identified and we are currently catching-up with the lag.&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Metrics query are disrupted</title>
+    <id>https://status.datadoghq.com/21ae57fe-1a8a-489c-b86e-88ae90b4b9f1</id>
+    <link href="https://status.datadoghq.com/21ae57fe-1a8a-489c-b86e-88ae90b4b9f1"></link>
+    <updated>2026-10-28T18:39:18Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Oct 28, 18:39 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 28, 18:23 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 28, 18:09 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 28, 17:26 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 28, 16:56 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 28, 16:40 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 28, 16:10 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating metrics issues. As a result, some users might not be able to load dashboard or query metrics.&#xA;&#xA;Please note that data processing and alerts are not affected by this incident. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Elevated Error Rates for Workflow Automation, App Builder, Bits Code, Bits Agent Builder</title>
+    <id>https://status.datadoghq.com/0cefa72b-8a25-4b40-a133-765f875c6ebd</id>
+    <link href="https://status.datadoghq.com/0cefa72b-8a25-4b40-a133-765f875c6ebd"></link>
+    <updated>2026-10-26T18:23:20Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Oct 26, 18:23 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 26, 17:40 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have deployed a fix and we are monitoring the results. We will provide another update once the issue is fully resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 26, 17:31 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the underlying issue and are working on a fix. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 26, 17:30 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the underlying issue and are working on a fix. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct 26, 17:26 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are currently investigating an issue affecting Workflow Automation, App Builder, Bits Code, and Bits Agent Builder in our US1 datacenter.&#xA;&#xA;During this time, some users may experience:&#xA;- Workflows containing JavaScript or Python actions failing to run, including workflows used for incident and on-call automation&#xA;- App Builder apps that use JavaScript or Python failing, or parts of those apps not working as expected&#xA;- Bits Code sessions failing to start or complete&#xA;- Agent Builder agents with Bits Code enabled being unable to start code sessions or use bash tools&#xA;&#xA;Our engineering teams are actively working to resolve the issue, and we’ll follow up with more information shortly. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed RUM sessions</title>
+    <id>https://status.datadoghq.com/67cda1c9-3ff6-46ef-925a-a3112b258734</id>
+    <link href="https://status.datadoghq.com/67cda1c9-3ff6-46ef-925a-a3112b258734"></link>
+    <updated>2026-10-02T15:02:27Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Oct  2, 15:02 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct  2, 13:47 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - Latency has now resolved and monitors evaluation is being back to normal.  We are still monitoring the issue for now. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct  2, 13:36 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - Latency has now resolved and monitors evaluation is being back to normal.  We are still monitoring the issue for now. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct  2, 13:23 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - The issue has been identified we&amp;#39;re seeing signs of recovery and we are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct  2, 12:58 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - The issue has been identified we&amp;#39;re seeing signs of recovery and we are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Oct  2, 12:46 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing RUM sessions.&#xA;As a result of this issue, some users may see gaps or delays in RUM graphs as well as empty or partial query results on RUM Sessions, RUM Analytics, and RUM Application pages since Oct 2, 2026, 11:42 AM UTC&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Events</title>
+    <id>https://status.datadoghq.com/411be57a-2b40-42e3-8037-74fe5a63d95c</id>
+    <link href="https://status.datadoghq.com/411be57a-2b40-42e3-8037-74fe5a63d95c"></link>
+    <updated>2026-09-30T18:51:02Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Sep 30, 18:51 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 30, 18:29 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have deployed a mitigation and we are monitoring the results. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 30, 18:05 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the issue and are working on a mitigation strategy. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 30, 18:02 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing Events generated by RUM, Trace Analytics, Service Checks, CI Visibility, Cloud Network Monitoring, and Error Tracking.&#xA;As a result of this issue, some users may see delays or gaps in the event stream or for event queries on dashboards since Sep 30, 2026, 5:25 PM UTC&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Users are unable to acknowledge, escalate, or resolve On-Call Pages</title>
+    <id>https://status.datadoghq.com/5e40bc7b-0fa0-47c4-9f4b-8676c030cfe7</id>
+    <link href="https://status.datadoghq.com/5e40bc7b-0fa0-47c4-9f4b-8676c030cfe7"></link>
+    <updated>2026-09-25T15:38:57Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Sep 25, 15:38 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 25, 15:29 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 25, 15:23 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We have identified the issue with pages and are applying mitigations. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 25, 15:17 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating an issue with users unable to acknowledge, escalate, or resolve On-Call Pages. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 25, 15:11 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating an issue with users unable to acknowledge, escalate, or resolve On-Call Pages.  &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Monitors Notifications</title>
+    <id>https://status.datadoghq.com/74a9f907-9c15-4239-8d62-f1fbe16d8438</id>
+    <link href="https://status.datadoghq.com/74a9f907-9c15-4239-8d62-f1fbe16d8438"></link>
+    <updated>2026-09-21T10:30:45Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Sep 21, 10:30 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 21, 10:22 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 21, 10:00 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue and is working on a fix. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 21, 09:44 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating delayed evaluations for metric, service check, composite, and SLO monitors in US1 which began at Sep 21, 2026, 9:18 AM UTC. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed events triggered by emails</title>
+    <id>https://status.datadoghq.com/49d2a83f-2936-4769-ac1a-d0aa06e5fd21</id>
+    <link href="https://status.datadoghq.com/49d2a83f-2936-4769-ac1a-d0aa06e5fd21"></link>
+    <updated>2026-09-20T06:53:02Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Sep 20, 06:53 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. All events from emails are being timely processed and we went through the backfill. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 20, 05:17 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing Events coming from inbound emails. As a result of this issue, some users may see delays or gaps in the event stream or for event queries on dashboards and for events based workflows such as on-call notifications &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep 20, 05:17 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are investigating increased latency processing Events coming from inbound emails. As a result of this issue, some users may see delays or gaps in the event stream or for event queries on dashboards and for events based workflows such as on-call notifications &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed CICD Optimization, Code Coverage, Code Security, and DORA data</title>
+    <id>https://status.datadoghq.com/dd106707-13b9-4ded-ab5b-3e432fffec8f</id>
+    <link href="https://status.datadoghq.com/dd106707-13b9-4ded-ab5b-3e432fffec8f"></link>
+    <updated>2026-09-03T23:01:22Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Sep  3, 23:01 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  3, 21:51 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We have applied remediations, and recovery is in progress. We are continuing to monitor the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  3, 19:01 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  3, 17:59 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  3, 17:45 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  3, 17:27 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  3, 17:20 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing CICD Optimization, Code Coverage, Code Security, and DORA data.&#xA;As a result of this issue, some users may see delays with test runs and pipeline executions. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed DBM Monitor Evaluation</title>
+    <id>https://status.datadoghq.com/414b61cd-cd35-49e5-91e6-56f830f0599c</id>
+    <link href="https://status.datadoghq.com/414b61cd-cd35-49e5-91e6-56f830f0599c"></link>
+    <updated>2026-09-02T01:24:48Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Sep  2, 01:24 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - The issue is now resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  2, 01:21 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - We are monitoring the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  2, 01:16 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - We identified the issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Sep  2, 01:07 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating delays in monitor evaluation, which began at Sep 2, 2026, 12:10 AM UTC. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Processes data</title>
+    <id>https://status.datadoghq.com/4a72d28b-8a83-5314-910e-0f82961b8b69</id>
+    <link href="https://status.datadoghq.com/4a72d28b-8a83-5314-910e-0f82961b8b69"></link>
+    <updated>2026-08-06T19:37:32Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Aug  6, 19:37 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Aug  6, 19:27 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - A fix has been implemented and we are monitoring the results. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Aug  6, 19:18 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - The issue has been identified and a fix is being implemented. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Aug  6, 18:51 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating increased latency processing Processes data.&#xA;&#xA;As a result of this issue, some users may see delays or gaps for data based on Live Process Monitoring.&#xA;&#xA;To prevent false monitor alerts due to delayed data, monitors affected by the delay will not notify and will automatically resume once current data is available. All other monitors will operate normally. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Delayed Evaluation of Service Check monitors</title>
+    <id>https://status.datadoghq.com/446172d4-2819-5238-8208-323f6248b5e5</id>
+    <link href="https://status.datadoghq.com/446172d4-2819-5238-8208-323f6248b5e5"></link>
+    <updated>2026-07-30T08:27:01Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Jul 30, 08:27 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 30, 08:16 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - A fix has been implemented and we are monitoring the results. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 30, 07:49 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - The issue has been identified and a fix is being implemented. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 30, 07:44 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are investigating delays in Service Check monitors evaluation, which began at 6:35AM UTC. &lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Real user monitoring, distribution and custom processes metrics delayed</title>
+    <id>https://status.datadoghq.com/86bb09ca-ddfb-5b31-85bc-e47b5657d064</id>
+    <link href="https://status.datadoghq.com/86bb09ca-ddfb-5b31-85bc-e47b5657d064"></link>
+    <updated>2026-07-29T17:28:08Z</updated>
+    <category term="incident"></category>
+    <content type="html">&lt;p&gt;&lt;small&gt;Jul 29, 17:28 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Resolved&lt;/strong&gt; - This incident has been resolved. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 29, 17:12 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Monitoring&lt;/strong&gt; - A fix has been implemented and we are monitoring the results. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 29, 16:53 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - The RUM delays have been resolved. We&amp;#39;re continuing to mitigate the issues on distribution metrics. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 29, 16:35 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Identified&lt;/strong&gt; - The issue has been identified and a fix is being implemented. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 29, 15:42 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are continuing to investigate this issue. &lt;/p&gt;&lt;p&gt;&lt;small&gt;Jul 29, 15:41 UTC&lt;/small&gt;&lt;br&gt;&lt;strong&gt;Investigating&lt;/strong&gt; - We are currently investigating an issue delaying the ingestion of Real User Monitoring (RUM) measure metrics, custom process metrics, and a subset of distribution metrics for some customers.&#xA;&#xA;As a result, some users may see delays or gaps in RUM, custom process, and distribution metrics. To prevent false alerts caused by delayed data, affected monitors will not notify and will automatically resume once current data is available. All other monitors will operate normally. No data has been lost.&#xA;&#xA;We will provide further updates as the situation progresses. &lt;/p&gt;</content>
+  </entry>
+</feed>
