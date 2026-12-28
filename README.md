@@ -31,12 +31,16 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-26 18:11 UTC` &nbsp;·&nbsp; **4 new** and **6 updated** incidents &nbsp;·&nbsp; 24,561 total
+**Last ingest** &nbsp;`2026-12-28 13:24 UTC` &nbsp;·&nbsp; **19 new** and **7 updated** incidents &nbsp;·&nbsp; 24,580 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 9 |
-| Confluent Cloud | 1 |
+| Datadog | 9 |
+| Twilio | 8 |
+| Cloudflare | 3 |
+| Grafana Cloud | 2 |
+| Supabase | 2 |
+| Sentry | 1 |
 
 Most severe this run:
 

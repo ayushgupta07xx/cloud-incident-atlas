@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,561 incidents**. Updated 2026-12-26.
+Cross-vendor incident data for 25 providers. Corpus: **24,580 incidents**. Updated 2026-12-28.
 
 ## Last 30 days
 
-- Incidents recorded: **352**
-- Major or worse: **32**
+- Incidents recorded: **347**
+- Major or worse: **31**
 
 ## Reliability by provider (all time)
 
@@ -15,43 +15,59 @@ Cross-vendor incident data for 25 providers. Corpus: **24,561 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6992 | 239m | 510m |
+| Cloudflare | cdn | 6994 | 239m | 510m |
 | Confluent Cloud | data | 271 | 194m | 1578m |
-| Datadog | observability | 128 | 72m | 224m |
+| Datadog | observability | 137 | 73m | 248m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 267 | 192m | 1616m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 700 | 66m | 271m |
-| Grafana Cloud | observability | 829 | 93m | 1132m |
+| Grafana Cloud | observability | 831 | 94m | 1131m |
 | HashiCorp Cloud | devtools | 60 | 179m | 5467m |
 | MongoDB Atlas | data | 284 | 120m | 1387m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
 | OpenAI | ai | 176 | 113m | 873m |
-| Sentry | observability | 359 | 84m | 351m |
+| Sentry | observability | 360 | 83m | 350m |
 | Snowflake | data | 219 | 122m | 598m |
-| Supabase | paas | 481 | 148m | 1240m |
-| Twilio | comms | 11510 | 274m | 1155m |
+| Supabase | paas | 483 | 148m | 1239m |
+| Twilio | comms | 11513 | 274m | 1154m |
 | Vercel | paas | 404 | 72m | 354m |
 | Zoom | comms | 242 | 101m | 1421m |
 
-## New since last run (4)
+## New since last run (19)
 
-- **Twilio** — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from Twilio Alphanumeric Sender Type to Cellcom Israel (`minor`)
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Long Codes to Multiple Networks in Mexico (`minor`)
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Longcodes to Wind Tre Italy (`minor`)
+- **Cloudflare** — Dashboard unavailable for some users (`none`)
+- **Cloudflare** — Dashboard unavailable for some users (`minor`)
+- **Datadog** — Delayed Monitors Notifications (`minor`)
+- **Datadog** — Delayed Trace Metrics in APM (`minor`)
+- **Datadog** — Delayed Azure Resource updates (`minor`)
+- **Datadog** — Delayed a Subset of Distribution Metrics (`minor`)
+- **Datadog** — Delayed Metrics (`minor`)
+- **Datadog** — Delayed Monitors CI Test Notifications (`minor`)
+- **Datadog** — Delayed APM Spans data (`minor`)
+- **Datadog** — Delayed Traces in APM (`minor`)
+- **Datadog** — Metrics query are disrupted (`minor`)
+- **Grafana Cloud** — Elevated errors on Logs (Loki) queries in GCP us-central1 (`none`)
+- **Grafana Cloud** — Degraded Metrics (Mimir) query performance in GCP us-central1 (`none`)
+- **Sentry** — Ingestion delays for spans in the us (`minor`)
+- **Supabase** — Customer Login Issues (`minor`)
+- **Supabase** — Free Projects failed to restore from idle or paused for some users (`none`)
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic (`minor`)
+- **Twilio** — Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Maxis Malaysia (`minor`)
 
-## Updated since last run (6)
+## Updated since last run (7)
 
+- **Cloudflare** — Durable Objects and Downstream Service Errors in Western North America → `resolved`
 - **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable → `identified`
-- **Twilio** — SMS Delivery Receipt Delays from a Subset of Twilio Long Codes to Liberty Mobile Puerto Rico → `resolved`
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Orange Burkina Faso → `resolved`
-- **Twilio** — SMS Delivery Delays From a Subset of Twilio Alphanumeric Sender ID to Mobile Oman → `identified`
-- **Twilio** — Voice Call Failures From Twilio Phone Numbers to Bulgaria → `identified`
-- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia → `identified`
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico → `resolved`
+- **Twilio** — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy → `identified`
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman → `monitoring`
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria → `identified`
 
 ---
 
