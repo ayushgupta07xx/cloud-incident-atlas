@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,580 incidents**. Updated 2026-12-28.
+Cross-vendor incident data for 25 providers. Corpus: **24,587 incidents**. Updated 2026-12-29.
 
 ## Last 30 days
 
-- Incidents recorded: **347**
-- Major or worse: **31**
+- Incidents recorded: **345**
+- Major or worse: **32**
 
 ## Reliability by provider (all time)
 
@@ -15,7 +15,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,580 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6994 | 239m | 510m |
+| Cloudflare | cdn | 6996 | 239m | 510m |
 | Confluent Cloud | data | 271 | 194m | 1578m |
 | Datadog | observability | 137 | 73m | 248m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
@@ -23,9 +23,9 @@ Cross-vendor incident data for 25 providers. Corpus: **24,580 incidents**. Updat
 | Elastic Cloud | observability | 267 | 192m | 1616m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 700 | 66m | 271m |
-| Grafana Cloud | observability | 831 | 94m | 1131m |
-| HashiCorp Cloud | devtools | 60 | 179m | 5467m |
-| MongoDB Atlas | data | 284 | 120m | 1387m |
+| Grafana Cloud | observability | 832 | 94m | 1131m |
+| HashiCorp Cloud | devtools | 60 | 187m | 5597m |
+| MongoDB Atlas | data | 285 | 120m | 1385m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
@@ -33,41 +33,27 @@ Cross-vendor incident data for 25 providers. Corpus: **24,580 incidents**. Updat
 | Sentry | observability | 360 | 83m | 350m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 483 | 148m | 1239m |
-| Twilio | comms | 11513 | 274m | 1154m |
+| Twilio | comms | 11515 | 274m | 1156m |
 | Vercel | paas | 404 | 72m | 354m |
-| Zoom | comms | 242 | 101m | 1421m |
+| Zoom | comms | 243 | 101m | 1421m |
 
-## New since last run (19)
+## New since last run (7)
 
-- **Cloudflare** — Dashboard unavailable for some users (`none`)
-- **Cloudflare** — Dashboard unavailable for some users (`minor`)
-- **Datadog** — Delayed Monitors Notifications (`minor`)
-- **Datadog** — Delayed Trace Metrics in APM (`minor`)
-- **Datadog** — Delayed Azure Resource updates (`minor`)
-- **Datadog** — Delayed a Subset of Distribution Metrics (`minor`)
-- **Datadog** — Delayed Metrics (`minor`)
-- **Datadog** — Delayed Monitors CI Test Notifications (`minor`)
-- **Datadog** — Delayed APM Spans data (`minor`)
-- **Datadog** — Delayed Traces in APM (`minor`)
-- **Datadog** — Metrics query are disrupted (`minor`)
-- **Grafana Cloud** — Elevated errors on Logs (Loki) queries in GCP us-central1 (`none`)
-- **Grafana Cloud** — Degraded Metrics (Mimir) query performance in GCP us-central1 (`none`)
-- **Sentry** — Ingestion delays for spans in the us (`minor`)
-- **Supabase** — Customer Login Issues (`minor`)
-- **Supabase** — Free Projects failed to restore from idle or paused for some users (`none`)
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic (`minor`)
-- **Twilio** — Voice Call Failures from Network Subscribers to a Subset of Twilio Spain Phone Numbers (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Maxis Malaysia (`minor`)
+- **Cloudflare** — Network Route Leak (`minor`)
+- **Cloudflare** — AI Search Billing (`minor`)
+- **MongoDB Atlas** — Voyage rerank and AWS endpoint outage (`major`)
+- **Grafana Cloud** — Degraded Log Write Performance for Grafana Cloud Logs in prod-us-central-7 (`minor`)
+- **Twilio** — Voice Call Post Dial Delay From Twilio Phone Numbers to Brazil (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Avea Turkey (`minor`)
+- **Zoom** — Service Degradation Affecting Zoom Android clients downloaded through Intune. (`minor`)
 
-## Updated since last run (7)
+## Updated since last run (5)
 
-- **Cloudflare** — Durable Objects and Downstream Service Errors in Western North America → `resolved`
-- **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable → `identified`
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Long Codes to Mexico → `resolved`
-- **Twilio** — SMS Delivery Delays and MMS Delivery Delays and Failures from Twilio to T-Mobile United States → `resolved`
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy → `identified`
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman → `monitoring`
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria → `identified`
+- **HashiCorp Cloud** — We are providing an update on the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). → `resolved`
+- **Twilio** — SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic → `resolved`
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy → `resolved`
+- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `monitoring`
 
 ---
 

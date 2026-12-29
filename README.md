@@ -31,20 +31,20 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-28 13:24 UTC` &nbsp;·&nbsp; **19 new** and **7 updated** incidents &nbsp;·&nbsp; 24,580 total
+**Last ingest** &nbsp;`2026-12-29 17:32 UTC` &nbsp;·&nbsp; **7 new** and **5 updated** incidents &nbsp;·&nbsp; 24,587 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Datadog | 9 |
-| Twilio | 8 |
-| Cloudflare | 3 |
-| Grafana Cloud | 2 |
-| Supabase | 2 |
-| Sentry | 1 |
+| Twilio | 6 |
+| Cloudflare | 2 |
+| MongoDB Atlas | 1 |
+| Grafana Cloud | 1 |
+| Zoom | 1 |
+| HashiCorp Cloud | 1 |
 
 Most severe this run:
 
-- `major` **Confluent Cloud** — New Confluent Cloud account sign-ups temporarily unavailable
+- `major` **MongoDB Atlas** — Voyage rerank and AWS endpoint outage
 
 <!-- STATUS:END -->
 
