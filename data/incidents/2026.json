@@ -132712,18 +132712,18 @@
     "category": "devtools",
     "components": [],
     "created_at": "2026-12-15T05:43:03+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 20749.6,
     "incident_id": "01M9W3KK98B4ENHPNQQ8FFCM7A",
     "provider_id": "hashicorp",
     "provider_name": "HashiCorp Cloud",
-    "resolved_at": null,
+    "resolved_at": "2026-12-29T15:32:39+00:00",
     "severity": "none",
     "severity_rank": 0,
     "shortlink": null,
-    "status": "monitoring",
+    "status": "resolved",
     "title": "We are providing an update on the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS).",
-    "update_count": 2,
-    "updated_at": "2026-12-17T20:25:06+00:00"
+    "update_count": 3,
+    "updated_at": "2026-12-29T15:32:39+00:00"
   },
   {
     "category": "ai",
@@ -134465,10 +134465,10 @@
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/qjfn95slsc02",
-    "status": "identified",
-    "title": "Voice Call Failures from Twilio Phone Numbers to VIVACOM Bulgaria",
-    "update_count": 16,
-    "updated_at": "2026-12-28T13:16:14.478000+00:00"
+    "status": "monitoring",
+    "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
+    "update_count": 28,
+    "updated_at": "2026-12-29T16:09:40.654000+00:00"
   },
   {
     "category": "comms",
@@ -134495,18 +134495,18 @@
       "SMS, Middle East & Africa"
     ],
     "created_at": "2026-12-25T08:59:53.382000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 5138.5,
     "incident_id": "57w2dmt590k9",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-28T22:38:25.650000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/6bmcrlq5kzbk",
-    "status": "monitoring",
+    "status": "resolved",
     "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman",
-    "update_count": 12,
-    "updated_at": "2026-12-28T12:49:44.972000+00:00"
+    "update_count": 15,
+    "updated_at": "2026-12-28T22:38:25.673000+00:00"
   },
   {
     "category": "comms",
@@ -134571,18 +134571,18 @@
       "SMS, Europe"
     ],
     "created_at": "2026-12-26T13:25:20.233000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 3205.3,
     "incident_id": "r89cwwzz750z",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-28T18:50:35.292000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/kl6yx17jc8v8",
-    "status": "identified",
+    "status": "resolved",
     "title": "SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy",
-    "update_count": 10,
-    "updated_at": "2026-12-28T04:22:08.810000+00:00"
+    "update_count": 12,
+    "updated_at": "2026-12-28T18:50:35.322000+00:00"
   },
   {
     "category": "comms",
@@ -134801,17 +134801,149 @@
       "SMS, Latin America"
     ],
     "created_at": "2026-12-28T12:55:32.869000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 586.8,
     "incident_id": "cj0gzcqn86qh",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-28T22:42:22.138000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/w7z6qx0ms0zy",
+    "status": "resolved",
+    "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
+    "update_count": 7,
+    "updated_at": "2026-12-28T22:42:22.166000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "AI Search",
+      "Billing"
+    ],
+    "created_at": "2026-12-28T15:27:09.890000+00:00",
+    "duration_minutes": 8.5,
+    "incident_id": "4m4ump8uy66q",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-28T15:35:37.116000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/4m4ump8uy66q",
+    "status": "resolved",
+    "title": "AI Search Billing",
+    "update_count": 2,
+    "updated_at": "2026-12-28T15:35:37.116000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [
+      "Azure US Central - us-central7"
+    ],
+    "created_at": "2026-12-28T17:17:26.169000+00:00",
+    "duration_minutes": 71.6,
+    "incident_id": "2tbwzc6812q0",
+    "provider_id": "grafana",
+    "provider_name": "Grafana Cloud",
+    "resolved_at": "2026-12-28T18:29:00.910000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/13sw1y10jlh0",
+    "status": "resolved",
+    "title": "Degraded Log Write Performance for Grafana Cloud Logs in prod-us-central-7",
+    "update_count": 3,
+    "updated_at": "2026-12-28T18:29:00.936000+00:00"
+  },
+  {
+    "category": "data",
+    "components": [],
+    "created_at": "2026-12-28T18:00:00+00:00",
+    "duration_minutes": 0.0,
+    "incident_id": "5h65j8n6hzvq",
+    "provider_id": "mongodb",
+    "provider_name": "MongoDB Atlas",
+    "resolved_at": "2026-12-28T18:00:00+00:00",
+    "severity": "major",
+    "severity_rank": 2,
+    "shortlink": "https://stspg.io/kh7247s4h19h",
+    "status": "resolved",
+    "title": "Voyage rerank and AWS endpoint outage",
+    "update_count": 1,
+    "updated_at": "2026-12-28T18:54:49.635000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "R2"
+    ],
+    "created_at": "2026-12-28T18:25:50.192000+00:00",
+    "duration_minutes": null,
+    "incident_id": "kxgowb1vekx6",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-28T18:10:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+    "status": "resolved",
+    "title": "Network Route Leak",
+    "update_count": 1,
+    "updated_at": "2026-12-28T18:26:08.747000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Download Center & Clients"
+    ],
+    "created_at": "2026-12-28T20:15:39.001000+00:00",
+    "duration_minutes": 207.2,
+    "incident_id": "xz2dbg05ksc4",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2026-12-28T23:42:52.930000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/b8fpb3z71xrv",
+    "status": "resolved",
+    "title": "Service Degradation Affecting Zoom Android clients downloaded through Intune.",
+    "update_count": 4,
+    "updated_at": "2026-12-28T23:42:52.959000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Europe"
+    ],
+    "created_at": "2026-12-29T11:01:00.341000+00:00",
+    "duration_minutes": 202.1,
+    "incident_id": "8fw0l5x2x4lf",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-29T14:23:06.466000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/8bzrxrkbh5l1",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to Avea Turkey",
+    "update_count": 5,
+    "updated_at": "2026-12-29T14:23:06.491000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Voice, Latin America"
+    ],
+    "created_at": "2026-12-29T14:52:30.333000+00:00",
+    "duration_minutes": null,
+    "incident_id": "72sy69lvjx7y",
     "provider_id": "twilio",
     "provider_name": "Twilio",
     "resolved_at": null,
     "severity": "minor",
     "severity_rank": 1,
-    "shortlink": "https://stspg.io/w7z6qx0ms0zy",
-    "status": "investigating",
-    "title": "SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic",
-    "update_count": 1,
-    "updated_at": "2026-12-28T12:55:33.061000+00:00"
+    "shortlink": "https://stspg.io/hx8191g0n2nd",
+    "status": "identified",
+    "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Brazil",
+    "update_count": 2,
+    "updated_at": "2026-12-29T15:52:53.687000+00:00"
   }
 ]
