@@ -134467,8 +134467,8 @@
     "shortlink": "https://stspg.io/qjfn95slsc02",
     "status": "monitoring",
     "title": "Voice Call Failures from Twilio Phone Numbers to Bulgaria",
-    "update_count": 28,
-    "updated_at": "2026-12-29T16:09:40.654000+00:00"
+    "update_count": 30,
+    "updated_at": "2026-12-30T04:24:45.661000+00:00"
   },
   {
     "category": "comms",
@@ -134933,17 +134933,165 @@
       "Voice, Latin America"
     ],
     "created_at": "2026-12-29T14:52:30.333000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 579.8,
     "incident_id": "72sy69lvjx7y",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-30T00:32:20.410000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/hx8191g0n2nd",
+    "status": "resolved",
+    "title": "Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil",
+    "update_count": 6,
+    "updated_at": "2026-12-30T00:32:20.435000+00:00"
+  },
+  {
+    "category": "paas",
+    "components": [],
+    "created_at": "2026-12-29T17:49:21+00:00",
+    "duration_minutes": 0.0,
+    "incident_id": "h6hy3ccgzzr8",
+    "provider_id": "vercel",
+    "provider_name": "Vercel",
+    "resolved_at": "2026-12-29T17:49:21+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": "https://stspg.io/9ks1lyfkjtk8",
+    "status": "resolved",
+    "title": "Partial delivery failures for external drains",
+    "update_count": 1,
+    "updated_at": "2026-12-29T17:49:44.262000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS, Latin America"
+    ],
+    "created_at": "2026-12-29T19:08:19.713000+00:00",
+    "duration_minutes": null,
+    "incident_id": "9mcs9dqmbbg4",
     "provider_id": "twilio",
     "provider_name": "Twilio",
     "resolved_at": null,
     "severity": "minor",
     "severity_rank": 1,
-    "shortlink": "https://stspg.io/hx8191g0n2nd",
-    "status": "identified",
-    "title": "Voice Call Post Dial Delay From Twilio Phone Numbers to Brazil",
+    "shortlink": "https://stspg.io/kb3w1nb7xqgs",
+    "status": "monitoring",
+    "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico",
+    "update_count": 8,
+    "updated_at": "2026-12-30T12:44:14.676000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "SMS Long Code, North America",
+      "SMS Short Code, North America",
+      "SMS Toll-Free, North America"
+    ],
+    "created_at": "2026-12-29T20:59:43.772000+00:00",
+    "duration_minutes": 432.2,
+    "incident_id": "nd5pd14rm62q",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": "2026-12-30T04:11:54.857000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/55thcwxnx562",
+    "status": "resolved",
+    "title": "SMS Delivery Delays from Twilio to GTA United States",
+    "update_count": 6,
+    "updated_at": "2026-12-30T04:11:54.887000+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "R2"
+    ],
+    "created_at": "2026-12-30T01:35:05.905000+00:00",
+    "duration_minutes": 81.6,
+    "incident_id": "0f4y1p51axmn",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-30T02:56:39.050000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/0f4y1p51axmn",
+    "status": "resolved",
+    "title": "Errors on some R2 custom domains",
     "update_count": 2,
-    "updated_at": "2026-12-29T15:52:53.687000+00:00"
+    "updated_at": "2026-12-30T02:56:39.050000+00:00"
+  },
+  {
+    "category": "paas",
+    "components": [],
+    "created_at": "2026-12-30T03:12:54+00:00",
+    "duration_minutes": 139.7,
+    "incident_id": "01MB2EZDZW7588ZHAX5BG3XRW3",
+    "provider_id": "supabase",
+    "provider_name": "Supabase",
+    "resolved_at": "2026-12-30T05:32:33+00:00",
+    "severity": "none",
+    "severity_rank": 0,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "Project availability issues in sa-east-1",
+    "update_count": 3,
+    "updated_at": "2026-12-30T05:32:33+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [],
+    "created_at": "2026-12-30T05:57:26+00:00",
+    "duration_minutes": null,
+    "incident_id": "01MB2RCPKWS7F24CSBK3S12P9W",
+    "provider_id": "hashicorp",
+    "provider_name": "HashiCorp Cloud",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "identified",
+    "title": "Hashicorp Checkpoint service - intermittent unavailability",
+    "update_count": 3,
+    "updated_at": "2026-12-30T07:45:28+00:00"
+  },
+  {
+    "category": "cdn",
+    "components": [
+      "Phoenix, United States - (PHX)"
+    ],
+    "created_at": "2026-12-30T08:49:56.447000+00:00",
+    "duration_minutes": 317.3,
+    "incident_id": "0cff0oosv7m5",
+    "provider_id": "cloudflare",
+    "provider_name": "Cloudflare",
+    "resolved_at": "2026-12-30T14:07:14.988000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
+    "status": "resolved",
+    "title": "Network Interconnect issues in Phoenix",
+    "update_count": 3,
+    "updated_at": "2026-12-30T14:07:14.988000+00:00"
+  },
+  {
+    "category": "devtools",
+    "components": [
+      "Actions"
+    ],
+    "created_at": "2026-12-30T12:13:09.578000+00:00",
+    "duration_minutes": null,
+    "incident_id": "2cybvqg9d47d",
+    "provider_id": "github",
+    "provider_name": "GitHub",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/hzv1n1cjyqfg",
+    "status": "investigating",
+    "title": "Delays in Actions runner group updates",
+    "update_count": 5,
+    "updated_at": "2026-12-30T14:01:31.345000+00:00"
   }
 ]
