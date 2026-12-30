@@ -4,13 +4,13 @@
 
 | Provider | Category | Incidents | Median MTTR | p90 MTTR | Longest |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Twilio | comms | 11515 | 4.6h | 19.3h | 1174.9h |
-| Cloudflare | cdn | 6996 | 4.0h | 8.5h | 5350.4h |
+| Twilio | comms | 11517 | 4.6h | 19.3h | 1174.9h |
+| Cloudflare | cdn | 6998 | 4.0h | 8.5h | 5350.4h |
 | Grafana Cloud | observability | 832 | 1.6h | 18.9h | 2571.2h |
-| GitHub | devtools | 700 | 1.1h | 4.5h | 62.0h |
+| GitHub | devtools | 701 | 1.1h | 4.5h | 62.0h |
 | DigitalOcean | cloud | 515 | 2.4h | 9.6h | 304.2h |
-| Supabase | paas | 483 | 2.5h | 20.6h | 2129.0h |
-| Vercel | paas | 404 | 1.2h | 5.9h | 339.2h |
+| Supabase | paas | 484 | 2.5h | 20.6h | 2129.0h |
+| Vercel | paas | 405 | 1.2h | 5.9h | 339.2h |
 | Sentry | observability | 360 | 1.4h | 5.8h | 668.4h |
 | CircleCI | devtools | 331 | 1.1h | 8.0h | 96.0h |
 | MongoDB Atlas | data | 285 | 2.0h | 23.1h | 4467.0h |
@@ -25,7 +25,7 @@
 | New Relic | observability | 112 | 1.0h | 5.1h | 52.3h |
 | Amazon Web Services | cloud | 97 | — | — | — |
 | npm | devtools | 70 | 1.8h | 5.9h | 20.9h |
-| HashiCorp Cloud | devtools | 60 | 3.1h | 93.3h | 345.8h |
+| HashiCorp Cloud | devtools | 61 | 3.1h | 93.3h | 345.8h |
 | Atlassian | devtools | 39 | 2.0h | 37.4h | 261.0h |
 | Google Cloud Platform | cloud | 8 | 8.4h | — | 516.0h |
 | Microsoft Azure | cloud | 1 | — | — | — |
@@ -35,10 +35,10 @@
 | Category | Providers | Incidents | Major or worse |
 | --- | ---: | ---: | ---: |
 | ai | 1 | 176 | 22 |
-| cdn | 1 | 6996 | 148 |
+| cdn | 1 | 6998 | 148 |
 | cloud | 4 | 621 | 37 |
-| comms | 3 | 11986 | 123 |
+| comms | 3 | 11988 | 123 |
 | data | 3 | 775 | 284 |
-| devtools | 5 | 1200 | 261 |
+| devtools | 5 | 1202 | 261 |
 | observability | 5 | 1708 | 610 |
-| paas | 3 | 1125 | 258 |
+| paas | 3 | 1127 | 258 |

@@ -31,20 +31,16 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-29 17:32 UTC` &nbsp;·&nbsp; **7 new** and **5 updated** incidents &nbsp;·&nbsp; 24,587 total
+**Last ingest** &nbsp;`2026-12-30 14:07 UTC` &nbsp;·&nbsp; **8 new** and **2 updated** incidents &nbsp;·&nbsp; 24,595 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 6 |
+| Twilio | 4 |
 | Cloudflare | 2 |
-| MongoDB Atlas | 1 |
-| Grafana Cloud | 1 |
-| Zoom | 1 |
+| GitHub | 1 |
 | HashiCorp Cloud | 1 |
-
-Most severe this run:
-
-- `major` **MongoDB Atlas** — Voyage rerank and AWS endpoint outage
+| Vercel | 1 |
+| Supabase | 1 |
 
 <!-- STATUS:END -->
 

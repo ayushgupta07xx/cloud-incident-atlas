@@ -1,10 +1,10 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,587 incidents**. Updated 2026-12-29.
+Cross-vendor incident data for 25 providers. Corpus: **24,595 incidents**. Updated 2026-12-30.
 
 ## Last 30 days
 
-- Incidents recorded: **345**
+- Incidents recorded: **348**
 - Major or worse: **32**
 
 ## Reliability by provider (all time)
@@ -15,16 +15,16 @@ Cross-vendor incident data for 25 providers. Corpus: **24,587 incidents**. Updat
 | Amazon Web Services | cloud | 97 | — | — |
 | Microsoft Azure | cloud | 1 | — | — |
 | CircleCI | devtools | 331 | 69m | 481m |
-| Cloudflare | cdn | 6996 | 239m | 510m |
+| Cloudflare | cdn | 6998 | 239m | 510m |
 | Confluent Cloud | data | 271 | 194m | 1578m |
 | Datadog | observability | 137 | 73m | 248m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
 | Elastic Cloud | observability | 267 | 192m | 1616m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 700 | 66m | 271m |
+| GitHub | devtools | 701 | 66m | 271m |
 | Grafana Cloud | observability | 832 | 94m | 1131m |
-| HashiCorp Cloud | devtools | 60 | 187m | 5597m |
+| HashiCorp Cloud | devtools | 61 | 187m | 5597m |
 | MongoDB Atlas | data | 285 | 120m | 1385m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
@@ -32,27 +32,25 @@ Cross-vendor incident data for 25 providers. Corpus: **24,587 incidents**. Updat
 | OpenAI | ai | 176 | 113m | 873m |
 | Sentry | observability | 360 | 83m | 350m |
 | Snowflake | data | 219 | 122m | 598m |
-| Supabase | paas | 483 | 148m | 1239m |
-| Twilio | comms | 11515 | 274m | 1156m |
-| Vercel | paas | 404 | 72m | 354m |
+| Supabase | paas | 484 | 148m | 1237m |
+| Twilio | comms | 11517 | 274m | 1156m |
+| Vercel | paas | 405 | 71m | 353m |
 | Zoom | comms | 243 | 101m | 1421m |
 
-## New since last run (7)
+## New since last run (8)
 
-- **Cloudflare** — Network Route Leak (`minor`)
-- **Cloudflare** — AI Search Billing (`minor`)
-- **MongoDB Atlas** — Voyage rerank and AWS endpoint outage (`major`)
-- **Grafana Cloud** — Degraded Log Write Performance for Grafana Cloud Logs in prod-us-central-7 (`minor`)
-- **Twilio** — Voice Call Post Dial Delay From Twilio Phone Numbers to Brazil (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Avea Turkey (`minor`)
-- **Zoom** — Service Degradation Affecting Zoom Android clients downloaded through Intune. (`minor`)
+- **Cloudflare** — Network Interconnect issues in Phoenix (`minor`)
+- **Cloudflare** — Errors on some R2 custom domains (`minor`)
+- **GitHub** — Delays in Actions runner group updates (`minor`)
+- **HashiCorp Cloud** — Hashicorp Checkpoint service - intermittent unavailability (`minor`)
+- **Vercel** — Partial delivery failures for external drains (`none`)
+- **Supabase** — Project availability issues in sa-east-1 (`none`)
+- **Twilio** — SMS Delivery Delays from Twilio to GTA United States (`minor`)
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico (`minor`)
 
-## Updated since last run (5)
+## Updated since last run (2)
 
-- **HashiCorp Cloud** — We are providing an update on the HCP Terraform environment (previously known as Terraform Cloud, Terraform SaaS). → `resolved`
-- **Twilio** — SMS Delivery Receipt Delays from Twilio to Claro Dominican Republic → `resolved`
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID to Mobile Oman → `resolved`
-- **Twilio** — SMS Delivery Failures from a Subset of Twilio Long Codes to Wind Tre Italy → `resolved`
+- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil → `resolved`
 - **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `monitoring`
 
 ---
