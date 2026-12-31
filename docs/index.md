@@ -1,10 +1,10 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,595 incidents**. Updated 2026-12-30.
+Cross-vendor incident data for 25 providers. Corpus: **24,602 incidents**. Updated 2026-12-31.
 
 ## Last 30 days
 
-- Incidents recorded: **348**
+- Incidents recorded: **326**
 - Major or worse: **32**
 
 ## Reliability by provider (all time)
@@ -20,11 +20,11 @@ Cross-vendor incident data for 25 providers. Corpus: **24,595 incidents**. Updat
 | Datadog | observability | 137 | 73m | 248m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
-| Elastic Cloud | observability | 267 | 192m | 1616m |
+| Elastic Cloud | observability | 267 | 193m | 1704m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
-| GitHub | devtools | 701 | 66m | 271m |
+| GitHub | devtools | 702 | 66m | 270m |
 | Grafana Cloud | observability | 832 | 94m | 1131m |
-| HashiCorp Cloud | devtools | 61 | 187m | 5597m |
+| HashiCorp Cloud | devtools | 61 | 196m | 5478m |
 | MongoDB Atlas | data | 285 | 120m | 1385m |
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
@@ -32,26 +32,30 @@ Cross-vendor incident data for 25 providers. Corpus: **24,595 incidents**. Updat
 | OpenAI | ai | 176 | 113m | 873m |
 | Sentry | observability | 360 | 83m | 350m |
 | Snowflake | data | 219 | 122m | 598m |
-| Supabase | paas | 484 | 148m | 1237m |
-| Twilio | comms | 11517 | 274m | 1156m |
+| Supabase | paas | 486 | 147m | 1235m |
+| Twilio | comms | 11521 | 274m | 1156m |
 | Vercel | paas | 405 | 71m | 353m |
 | Zoom | comms | 243 | 101m | 1421m |
 
-## New since last run (8)
+## New since last run (7)
 
-- **Cloudflare** — Network Interconnect issues in Phoenix (`minor`)
-- **Cloudflare** — Errors on some R2 custom domains (`minor`)
-- **GitHub** — Delays in Actions runner group updates (`minor`)
-- **HashiCorp Cloud** — Hashicorp Checkpoint service - intermittent unavailability (`minor`)
-- **Vercel** — Partial delivery failures for external drains (`none`)
-- **Supabase** — Project availability issues in sa-east-1 (`none`)
-- **Twilio** — SMS Delivery Delays from Twilio to GTA United States (`minor`)
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender ID and Long Codes to AT&T Mexico (`minor`)
+- **GitHub** — Run start delays for Actions runners (`minor`)
+- **Supabase** — Intermittent Network Issues (`major`)
+- **Supabase** — Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December (`none`)
+- **Twilio** — MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States (`minor`)
+- **Twilio** — SMS Delivery Delays from Twilio to Lonestar Liberia (`minor`)
+- **Twilio** — Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States (`minor`)
+- **Twilio** — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates (`minor`)
 
-## Updated since last run (2)
+## Updated since last run (7)
 
-- **Twilio** — Voice Call Post Dial Delay from Twilio Phone Numbers to Brazil → `resolved`
-- **Twilio** — Voice Call Failures from Twilio Phone Numbers to Bulgaria → `monitoring`
+- **Cloudflare** — Network Interconnect issues in Phoenix → `resolved`
+- **Cloudflare** — Network Route Leak → `resolved`
+- **GitHub** — Delays in Actions runner group updates → `resolved`
+- **HashiCorp Cloud** — HashiCorp Releases site and Checkpoint service intermittent unavailability → `resolved`
+- **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `resolved`
+- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico → `resolved`
+- **Twilio** — Voice Call Failures From Twilio Phone Numbers to Bulgaria → `resolved`
 
 ---
 
