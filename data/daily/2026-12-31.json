@@ -1,0 +1,267 @@
+{
+  "changed": [
+    {
+      "category": "cdn",
+      "components": [
+        "Phoenix, United States - (PHX)"
+      ],
+      "created_at": "2026-12-30T08:49:56.447000+00:00",
+      "duration_minutes": 317.3,
+      "incident_id": "0cff0oosv7m5",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-30T14:07:14.988000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/0cff0oosv7m5",
+      "status": "resolved",
+      "title": "Network Interconnect issues in Phoenix",
+      "update_count": 4,
+      "updated_at": "2026-12-30T14:07:14.988000+00:00"
+    },
+    {
+      "category": "cdn",
+      "components": [
+        "R2"
+      ],
+      "created_at": "2026-12-28T18:25:50.192000+00:00",
+      "duration_minutes": null,
+      "incident_id": "kxgowb1vekx6",
+      "provider_id": "cloudflare",
+      "provider_name": "Cloudflare",
+      "resolved_at": "2026-12-28T18:10:00+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://www.cloudflarestatus.com/incidents/kxgowb1vekx6",
+      "status": "resolved",
+      "title": "Network Route Leak",
+      "update_count": 1,
+      "updated_at": "2026-12-31T02:23:31.086000+00:00"
+    },
+    {
+      "category": "observability",
+      "components": [],
+      "created_at": "2026-12-17T17:46:29.655000+00:00",
+      "duration_minutes": 18548.1,
+      "incident_id": "jth48zp1stsp",
+      "provider_id": "elastic",
+      "provider_name": "Elastic Cloud",
+      "resolved_at": "2026-12-30T14:54:32.774000+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": "https://stspg.io/dkc6mdh8v0lc",
+      "status": "resolved",
+      "title": "Azure Snapshot Corruption affecting certain Elasticsearch versions",
+      "update_count": 10,
+      "updated_at": "2026-12-30T14:54:32.802000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [
+        "Actions"
+      ],
+      "created_at": "2026-12-30T12:13:09.578000+00:00",
+      "duration_minutes": 248.5,
+      "incident_id": "2cybvqg9d47d",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-30T16:21:37.389000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/hzv1n1cjyqfg",
+      "status": "resolved",
+      "title": "Delays in Actions runner group updates",
+      "update_count": 9,
+      "updated_at": "2026-12-30T16:21:37.413000+00:00"
+    },
+    {
+      "category": "devtools",
+      "components": [],
+      "created_at": "2026-12-30T05:57:26+00:00",
+      "duration_minutes": 763.0,
+      "incident_id": "01MB2RCPKWS7F24CSBK3S12P9W",
+      "provider_id": "hashicorp",
+      "provider_name": "HashiCorp Cloud",
+      "resolved_at": "2026-12-30T18:40:29+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "HashiCorp Releases site and Checkpoint service intermittent unavailability",
+      "update_count": 5,
+      "updated_at": "2026-12-30T18:40:29+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Latin America"
+      ],
+      "created_at": "2026-12-29T19:08:19.713000+00:00",
+      "duration_minutes": 1174.7,
+      "incident_id": "9mcs9dqmbbg4",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-30T14:42:58.998000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/kb3w1nb7xqgs",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico",
+      "update_count": 9,
+      "updated_at": "2026-12-30T14:42:59.025000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Europe"
+      ],
+      "created_at": "2026-12-24T12:48:16.105000+00:00",
+      "duration_minutes": 8720.9,
+      "incident_id": "xdm09gdz2xhz",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-30T14:09:08.468000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/qjfn95slsc02",
+      "status": "resolved",
+      "title": "Voice Call Failures From Twilio Phone Numbers to Bulgaria",
+      "update_count": 31,
+      "updated_at": "2026-12-30T14:09:08.490000+00:00"
+    }
+  ],
+  "date": "2026-12-31",
+  "new": [
+    {
+      "category": "devtools",
+      "components": [
+        "Actions"
+      ],
+      "created_at": "2026-12-30T20:05:27.813000+00:00",
+      "duration_minutes": 253.6,
+      "incident_id": "7tc25rmr251l",
+      "provider_id": "github",
+      "provider_name": "GitHub",
+      "resolved_at": "2026-12-31T00:19:06.319000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/8nth7qgx66br",
+      "status": "resolved",
+      "title": "Run start delays for Actions runners",
+      "update_count": 9,
+      "updated_at": "2026-12-31T00:19:06.360000+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [],
+      "created_at": "2026-12-31T02:59:29+00:00",
+      "duration_minutes": null,
+      "incident_id": "01MB50KK795DY6QXNAHZXAZDVP",
+      "provider_id": "supabase",
+      "provider_name": "Supabase",
+      "resolved_at": "2026-12-30T23:46:00+00:00",
+      "severity": "none",
+      "severity_rank": 0,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December",
+      "update_count": 1,
+      "updated_at": "2026-12-31T03:07:05+00:00"
+    },
+    {
+      "category": "paas",
+      "components": [],
+      "created_at": "2026-12-31T16:38:43+00:00",
+      "duration_minutes": 119.5,
+      "incident_id": "01MB6FFN88X9SABZ0ED7ZQ1CXX",
+      "provider_id": "supabase",
+      "provider_name": "Supabase",
+      "resolved_at": "2026-12-31T18:38:12+00:00",
+      "severity": "major",
+      "severity_rank": 2,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Intermittent Network Issues",
+      "update_count": 3,
+      "updated_at": "2026-12-31T18:38:12+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-31T06:36:13.516000+00:00",
+      "duration_minutes": null,
+      "incident_id": "f5jm7zs90s6j",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/wf10qp6252fd",
+      "status": "identified",
+      "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
+      "update_count": 7,
+      "updated_at": "2026-12-31T16:56:20.138000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-31T18:30:10.174000+00:00",
+      "duration_minutes": null,
+      "incident_id": "rkfc0fjw8glp",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/6rrjqjm4d9ty",
+      "status": "identified",
+      "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+      "update_count": 2,
+      "updated_at": "2026-12-31T18:37:10.133000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "MMS Long Code, North America",
+        "MMS Long Code, North America"
+      ],
+      "created_at": "2026-12-31T18:52:26.186000+00:00",
+      "duration_minutes": null,
+      "incident_id": "tmk95sl1hbpr",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/hbr483nsslt7",
+      "status": "investigating",
+      "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+      "update_count": 1,
+      "updated_at": "2026-12-31T18:52:26.353000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, North America"
+      ],
+      "created_at": "2026-12-31T13:52:23.013000+00:00",
+      "duration_minutes": 191.2,
+      "incident_id": "wnxvxnfg6m2t",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-31T17:03:37.352000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/2mj97xhcls6v",
+      "status": "resolved",
+      "title": "Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States",
+      "update_count": 4,
+      "updated_at": "2026-12-31T17:03:37.375000+00:00"
+    }
+  ],
+  "runs": 1
+}
