@@ -1,0 +1,162 @@
+{
+  "changed": [
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-31T06:36:13.516000+00:00",
+      "duration_minutes": null,
+      "incident_id": "f5jm7zs90s6j",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/wf10qp6252fd",
+      "status": "identified",
+      "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates",
+      "update_count": 10,
+      "updated_at": "2027-01-01T06:55:03.152000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Voice, Latin America"
+      ],
+      "created_at": "2026-12-14T15:34:11.907000+00:00",
+      "duration_minutes": 24947.0,
+      "incident_id": "g546y8dlg4rl",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-31T23:21:14.397000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/ggt5n7cdcnmz",
+      "status": "resolved",
+      "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
+      "update_count": 35,
+      "updated_at": "2026-12-31T23:21:14.430000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS, Middle East & Africa"
+      ],
+      "created_at": "2026-12-31T18:30:10.174000+00:00",
+      "duration_minutes": 623.0,
+      "incident_id": "rkfc0fjw8glp",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2027-01-01T04:53:09.996000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/6rrjqjm4d9ty",
+      "status": "resolved",
+      "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
+      "update_count": 8,
+      "updated_at": "2027-01-01T04:53:10.019000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "SMS Long Code, North America",
+        "SMS Long Code, North America",
+        "MMS Long Code, North America",
+        "MMS Long Code, North America"
+      ],
+      "created_at": "2026-12-31T18:52:26.186000+00:00",
+      "duration_minutes": 274.0,
+      "incident_id": "tmk95sl1hbpr",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": "2026-12-31T23:26:28.452000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/hbr483nsslt7",
+      "status": "resolved",
+      "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+      "update_count": 6,
+      "updated_at": "2026-12-31T23:26:28.487000+00:00"
+    }
+  ],
+  "date": "2027-01-01",
+  "new": [
+    {
+      "category": "observability",
+      "components": [],
+      "created_at": "2027-01-01T04:46:15.517000+00:00",
+      "duration_minutes": 143.9,
+      "incident_id": "4p7mf3mr17j6",
+      "provider_id": "elastic",
+      "provider_name": "Elastic Cloud",
+      "resolved_at": "2027-01-01T07:10:10.483000+00:00",
+      "severity": "critical",
+      "severity_rank": 3,
+      "shortlink": "https://stspg.io/v1zzgztmlqr5",
+      "status": "resolved",
+      "title": "Elastic Cloud console login unavailable",
+      "update_count": 4,
+      "updated_at": "2027-01-01T07:10:10.507000+00:00"
+    },
+    {
+      "category": "ai",
+      "components": [],
+      "created_at": "2027-01-01T00:27:46+00:00",
+      "duration_minutes": null,
+      "incident_id": "01MB7AAGHASVXSPJ2ZP2PPWX8S",
+      "provider_id": "openai",
+      "provider_name": "OpenAI",
+      "resolved_at": "2026-12-31T20:09:00+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": null,
+      "status": "resolved",
+      "title": "Elevated errors with ChatGPT Work and Projects",
+      "update_count": 2,
+      "updated_at": "2027-01-01T00:27:46+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "MMS Long Code, North America",
+        "MMS Short Code, North America",
+        "MMS Toll-Free, North America"
+      ],
+      "created_at": "2027-01-01T05:58:35.921000+00:00",
+      "duration_minutes": null,
+      "incident_id": "lvw3hcv9t918",
+      "provider_id": "twilio",
+      "provider_name": "Twilio",
+      "resolved_at": null,
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/n74xxg3v0j91",
+      "status": "identified",
+      "title": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+      "update_count": 5,
+      "updated_at": "2027-01-01T12:09:13.542000+00:00"
+    },
+    {
+      "category": "comms",
+      "components": [
+        "Calling (Inbound/Outbound)",
+        "Voice (Inbound/Outbound)"
+      ],
+      "created_at": "2027-01-01T04:39:26.651000+00:00",
+      "duration_minutes": 200.2,
+      "incident_id": "cmm3t5xk04ln",
+      "provider_id": "zoom",
+      "provider_name": "Zoom",
+      "resolved_at": "2027-01-01T07:59:38.830000+00:00",
+      "severity": "minor",
+      "severity_rank": 1,
+      "shortlink": "https://stspg.io/2gy7bfrhxx48",
+      "status": "resolved",
+      "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+      "update_count": 5,
+      "updated_at": "2027-01-01T07:59:38.855000+00:00"
+    }
+  ],
+  "runs": 1
+}

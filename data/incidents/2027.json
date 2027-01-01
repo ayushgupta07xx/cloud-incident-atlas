@@ -1,0 +1,77 @@
+[
+  {
+    "category": "ai",
+    "components": [],
+    "created_at": "2027-01-01T00:27:46+00:00",
+    "duration_minutes": null,
+    "incident_id": "01MB7AAGHASVXSPJ2ZP2PPWX8S",
+    "provider_id": "openai",
+    "provider_name": "OpenAI",
+    "resolved_at": "2026-12-31T20:09:00+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": null,
+    "status": "resolved",
+    "title": "Elevated errors with ChatGPT Work and Projects",
+    "update_count": 2,
+    "updated_at": "2027-01-01T00:27:46+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "Calling (Inbound/Outbound)",
+      "Voice (Inbound/Outbound)"
+    ],
+    "created_at": "2027-01-01T04:39:26.651000+00:00",
+    "duration_minutes": 200.2,
+    "incident_id": "cmm3t5xk04ln",
+    "provider_id": "zoom",
+    "provider_name": "Zoom",
+    "resolved_at": "2027-01-01T07:59:38.830000+00:00",
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/2gy7bfrhxx48",
+    "status": "resolved",
+    "title": "Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India",
+    "update_count": 5,
+    "updated_at": "2027-01-01T07:59:38.855000+00:00"
+  },
+  {
+    "category": "observability",
+    "components": [],
+    "created_at": "2027-01-01T04:46:15.517000+00:00",
+    "duration_minutes": 143.9,
+    "incident_id": "4p7mf3mr17j6",
+    "provider_id": "elastic",
+    "provider_name": "Elastic Cloud",
+    "resolved_at": "2027-01-01T07:10:10.483000+00:00",
+    "severity": "critical",
+    "severity_rank": 3,
+    "shortlink": "https://stspg.io/v1zzgztmlqr5",
+    "status": "resolved",
+    "title": "Elastic Cloud console login unavailable",
+    "update_count": 4,
+    "updated_at": "2027-01-01T07:10:10.507000+00:00"
+  },
+  {
+    "category": "comms",
+    "components": [
+      "MMS Long Code, North America",
+      "MMS Short Code, North America",
+      "MMS Toll-Free, North America"
+    ],
+    "created_at": "2027-01-01T05:58:35.921000+00:00",
+    "duration_minutes": null,
+    "incident_id": "lvw3hcv9t918",
+    "provider_id": "twilio",
+    "provider_name": "Twilio",
+    "resolved_at": null,
+    "severity": "minor",
+    "severity_rank": 1,
+    "shortlink": "https://stspg.io/n74xxg3v0j91",
+    "status": "identified",
+    "title": "MMS Delivery Receipt Delays from Twilio to T-Mobile United States",
+    "update_count": 5,
+    "updated_at": "2027-01-01T12:09:13.542000+00:00"
+  }
+]

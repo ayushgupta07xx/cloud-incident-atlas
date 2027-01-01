@@ -132419,18 +132419,18 @@
       "Voice, Latin America"
     ],
     "created_at": "2026-12-14T15:34:11.907000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 24947.0,
     "incident_id": "g546y8dlg4rl",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-31T23:21:14.397000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/ggt5n7cdcnmz",
-    "status": "identified",
+    "status": "resolved",
     "title": "Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia",
-    "update_count": 26,
-    "updated_at": "2026-12-26T00:33:27.835000+00:00"
+    "update_count": 35,
+    "updated_at": "2026-12-31T23:21:14.430000+00:00"
   },
   {
     "category": "comms",
@@ -135145,9 +135145,9 @@
     "severity_rank": 1,
     "shortlink": "https://stspg.io/wf10qp6252fd",
     "status": "identified",
-    "title": "SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates",
-    "update_count": 7,
-    "updated_at": "2026-12-31T16:56:20.138000+00:00"
+    "title": "SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates",
+    "update_count": 10,
+    "updated_at": "2027-01-01T06:55:03.152000+00:00"
   },
   {
     "category": "comms",
@@ -135191,37 +135191,39 @@
       "SMS, Middle East & Africa"
     ],
     "created_at": "2026-12-31T18:30:10.174000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 623.0,
     "incident_id": "rkfc0fjw8glp",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2027-01-01T04:53:09.996000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/6rrjqjm4d9ty",
-    "status": "identified",
+    "status": "resolved",
     "title": "SMS Delivery Delays from Twilio to Lonestar Liberia",
-    "update_count": 2,
-    "updated_at": "2026-12-31T18:37:10.133000+00:00"
+    "update_count": 8,
+    "updated_at": "2027-01-01T04:53:10.019000+00:00"
   },
   {
     "category": "comms",
     "components": [
+      "SMS Long Code, North America",
+      "SMS Long Code, North America",
       "MMS Long Code, North America",
       "MMS Long Code, North America"
     ],
     "created_at": "2026-12-31T18:52:26.186000+00:00",
-    "duration_minutes": null,
+    "duration_minutes": 274.0,
     "incident_id": "tmk95sl1hbpr",
     "provider_id": "twilio",
     "provider_name": "Twilio",
-    "resolved_at": null,
+    "resolved_at": "2026-12-31T23:26:28.452000+00:00",
     "severity": "minor",
     "severity_rank": 1,
     "shortlink": "https://stspg.io/hbr483nsslt7",
-    "status": "investigating",
-    "title": "MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
-    "update_count": 1,
-    "updated_at": "2026-12-31T18:52:26.353000+00:00"
+    "status": "resolved",
+    "title": "SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States",
+    "update_count": 6,
+    "updated_at": "2026-12-31T23:26:28.487000+00:00"
   }
 ]
