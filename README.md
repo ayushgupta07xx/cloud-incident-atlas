@@ -31,21 +31,18 @@
 
 <!-- STATUS:START -->
 
-**Last ingest** &nbsp;`2026-12-31 19:05 UTC` &nbsp;·&nbsp; **7 new** and **7 updated** incidents &nbsp;·&nbsp; 24,602 total
+**Last ingest** &nbsp;`2027-01-01 15:58 UTC` &nbsp;·&nbsp; **4 new** and **4 updated** incidents &nbsp;·&nbsp; 24,606 total
 
 | Provider | Incidents |
 | --- | ---: |
-| Twilio | 6 |
-| GitHub | 2 |
-| Supabase | 2 |
-| Cloudflare | 2 |
-| HashiCorp Cloud | 1 |
+| Twilio | 5 |
 | Elastic Cloud | 1 |
+| OpenAI | 1 |
+| Zoom | 1 |
 
 Most severe this run:
 
-- `major` **Supabase** — Intermittent Network Issues
-- `major` **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions
+- `critical` **Elastic Cloud** — Elastic Cloud console login unavailable
 
 <!-- STATUS:END -->
 

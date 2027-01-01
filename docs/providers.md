@@ -4,7 +4,7 @@
 
 | Provider | Category | Incidents | Median MTTR | p90 MTTR | Longest |
 | --- | --- | ---: | ---: | ---: | ---: |
-| Twilio | comms | 11521 | 4.6h | 19.3h | 1174.9h |
+| Twilio | comms | 11522 | 4.6h | 19.3h | 1174.9h |
 | Cloudflare | cdn | 6998 | 4.0h | 8.5h | 5350.4h |
 | Grafana Cloud | observability | 832 | 1.6h | 18.9h | 2571.2h |
 | GitHub | devtools | 702 | 1.1h | 4.5h | 62.0h |
@@ -15,12 +15,12 @@
 | CircleCI | devtools | 331 | 1.1h | 8.0h | 96.0h |
 | MongoDB Atlas | data | 285 | 2.0h | 23.1h | 4467.0h |
 | Confluent Cloud | data | 271 | 3.2h | 26.3h | 2821.4h |
-| Elastic Cloud | observability | 267 | 3.2h | 28.4h | 708.5h |
-| Zoom | comms | 243 | 1.7h | 23.7h | 1944.0h |
+| Elastic Cloud | observability | 268 | 3.2h | 28.3h | 708.5h |
+| Zoom | comms | 244 | 1.7h | 23.7h | 1944.0h |
 | Netlify | paas | 238 | 41m | 3.9h | 347.3h |
 | Discord | comms | 228 | 56m | 4.9h | 664.8h |
 | Snowflake | data | 219 | 2.0h | 10.0h | 1844.0h |
-| OpenAI | ai | 176 | 1.9h | 14.5h | 93.5h |
+| OpenAI | ai | 177 | 1.9h | 14.5h | 93.5h |
 | Datadog | observability | 137 | 1.2h | 4.1h | 49.9h |
 | New Relic | observability | 112 | 1.0h | 5.1h | 52.3h |
 | Amazon Web Services | cloud | 97 | — | — | — |
@@ -34,11 +34,11 @@
 
 | Category | Providers | Incidents | Major or worse |
 | --- | ---: | ---: | ---: |
-| ai | 1 | 176 | 22 |
+| ai | 1 | 177 | 22 |
 | cdn | 1 | 6998 | 148 |
 | cloud | 4 | 621 | 37 |
-| comms | 3 | 11992 | 123 |
+| comms | 3 | 11994 | 123 |
 | data | 3 | 775 | 284 |
 | devtools | 5 | 1203 | 261 |
-| observability | 5 | 1708 | 610 |
+| observability | 5 | 1709 | 611 |
 | paas | 3 | 1129 | 259 |

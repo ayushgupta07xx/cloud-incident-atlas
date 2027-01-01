@@ -1,11 +1,11 @@
 # Cloud Incident Atlas
 
-Cross-vendor incident data for 25 providers. Corpus: **24,602 incidents**. Updated 2026-12-31.
+Cross-vendor incident data for 25 providers. Corpus: **24,606 incidents**. Updated 2027-01-01.
 
 ## Last 30 days
 
-- Incidents recorded: **326**
-- Major or worse: **32**
+- Incidents recorded: **316**
+- Major or worse: **31**
 
 ## Reliability by provider (all time)
 
@@ -20,7 +20,7 @@ Cross-vendor incident data for 25 providers. Corpus: **24,602 incidents**. Updat
 | Datadog | observability | 137 | 73m | 248m |
 | DigitalOcean | cloud | 515 | 145m | 578m |
 | Discord | comms | 228 | 56m | 295m |
-| Elastic Cloud | observability | 267 | 193m | 1704m |
+| Elastic Cloud | observability | 268 | 192m | 1697m |
 | Google Cloud Platform | cloud | 8 | 504m | — |
 | GitHub | devtools | 702 | 66m | 270m |
 | Grafana Cloud | observability | 832 | 94m | 1131m |
@@ -29,33 +29,27 @@ Cross-vendor incident data for 25 providers. Corpus: **24,602 incidents**. Updat
 | Netlify | paas | 238 | 41m | 235m |
 | New Relic | observability | 112 | 63m | 306m |
 | npm | devtools | 70 | 108m | 355m |
-| OpenAI | ai | 176 | 113m | 873m |
+| OpenAI | ai | 177 | 113m | 873m |
 | Sentry | observability | 360 | 83m | 350m |
 | Snowflake | data | 219 | 122m | 598m |
 | Supabase | paas | 486 | 147m | 1235m |
-| Twilio | comms | 11521 | 274m | 1156m |
+| Twilio | comms | 11522 | 274m | 1157m |
 | Vercel | paas | 405 | 71m | 353m |
-| Zoom | comms | 243 | 101m | 1421m |
+| Zoom | comms | 244 | 101m | 1421m |
 
-## New since last run (7)
+## New since last run (4)
 
-- **GitHub** — Run start delays for Actions runners (`minor`)
-- **Supabase** — Intermittent Network Issues (`major`)
-- **Supabase** — Some logs missing between 23:46 UTC on 30 December and 00:13 UTC on 31 December (`none`)
-- **Twilio** — MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States (`minor`)
-- **Twilio** — SMS Delivery Delays from Twilio to Lonestar Liberia (`minor`)
-- **Twilio** — Voice Call Failures and Post Dial Delay from a Subset of Twilio Phone Numbers to T-Mobile United States (`minor`)
-- **Twilio** — SMS Delivery Delays and Failures from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to Multiple Networks in United Arab Emirates (`minor`)
+- **Elastic Cloud** — Elastic Cloud console login unavailable (`critical`)
+- **OpenAI** — Elevated errors with ChatGPT Work and Projects (`minor`)
+- **Twilio** — MMS Delivery Receipt Delays from Twilio to T-Mobile United States (`minor`)
+- **Zoom** — Service Degradation Affecting Zoom Phone and Zoom Contact Center Inbound calls in India (`minor`)
 
-## Updated since last run (7)
+## Updated since last run (4)
 
-- **Cloudflare** — Network Interconnect issues in Phoenix → `resolved`
-- **Cloudflare** — Network Route Leak → `resolved`
-- **GitHub** — Delays in Actions runner group updates → `resolved`
-- **HashiCorp Cloud** — HashiCorp Releases site and Checkpoint service intermittent unavailability → `resolved`
-- **Elastic Cloud** — Azure Snapshot Corruption affecting certain Elasticsearch versions → `resolved`
-- **Twilio** — SMS Delivery Delays from a Subset of Twilio Alphanumeric Sender IDs and Long Codes to AT&T Mexico → `resolved`
-- **Twilio** — Voice Call Failures From Twilio Phone Numbers to Bulgaria → `resolved`
+- **Twilio** — SMS Delivery Delays from Twilio to Lonestar Liberia → `resolved`
+- **Twilio** — SMS and MMS Delivery Delays from a Subset of Twilio Long Codes to C-Spire United States → `resolved`
+- **Twilio** — Voice Call Audio Quality Degradation Between Twilio Phone Numbers and Multiple Networks in Colombia → `resolved`
+- **Twilio** — SMS Delivery Failures from a Subset of Twilio Alphanumeric Sender IDs to Multiple Networks in United Arab Emirates → `identified`
 
 ---
 
